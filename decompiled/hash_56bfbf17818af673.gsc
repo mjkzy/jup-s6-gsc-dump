@@ -1,0 +1,40 @@
+// decompiled by cinnabar https://github.com/mochilovers/cinnabar
+// script_56bfbf17818af673 (size: 587 bytes / 0x24b)
+// magic .... 0xa0d4353478b vm: jup 8b (pc)
+// crc: 0x96da3709 (2530883337)
+
+#using script_00000016ea1b94f0f381b3;
+#using script_000003f51a039c4a1a113;
+#using script_00006867234ffdc3d080;
+#using script_0002d425a56b4025faa;
+#using script_004a55403d502e794f;
+#using script_030997c5077be5db6;
+
+#namespace namespace_9791aee7cc89723a;
+
+// Namespace namespace_9791aee7cc89723a / namespace_61bb123eebb31bd9
+// Params 0, eflags: 0x5
+// Checksum 0x0, Offset: 0xcc
+// Size: 0x21
+function private autoexec function_ff5d6bd3bfad980c()
+{
+    namespace_7d6ff273ef953cb0::function_7372010b17478cdc( #"hash_eb288affe3ef61e", #"hash_9c63eec13a61d931", &function_ca54f37762600466, undefined );
+}
+
+// Namespace namespace_9791aee7cc89723a / namespace_61bb123eebb31bd9
+// Params 0, eflags: 0x4
+// Checksum 0x0, Offset: 0xf5
+// Size: 0x18
+function private function_ca54f37762600466()
+{
+    namespace_46501a24d102a143::function_2344ee6a8c207eb3( "��\t�gqR�3�", "��x�l�", &function_ad3d69b62bc6fb2f );
+}
+
+// Namespace namespace_9791aee7cc89723a / namespace_61bb123eebb31bd9
+// Params 0, eflags: 0x4
+// Checksum 0x0, Offset: 0x115
+// Size: 0x2
+function private function_ad3d69b62bc6fb2f()
+{
+}
+

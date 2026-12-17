@@ -1,0 +1,4 @@
+hash_263974019a8ba3fa.gscc: kept mp_jup_sm_island_2 (1 zones); other variants: srv_ingame_base_mp (1)
+hash_7d73cdeff61cc871.gscc: kept ingame_br (1 zones); other variants: mp_jup_resort_gw_wz (1)
+scripts/mp/gametypes/br_gametype_resurgence.gscc: kept ingame_br (1 zones); other variants: srv_ingame_shared_mp (1)
+scripts/quaked/script_struct_mp_iw9_palfa.gscc: kept ingame_br (2 zones); other variants: srv_ingame_ob (1)

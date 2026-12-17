@@ -1,0 +1,29 @@
+// decompiled by cinnabar https://github.com/mochilovers/cinnabar
+// script_6bf16c469fb24328 (size: 471 bytes / 0x1d7)
+// magic .... 0xa0d4353478b vm: jup 8b (pc)
+// crc: 0x8268b897 (2187901079)
+
+#using script_0004c770a9a4ad7659c;
+#using script_004a55403d502e794f;
+#using script_0692b19b8e5f8f9e8;
+
+#namespace namespace_107fdc38b3963a27;
+
+// Namespace namespace_107fdc38b3963a27 / namespace_539895a454fad304
+// Params 0, eflags: 0x1
+// Checksum 0x0, Offset: 0xb2
+// Size: 0x14
+function autoexec function_ad3d69b62bc6fb2f()
+{
+    level namespace_b6424e073ecedad2::function_8b954303a24f36e8( "��g6�ϧ;h!�`", &function_c92dd50e8e081414 );
+}
+
+// Namespace namespace_107fdc38b3963a27 / namespace_539895a454fad304
+// Params 1
+// Checksum 0x0, Offset: 0xce
+// Size: 0x1d
+function function_c92dd50e8e081414( var_f3cadc51d63225c7 )
+{
+    level namespace_b6424e073ecedad2::function_91ca07907a589301( "��g6�ϧ;h!�`", &function_c92dd50e8e081414 );
+}
+
