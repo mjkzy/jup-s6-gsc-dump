@@ -293,7 +293,7 @@ function function_96ec481b437efcf2( var_361b02041dfe8d66, var_816461f6f23f6650, 
 
     foreach ( var_54eccdc40828ea8, var_f2b008caa199813c in namespace_f6a01ecc4005f53c::function_3f2985bc09804aba( var_816461f6f23f6650, "�u\bA#��p" ) )
     {
-        var_f2b008caa199813c thread function_25bf34e1d88ffe92( var_361b02041dfe8d66, var_455bc5f6c5816328, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_25bf34e1d88ffe92( var_361b02041dfe8d66, var_455bc5f6c5816328 );
     }
 
     var_54eccdc40828ea8 = undefined;

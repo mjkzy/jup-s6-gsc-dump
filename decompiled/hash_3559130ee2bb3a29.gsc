@@ -89,10 +89,8 @@ function function_2911a407cdc7858( var_909e19ce7d6ab68b, var_f2b008caa199813c, v
             {
                 if ( namespace_26f804e2951e85f2::function_57ed2e17553be616( var_9b0dd04874627a99, var_ad1e82b62ba4e049.var_f2b008caa199813c ) )
                 {
-                    var_f2b008caa199813c.<error field> = undefined;
-                    ( <error pop> / /* emptypos_prescriptcall */ ) endon( <error pop> );
-                    <error pop> notify();
-                    return addtostruct( addtostruct( &"<dev string>", #var_d9e30ee835e01eac, &"��&³�_4��Qj�ɩE��h��V�q�����1�Pt\"��'" ), #var_5ee809f61d319039, "��;����|���'�" );
+                    var_f2b008caa199813c.var_9c6168187b815669 = undefined;
+                    return { #var_d9e30ee835e01eac:&"��&³�_4��Qj�ɩE��h��V�q�����1�Pt\"��'", #var_5ee809f61d319039:"��;����|���'�" };
                 }
             }
 
@@ -102,10 +100,8 @@ function function_2911a407cdc7858( var_909e19ce7d6ab68b, var_f2b008caa199813c, v
 
         if ( function_6932962f514cd776( var_f2b008caa199813c ) )
         {
-            var_f2b008caa199813c.<error field> = undefined;
-            ( <error pop> / /* emptypos_prescriptcall */ ) endon( <error pop> );
-            <error pop> notify();
-            return addtostruct( addtostruct( &"<dev string>", #var_d9e30ee835e01eac, &"��*AA��+w��o|�{�)��M�_'\nw�pq�A�E����" ), #var_5ee809f61d319039, "��;����|���'�" );
+            var_f2b008caa199813c.var_9c6168187b815669 = undefined;
+            return { #var_d9e30ee835e01eac:&"��*AA��+w��o|�{�)��M�_'\nw�pq�A�E����", #var_5ee809f61d319039:"��;����|���'�" };
         }
 
         if ( var_909e19ce7d6ab68b.var_2c49b5a3ad253abb == "�<�" )
@@ -133,10 +129,8 @@ function function_2911a407cdc7858( var_909e19ce7d6ab68b, var_f2b008caa199813c, v
 
         if ( var_65b695f0c0d909ed == -1 )
         {
-            var_f2b008caa199813c.<error field> = undefined;
-            ( <error pop> / /* emptypos_prescriptcall */ ) endon( <error pop> );
-            <error pop> notify();
-            return addtostruct( addtostruct( &"<dev string>", #var_d9e30ee835e01eac, var_3ff928df2d5138ea ), #var_5ee809f61d319039, "��;����|���'�" );
+            var_f2b008caa199813c.var_9c6168187b815669 = undefined;
+            return { #var_d9e30ee835e01eac:var_3ff928df2d5138ea, #var_5ee809f61d319039:"��;����|���'�" };
         }
         else
         {
@@ -260,11 +254,9 @@ function function_f1db902e3af4f3c( var_62a64448ed74837b, var_f2b008caa199813c, v
             var_782091c2cf286b84 = 1;
         }
 
-        var_f2b008caa199813c.<error field> = undefined;
-        ( <error pop> / /* emptypos_prescriptcall */ ) endon( <error pop> );
-        <error pop> notify();
+        var_f2b008caa199813c.var_9c6168187b815669 = undefined;
 
-        if ( istrue( &"<dev string>" ) )
+        if ( istrue( var_782091c2cf286b84 ) )
         {
             if ( isdefined( self.var_b83ca58b862b27e9 ) )
             {

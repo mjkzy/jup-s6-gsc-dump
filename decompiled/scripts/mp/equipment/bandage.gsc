@@ -122,7 +122,7 @@ function function_b53ef73528278693( var_2d5a6170beef88b1 )
     self endon( "��\t�W*�ןJ�" );
     self endon( "��2���о������ƽ��ʱ" );
     level endon( "�7_+��Qp��8" );
-    thread namespace_d3d40f75bb4e4c32\::function_c326cb22e632bf93( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_d3d40f75bb4e4c32\::function_c326cb22e632bf93();
     self notify( "���x�G�(�ڈE�KY]1'7" );
     wait function_991918cb4e76c946( var_2d5a6170beef88b1 );
 }

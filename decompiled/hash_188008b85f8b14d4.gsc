@@ -79,8 +79,8 @@ function function_44deec9136910c48( var_f2b008caa199813c, var_334d3b08aef373d4 )
     }
 
     level notify( "���8ݓ�uKC��h����s�g%{�" + var_5790cbf03905e8b1 );
-    level thread function_3286b438d20b8734( var_f2b008caa199813c, var_5790cbf03905e8b1, "��2���о������ƽ��ʱ", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_3286b438d20b8734( var_f2b008caa199813c, var_5790cbf03905e8b1, undefined, var_334d3b08aef373d4, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_3286b438d20b8734( var_f2b008caa199813c, var_5790cbf03905e8b1, "��2���о������ƽ��ʱ" );
+    level thread function_3286b438d20b8734( var_f2b008caa199813c, var_5790cbf03905e8b1, undefined, var_334d3b08aef373d4 );
 }
 
 // Namespace namespace_973ecfc2f54e9ac3 / namespace_27cdbf2464b21c84

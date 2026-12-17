@@ -36,7 +36,7 @@ function autoexec function_ad3d69b62bc6fb2f()
 function function_c92dd50e8e081414()
 {
     function_eb7f544259415a09( "��PoT���0��z" );
-    level thread function_119594974f1048e4( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_119594974f1048e4();
     namespace_a8cf1dfd1cca638a\::function_c92dd50e8e081414();
     namespace_9a0d4e1a2d76ab09\::function_c92dd50e8e081414();
     namespace_e999d8dfe317a9c1\::function_c92dd50e8e081414();
@@ -46,23 +46,23 @@ function function_c92dd50e8e081414()
     level namespace_b6424e073ecedad2::function_8b954303a24f36e8( "�SZ��*�u\ng�YS�#�.", &namespace_9025d36a6a08d37d::function_78d8a7de4d17b72 );
     namespace_9025d36a6a08d37d::function_3c4623aaf1b2a9ad();
     namespace_7a1eecd8c2a5b9c\::function_c92dd50e8e081414();
-    thread namespace_6776e8e74ed64842\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_6776e8e74ed64842\::function_ad3d69b62bc6fb2f();
 
     if ( function_e170de7c1e9a3dde( @"hash_b656ae1ef74dda84", "�L�" ) == "�L�" )
     {
-        thread namespace_6776e8e74ed64842\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-        thread namespace_fc8edd9c56ed42bb\::function_c92dd50e8e081414( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_6776e8e74ed64842\::function_ad3d69b62bc6fb2f();
+        thread namespace_fc8edd9c56ed42bb\::function_c92dd50e8e081414();
     }
 
     if ( function_e170de7c1e9a3dde( @"hash_6ffd9adb060c50c9", "�L�" ) == "�L�" )
     {
         namespace_53bdc92c472f7f73\::function_c92dd50e8e081414();
-        thread namespace_d7e80b14e1130dc4\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_d7e80b14e1130dc4\::function_ad3d69b62bc6fb2f();
     }
 
-    thread function_418a018c60144943( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_418a018c60144943();
     var_21af87bdbe252cf2 = namespace_9025d36a6a08d37d::function_8d124c36b0245a0b( "�3�hH�ʇ�����", "��3;�3q��B#m����2" );
-    level thread namespace_f9b6a4254d2d8100\::function_63c6d4fbc0bc4d94( var_21af87bdbe252cf2, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_f9b6a4254d2d8100\::function_63c6d4fbc0bc4d94( var_21af87bdbe252cf2 );
 }
 
 // Namespace namespace_9025d36a6a08d37d / namespace_b2033386a8301a0b

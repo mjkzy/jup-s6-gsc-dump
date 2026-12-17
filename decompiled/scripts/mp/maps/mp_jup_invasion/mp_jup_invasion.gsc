@@ -42,7 +42,7 @@ function function_c92dd50e8e081414()
     game[ "��\n#+3V�#�9�" ] = "��X�K�";
     game[ "��kkț9SvP" ] = "�e�B� ";
     game[ "�����7����" ] = "�M\t��ۑ���#";
-    level thread function_31dc060e85f4a689( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_31dc060e85f4a689();
 
     if ( namespace_ef54497d29a56093\::function_5a60778277d6ae4b() )
     {
@@ -52,7 +52,7 @@ function function_c92dd50e8e081414()
         function_ce214750dc0ae4a2( @"hash_f6297cf726b2f395", 100 );
     }
 
-    level thread function_cfd48b8366991570( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_cfd48b8366991570();
 }
 
 // Namespace namespace_8c72eab125fd8a72 / namespace_f1787a68ea55f9d1

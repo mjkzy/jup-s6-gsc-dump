@@ -33,7 +33,7 @@ function autoexec function_ad3d69b62bc6fb2f()
 function function_c92dd50e8e081414()
 {
     function_eb7f544259415a09( "��PoT���0��z" );
-    level thread function_e7e3dc27ef29d346( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_e7e3dc27ef29d346();
     namespace_d5ad875f8028fe1d\::function_c92dd50e8e081414();
     namespace_db64ae640647c5cd\::function_c92dd50e8e081414();
     namespace_3c37cb17ade254d\::function_d761a955fc25b534( "�\"&!J)++�@wX��SE���p��r�K���@��i�\b�" );
@@ -41,15 +41,15 @@ function function_c92dd50e8e081414()
     level namespace_b6424e073ecedad2::function_8b954303a24f36e8( "���itop��/蜇���+��", &namespace_aef4d3fd3f9d2917::function_ecace4e0ca8ebad );
     namespace_aef4d3fd3f9d2917::function_3c4615aaf1b28ae3();
     namespace_bf8452379047a828\::function_c92dd50e8e081414();
-    thread namespace_6776e8e74ed64842\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_6776e8e74ed64842\::function_ad3d69b62bc6fb2f();
 
     if ( function_e170de7c1e9a3dde( @"hash_6ffd9adb060c50c9", "�L�" ) == "�L�" )
     {
         namespace_215b3df3d99b060f\::function_c92dd50e8e081414();
-        thread namespace_d7e80b14e1130dc4\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_d7e80b14e1130dc4\::function_ad3d69b62bc6fb2f();
     }
 
-    thread function_62312814dab1b7d9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_62312814dab1b7d9();
 }
 
 // Namespace namespace_aef4d3fd3f9d2917 / namespace_dd96b963491cdbaf

@@ -20,7 +20,7 @@
 function function_fdcb8b9791123648()
 {
     level.var_61c82f5d902769be = 1;
-    level thread function_44034830cefd5314( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_44034830cefd5314();
     level namespace_71eef510d7f364cf\::function_5bb24e8c3b648cd8( &function_4350f8559421d61d );
     level.var_d6c06c2d96b67076 = &namespace_d19129e4fa5d176\::function_766ba01ce54ad6e3;
 }
@@ -34,7 +34,7 @@ function function_44034830cefd5314()
     namespace_46501a24d102a143::function_993c89b6ccce803d( "�I�Џ3�=p���{���6\tx���" );
     function_b3b9718de8f04eab();
     level.var_83f62021a97fb668 = 1;
-    level thread function_fed44e6ad46e8825( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_fed44e6ad46e8825();
 }
 
 // Namespace namespace_3d584eb182204aa6 / namespace_a0ec72d04b7f766b

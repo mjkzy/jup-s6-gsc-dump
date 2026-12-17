@@ -31,7 +31,7 @@ function private autoexec function_ff5d6bd3bfad980c()
 function function_c781372c4c11366d()
 {
     /#
-        level thread function_cb20a7fcb97fd9c3( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_cb20a7fcb97fd9c3();
     #/
 
     namespace_7ba69032811ec8f6::function_2344ee6a8c207eb3( "�\r�&��9�Ͱ��׉X܌�6��N", "�\b���r�ݡ�7M��8�G+\t�qK�", &function_2cbcbfe35fda7eed );

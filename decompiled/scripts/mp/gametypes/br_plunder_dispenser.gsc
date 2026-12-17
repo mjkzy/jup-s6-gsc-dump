@@ -97,7 +97,7 @@ function function_e0b56dfd8b5b7f97( var_cab957adc8d7710f, var_6aaa6a5dcfa4d64d )
 function function_72758b0b1dc1e468( var_6a3186cf1ce3badc, var_e5a41bb5be673250 )
 {
     self function_6b61992f636c116e( "��ʵ����:Ӫ", "�\t�諃��W�" );
-    thread function_443d890d24291fd5( var_6a3186cf1ce3badc, var_e5a41bb5be673250, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_443d890d24291fd5( var_6a3186cf1ce3badc, var_e5a41bb5be673250 );
 }
 
 // Namespace namespace_bbd71179be099380 / namespace_ba90759e150897e3

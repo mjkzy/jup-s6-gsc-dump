@@ -21,7 +21,7 @@ function function_c92dd50e8e081414()
         level.var_b125f0083ff90b31 = namespace_3f5358a3ffbb7f43::function_3c7f5505b1618b8e( "�`���", 1, 1 );
     }
 
-    thread function_a520347b8e7b8543( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_a520347b8e7b8543();
 }
 
 // Namespace namespace_3f5358a3ffbb7f43 / namespace_a41e483c0894ebf8

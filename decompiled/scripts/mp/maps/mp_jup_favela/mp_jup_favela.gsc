@@ -37,7 +37,7 @@ function function_c92dd50e8e081414()
     game[ "��\n#+3V�#�9�" ] = "��X�K�";
     game[ "��kkț9SvP" ] = "�e�B� ";
     game[ "�����7����" ] = "�M\t��ۑ���#";
-    thread function_2679bbd8edcd273a( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_2679bbd8edcd273a();
 }
 
 // Namespace namespace_50ef81a97b4ab1ba / namespace_a3ef6f74c4e98be5

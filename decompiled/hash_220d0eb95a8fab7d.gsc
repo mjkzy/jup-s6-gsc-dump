@@ -721,8 +721,8 @@ function function_c47ebbb07d9fd7de( var_2431820d8e9cc387, var_960061306b2caaa6 )
 {
     foreach ( var_2ef11961df37bc16, var_c32dcb03ca2a9366 in var_2431820d8e9cc387 )
     {
-        thread function_edaa9716e4706f38( self, var_c32dcb03ca2a9366, var_960061306b2caaa6, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop> );
-        thread function_20953d12221a809b( self, var_c32dcb03ca2a9366, var_960061306b2caaa6, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_edaa9716e4706f38( self, var_c32dcb03ca2a9366, var_960061306b2caaa6 );
+        thread function_20953d12221a809b( self, var_c32dcb03ca2a9366, var_960061306b2caaa6 );
     }
 
     var_2ef11961df37bc16 = undefined;

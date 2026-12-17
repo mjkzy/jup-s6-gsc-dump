@@ -20,7 +20,7 @@
 function function_93c0f40d62257166()
 {
     /#
-        level thread function_d1d70c73f09a1540( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_d1d70c73f09a1540();
     #/
 
     level.var_fb1d6af3c3554b37[ "�0\n_���2\"��" ] = function_85705ac4f53922b( "��1��(��\"�����)�X�?�pu���#H�_m�wa��jzG�>�(" );
@@ -63,9 +63,9 @@ function function_6f60f662f3391947()
     {
         self.var_8902b4030fc972fc = 1;
         self notify( "��_�X'�p�B���Z�I" );
-        thread function_6874d729f66e8fe5( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-        thread function_5b5c4a75d3003a7f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-        thread function_d5037faa8258bf74( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_6874d729f66e8fe5();
+        thread function_5b5c4a75d3003a7f();
+        thread function_d5037faa8258bf74();
 
         if ( function_b3698dc11254f342( self.var_ab85f7e6f84cfb9e ) )
         {

@@ -46,7 +46,7 @@ function private function_a9734af6e99f9094()
         self function_515d894bbd5f0e45( "����Z�2}YN����:�v΍Y", "����Z�2}YN����:�v΍Y" );
     }
 
-    thread function_c27d3cdcab46cbc2( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_c27d3cdcab46cbc2();
 }
 
 // Namespace namespace_8083561953b0e8a / namespace_1be37c5887700415

@@ -24,7 +24,7 @@ function autoexec function_ad3d69b62bc6fb2f()
     level namespace_b6424e073ecedad2::function_8b954303a24f36e8( "���!��/@S��S0y�����g�", &function_1cab589b7a40c0ad );
     level namespace_b6424e073ecedad2::function_8b954303a24f36e8( "���&��;�7Y9�3����9��", &function_21956d667cf98836 );
     level.var_5a66999895b55b96 = function_fbdb5fd2ac2902f( @"hash_bd0a763d48b336f5", 0 ) > 0;
-    level thread function_b7c9f9d63797a2c8( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_b7c9f9d63797a2c8();
 }
 
 // Namespace namespace_107fd838b396315b / namespace_539891a454faca38

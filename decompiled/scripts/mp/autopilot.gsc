@@ -55,8 +55,8 @@ function private function_958101c7be2fa2ec()
     }
 
     namespace_e4a5fcd525f0b19b\::function_4237aa25acf2bf1b();
-    thread function_d70ef2f96965c20b( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread function_f45a17caa99fc47a( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_d70ef2f96965c20b();
+    thread function_f45a17caa99fc47a();
 }
 
 // Namespace namespace_f162a4362b2b7718 / namespace_fed7ec0976bb84c5
@@ -81,7 +81,7 @@ function private function_f45a17caa99fc47a()
     self endon( "��2�7�������" );
     level endon( "�7_+��Qp��8" );
     self waittill( "�u#���\r" );
-    thread function_ccdef5015d4493b6( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_ccdef5015d4493b6();
     self function_70c55d1c5a628350();
 }
 

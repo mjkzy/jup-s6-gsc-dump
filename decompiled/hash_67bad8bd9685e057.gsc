@@ -35,8 +35,8 @@ function function_e0844a2b7f904b14( var_b5e3a203c0df0e32 )
     }
     else
     {
-        self.<error field> = undefined;
-        var_38ab16e7d0eca90e = %"hash_b6913b45daa3e1c" namespace_45524b6bc7f1f3ac\::function_7e7ddfa33eff2c11( !<error pop> );
+        self.var_13b45daa3e1c211a = undefined;
+        var_38ab16e7d0eca90e = var_b5e3a203c0df0e32 namespace_45524b6bc7f1f3ac\::function_7e7ddfa33eff2c11();
 
         if ( var_38ab16e7d0eca90e.size <= 0 )
         {

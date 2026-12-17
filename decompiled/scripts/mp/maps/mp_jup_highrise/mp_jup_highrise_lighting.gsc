@@ -16,7 +16,7 @@
 // Size: 0x5f
 function function_c92dd50e8e081414()
 {
-    level thread function_6b1ff277b8322675( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_6b1ff277b8322675();
     level.var_bfab55c68d5dee05 = "�#����c�a��ڬ%��X�q���{[��r\t7��#[;�";
     level.var_84719b7574e06844 = "�#����c�a��ڬ%��X�q���{[��r\t7��#[;�";
     level.var_6d129920246627ba = "��'��{A���3�0��C�MS�^��x��a�꩙�";

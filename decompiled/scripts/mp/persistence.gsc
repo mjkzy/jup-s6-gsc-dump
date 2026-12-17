@@ -22,10 +22,10 @@
 function function_ad3d69b62bc6fb2f()
 {
     level.var_55719d672197d9c0 = [];
-    level thread function_611dd7802b1104e6( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_76f8fc1a2e5022b6( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_ed6d08c677822ab0( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_548b4148a99a35c8( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_611dd7802b1104e6();
+    level thread function_76f8fc1a2e5022b6();
+    level thread function_ed6d08c677822ab0();
+    level thread function_548b4148a99a35c8();
 }
 
 // Namespace namespace_22c566d44eac683c / namespace_2685ec368e022695

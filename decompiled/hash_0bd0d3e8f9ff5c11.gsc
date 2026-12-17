@@ -31,7 +31,7 @@ function function_1fa609d0d2a30cf9( var_f3cadc51d63225c7 )
     level.var_b3a50e9cc45c0150 = function_f159c10d5cf8f0b4( "�>���q�ǖ�_�'��(0�e����", "��3;�3q��B#m����2" );
 
     /#
-        level thread function_b168f2d659feab3f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_b168f2d659feab3f();
     #/
 }
 

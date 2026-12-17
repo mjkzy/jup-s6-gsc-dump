@@ -67,7 +67,7 @@ function function_ddb81331bdbaa29b( var_cefc229ff6de3343, var_ccb00530d7a24ee3 )
     var_1f303a610c78bf2a.var_162c1db454948420 namespace_8bbc300af6d3c2fb\::function_be06d570aca15c8e( &"�� S�!��)�P5T^QQJQ�:��:��*�" );
     var_1f303a610c78bf2a.var_aefbec5862be08bf = function_6ccf6ca6feddadac( "��\r��K�T�k=���", var_cefc229ff6de3343 + ( 0, 0, var_9b6c8be6b3c1724f ) );
     var_1f303a610c78bf2a.var_aefbec5862be08bf function_8528db9a6333be14( "��T��g��@rj�" );
-    var_1f303a610c78bf2a.var_aefbec5862be08bf thread function_7f53b6a3df32a153( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    var_1f303a610c78bf2a.var_aefbec5862be08bf thread function_7f53b6a3df32a153();
 }
 
 // Namespace namespace_849aae1732313c4c / namespace_57d499bebd60ffe5
@@ -83,7 +83,7 @@ function function_7f53b6a3df32a153( var_1f303a610c78bf2a )
     while ( true )
     {
         self waittill( "�\\\b�{��h:", var_f2b008caa199813c );
-        var_f2b008caa199813c thread namespace_47fd1e79a44628cd\::function_8b1232e203fbd8e2( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread namespace_47fd1e79a44628cd\::function_8b1232e203fbd8e2();
     }
 }
 

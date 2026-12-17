@@ -15,11 +15,11 @@ function function_80e9e5ae4de38d22( var_f2b008caa199813c, var_9fe400eae7424996, 
 {
     var_c46075dfa7ca36d4 = namespace_c3059e55bc606259\::function_e469c123d1cc4da( 0, 0, 0, 0, 0, 1 );
     var_f2b008caa199813c namespace_c3059e55bc606259\::function_f1133c40594f6dab( var_9fe400eae7424996, var_c46075dfa7ca36d4 );
-    level thread namespace_c3059e55bc606259\::function_ee92e94557d1b01c( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_c3059e55bc606259\::function_ee92e94557d1b01c();
 
     if ( isdefined( var_b6424e073ecedad2 ) )
     {
-        var_f2b008caa199813c thread function_9f43fc17ca294d1b( var_b6424e073ecedad2, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_9f43fc17ca294d1b( var_b6424e073ecedad2 );
     }
 }
 

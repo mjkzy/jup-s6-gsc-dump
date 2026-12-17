@@ -27,7 +27,7 @@ function function_fe852f92145c24a6()
 function function_36f7c6b5bf8ad6f4( var_17953215dd7c5f9b )
 {
     var_36f28a99b57ac10b = function_87e60ed6830d13bc( var_17953215dd7c5f9b.var_ad1e82b62ba4e049.var_1c9cb43bcf3eb16d );
-    thread function_cf75ac38fdbda3f6( var_17953215dd7c5f9b, var_36f28a99b57ac10b, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_cf75ac38fdbda3f6( var_17953215dd7c5f9b, var_36f28a99b57ac10b );
 }
 
 // Namespace namespace_90161fde3c96091c / namespace_fd6c84ecada320b

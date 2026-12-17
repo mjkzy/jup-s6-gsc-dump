@@ -13,7 +13,7 @@
 // Size: 0xa
 function function_c92dd50e8e081414()
 {
-    thread function_76d63eb8f9f0f0a6( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop> );
+    thread function_76d63eb8f9f0f0a6();
 }
 
 // Namespace namespace_bab11d5689b35eb2 / namespace_ab478f37974ac238

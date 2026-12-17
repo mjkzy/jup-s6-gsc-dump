@@ -67,7 +67,7 @@ function function_242d8b672c11da98( var_57205728d203807b )
         }
     }
 
-    thread function_7fbf6f84f5011c67( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_7fbf6f84f5011c67();
     level namespace_b6424e073ecedad2::function_b6424e073ecedad2( "�������z�J���`��؏GH�", { #var_57205728d203807b:self.var_57205728d203807b } );
     return true;
 }
@@ -98,7 +98,7 @@ function function_7fbf6f84f5011c67()
             continue;
         }
 
-        var_f2b008caa199813c thread function_a49630630332e9df( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_a49630630332e9df();
     }
 
     var_54ed0dc40829774 = undefined;
@@ -122,7 +122,7 @@ function function_a49630630332e9df()
 {
     self function_6b61992f636c116e( "���1�g", "��q)��", 0 );
     self function_d20160e05f281ec( "����k/0�؟'�I" );
-    thread function_b4ff7db0e8ac6199( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_b4ff7db0e8ac6199();
     wait 0.5;
     self function_6b61992f636c116e( "���1�g", "��\b]ih��i", 0 );
     self function_b6822a392212c77e( "��Y��������+�2" );

@@ -17,8 +17,8 @@
 // Size: 0x74
 function function_c92dd50e8e081414()
 {
-    thread function_cd52f1ea3c6bac8a( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread function_7915497c09c1ae8b( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_cd52f1ea3c6bac8a();
+    thread function_7915497c09c1ae8b();
     level.var_bfab55c68d5dee05 = "�8&��#Bq��x�z�/)�h;��@����ۅ׬�'��O�+";
     level.var_84719b7574e06844 = "�9#�(�r����E@g�gьwq���Qfx�B���";
     level.var_6d129920246627ba = "�o*��������[-��޻����X�7��'����6���9���";

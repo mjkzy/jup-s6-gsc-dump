@@ -40,7 +40,7 @@ function function_c92dd50e8e081414()
     game[ "��\n#+3V�#�9�" ] = "��X�K�";
     game[ "��kkț9SvP" ] = "�e�B� ";
     game[ "�����7����" ] = "�M\t��ۑ���#";
-    level thread function_31dc060e85f4a689( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_31dc060e85f4a689();
 
     if ( function_fbdb5fd2ac2902f( @"hash_5f60d5026cd2c8b0" ) == 1 )
     {
@@ -147,7 +147,7 @@ function function_f4c47c36c9a0f0d( var_f2b008caa199813c )
         var_fea750d6814b803d = "��A�+�O#w�χ�\"p�i�UΘ��K������]I�.&��jA��� ��@���A�{'��f�h7\ry";
         var_ce0f4078f560201b endon( "�u#���\r" );
         waitframe();
-        var_ce0f4078f560201b thread namespace_30bebe2c8fdd4f94\::function_c789cc0bd60384c2( var_2a7b976bbd2d19e + ( 0, 0, 1000 + var_2deff946a09a75e7[ var_ac0e594ac96aa3a8 ][ 2 ] ), var_2a7b976bbd2d19e, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_ce0f4078f560201b thread namespace_30bebe2c8fdd4f94\::function_c789cc0bd60384c2( var_2a7b976bbd2d19e + ( 0, 0, 1000 + var_2deff946a09a75e7[ var_ac0e594ac96aa3a8 ][ 2 ] ), var_2a7b976bbd2d19e );
         var_ce0f4078f560201b namespace_6db9b2dcda758664\::function_ecfbdc510662d42a( "�|�NWC" );
     }
 }

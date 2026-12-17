@@ -37,7 +37,7 @@ function private function_ca54f37762600466()
 // Size: 0xb
 function private function_ad3d69b62bc6fb2f()
 {
-    level thread function_7094e41874b50667( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_7094e41874b50667();
 }
 
 // Namespace namespace_40ededfb94637443 / namespace_6871c5232e155f62

@@ -24,8 +24,8 @@ function function_303a0a4b0a91563()
 // Size: 0x19b
 function function_76b312fdb8a57ebb()
 {
-    thread function_db02e333586efd39( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread function_81245ea5bddfa425( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_db02e333586efd39();
+    thread function_81245ea5bddfa425();
     self.var_14f3052ce66da740 = &function_14f3052ce66da740;
     self function_3e89eb3d8e3f1811( "�46�s�9X���#���G��", 1 );
     self.var_809957baadce26cf = 0;
@@ -84,7 +84,7 @@ function private function_81245ea5bddfa425()
         self function_cb01711839b5112d();
         self function_6b61992f636c116e( "��,�7����\rX9;V", "��\rXɝ�" );
         self function_6b61992f636c116e( "��pz�����4��", "�iai@��x_�u�f�" );
-        childthread function_f5f4ccf5cb94f03e( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        childthread function_f5f4ccf5cb94f03e();
         self waittill( "�LʇK:לX7;VF��:X��" );
         self function_6b61992f636c116e( "��,�7����\rX9;V", "�\b#Y3,�6:" );
         self function_6b61992f636c116e( "��pz�����4��", "��6����gO{YϠI" );
@@ -194,7 +194,7 @@ function private function_db02e333586efd39()
     while ( true )
     {
         self waittill( "��C/�2�;u:���։׋٭J" );
-        thread function_8689ae83937de409( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_8689ae83937de409();
         self waittill( "�ZLn�޽�G�98Y#�ʹ��2" );
     }
 }

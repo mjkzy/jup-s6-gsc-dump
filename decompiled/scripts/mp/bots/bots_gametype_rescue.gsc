@@ -49,7 +49,7 @@ function function_a342a902f130ffd8()
 {
     level.var_765b019e692c1beb = game[ "�\n+L0��ߵ�" ];
     level.var_350e53e094ac2a9f = game[ "��\n#+3V�#�9�" ];
-    thread function_ab0f485fe8acbcf6( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_ab0f485fe8acbcf6();
 }
 
 // Namespace namespace_fae9d8e79293868e / namespace_ee053ca156dc3096

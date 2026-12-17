@@ -29,17 +29,17 @@ function function_c92dd50e8e081414()
     namespace_e86e419862c2e1de\::function_c92dd50e8e081414();
     namespace_3ee2bb4833156856\::function_c92dd50e8e081414();
     namespace_3e528bdeb387613a\::function_1d2145d24b9e39f9( "��7��hW/�>`�{�Ȋף�:]8����K�Z" );
-    thread function_132a917b60035b48( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_132a917b60035b48();
     game[ "�\n+L0��ߵ�" ] = "��i�-��";
     game[ "��\n#+3V�#�9�" ] = "��X�K�";
     game[ "��kkț9SvP" ] = "�e�B� ";
     game[ "�����7����" ] = "�M\t��ۑ���#";
     level.var_8cdec1f99a15b456 = function_bebe1fb6103cc4bd( "�r}!8���7SГ", "��͙3��pr" );
     function_ce214750dc0ae4a2( @"hash_7686fcb92ccc5edb", 8 );
-    thread namespace_e292583729e26adb\::function_57be3636b97cb863( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_e292583729e26adb\::function_57be3636b97cb863();
     namespace_36f464722d326bbe\::function_6ad696ede74a0673();
     namespace_36f464722d326bbe\::function_539fff154c8d1f93();
-    thread function_6e3cce6a02667476( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_6e3cce6a02667476();
 }
 
 // Namespace namespace_d5b1d0134972bf63 / namespace_4da5c853f82df1e5
@@ -66,7 +66,7 @@ function function_6e3cce6a02667476()
     {
         level waittill( "��\nl�ܛ+�:��", var_f2b008caa199813c );
         function_da7c9335e454c032( var_f2b008caa199813c );
-        var_f2b008caa199813c thread function_5b2361e97848cabd( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_5b2361e97848cabd();
     }
 }
 

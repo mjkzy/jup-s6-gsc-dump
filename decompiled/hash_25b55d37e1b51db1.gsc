@@ -37,7 +37,7 @@ function function_69b64f047b0af1db( var_325752cb29127eeb )
     var_3c91684198954c83 = self.var_3c59090ee220ab3d.var_3c91684198954c83;
     var_3c91684198954c83.var_83f7c458a67d43 = var_31e0a58d7f56932b;
     var_3c91684198954c83.var_79f6e2f0b660a88[ var_3c91684198954c83.var_79f6e2f0b660a88.size ] = var_31e0a58d7f56932b;
-    thread function_712abddb7195a3ee( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_712abddb7195a3ee();
 }
 
 // Namespace namespace_300f1cce1122a2ea / namespace_3df563b7c04eb8eb

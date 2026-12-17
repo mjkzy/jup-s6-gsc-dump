@@ -53,7 +53,7 @@ function function_25dabcda59af1c66( var_301694ba27d93ff7, var_4eac56982b6ca449, 
     self.var_8b4a3c03a1fc6f3c.var_291f2f3c9b8b26d4.var_455bc5f6c5816328 = 0;
     self.var_8b4a3c03a1fc6f3c.var_75921b8b9c94609a = function_7509d740e35b3e5d();
     namespace_ce4d65499c0c19a1::function_d0c4ee2e05d42329( 1.0 );
-    thread function_692d3f57a32b93d9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_692d3f57a32b93d9();
     namespace_ce4d65499c0c19a1::function_8626c13b5be18c1b( "��X���M" );
     namespace_ce4d65499c0c19a1::function_64d97cf652a4d385();
     namespace_ce4d65499c0c19a1::function_714b93f3cd89e618();

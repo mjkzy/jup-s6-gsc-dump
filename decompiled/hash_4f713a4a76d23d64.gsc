@@ -39,7 +39,7 @@ function function_bcfbb1093d28dce6( var_7f0af479171bfebd, var_f3cadc51d63225c7 )
 function function_5ccebaad82aa8913()
 {
     self.var_38d388b86915db8a = [];
-    thread function_f944303a35b8b27b( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_f944303a35b8b27b();
 }
 
 // Namespace namespace_463c541c6afd19ee / namespace_61562d3eb0e80552
@@ -59,7 +59,7 @@ function private function_f944303a35b8b27b()
             self function_505b46e0e78a3eb1( self.var_f0741145f9c1046f );
         }
 
-        thread function_7674186f5ca25b0c( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_7674186f5ca25b0c();
     }
 }
 
@@ -112,7 +112,7 @@ function private function_7b781321e1c42add()
 
     if ( isdefined( var_dab568a4bfff7b13 ) )
     {
-        var_dab568a4bfff7b13 thread namespace_463c541c6afd19ee::function_f2f66a774c0f1a54( "��o ��J&yg҂Ѱ���", "�#\n���w���s�", undefined, undefined, "�Fn��ws������Z�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_dab568a4bfff7b13 thread namespace_463c541c6afd19ee::function_f2f66a774c0f1a54( "��o ��J&yg҂Ѱ���", "�#\n���w���s�", undefined, undefined, "�Fn��ws������Z�" );
         var_dab568a4bfff7b13.var_c383683308e840a7 = self;
         self.var_38d388b86915db8a = namespace_463c541c6afd19ee::function_b40b1c2c0e2b7da( self.var_38d388b86915db8a, var_dab568a4bfff7b13 );
 

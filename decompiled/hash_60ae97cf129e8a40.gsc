@@ -23,8 +23,8 @@
 // Size: 0xf1
 function function_733b23bb49feb5c3()
 {
-    level thread namespace_33ca1c63d4300adc\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread namespace_ebc037f6b65487ff\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_33ca1c63d4300adc\::function_ad3d69b62bc6fb2f();
+    level thread namespace_ebc037f6b65487ff\::function_ad3d69b62bc6fb2f();
     function_9923a531144757a( "<dev string:0>" );
 
     if ( namespace_36f464722d326bbe\::function_beff479639e6508() )

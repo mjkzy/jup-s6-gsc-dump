@@ -47,7 +47,7 @@ function function_ad3d69b62bc6fb2f()
         return;
     }
 
-    level thread function_9a7d934b60433cd9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_9a7d934b60433cd9();
 }
 
 // Namespace namespace_d3cf3492214e1e4f / namespace_8fb3ba83379e798c
@@ -69,7 +69,7 @@ function function_9a7d934b60433cd9()
     namespace_4b0406965e556711\::function_332d5751be238a30( "��NV���\r�2�Ͳ" );
     var_93fb177493bb3d9d = function_fbdb5fd2ac2902f( @"hash_7affedbe66b614ea", 300 );
     wait var_93fb177493bb3d9d;
-    level thread function_9bcdecc2b1fcc04c( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_9bcdecc2b1fcc04c();
     var_652f47620ac4713f = level.var_19829b9c94daa9c1.size;
 
     if ( var_652f47620ac4713f > 1 )

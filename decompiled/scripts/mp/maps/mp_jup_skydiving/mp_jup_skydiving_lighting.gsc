@@ -16,8 +16,8 @@
 // Size: 0x2e
 function function_c92dd50e8e081414()
 {
-    thread function_2958ecb8d21aa026( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread function_9b9701887eb61641( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_2958ecb8d21aa026();
+    thread function_9b9701887eb61641();
     level.var_1550eea978f3c08 = function_ff09ec899b4054d0();
     level.var_6df7b39edec9ac5b = function_a912a14e64a0993c();
 }

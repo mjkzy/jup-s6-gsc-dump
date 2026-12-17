@@ -29,7 +29,7 @@ function function_4350f8559421d61d()
 {
     self.var_1df61626d162210f = 0;
     self.var_54f2b36b0d0243e = -99999;
-    thread function_668d6646de9f85e6( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_668d6646de9f85e6();
 }
 
 // Namespace namespace_1df61626d162210f / namespace_cefad0e4840165ba
@@ -50,7 +50,7 @@ function function_668d6646de9f85e6()
             goto LOC_00000014;
         }
 
-        childthread function_ed919a465e89e98f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        childthread function_ed919a465e89e98f();
         function_31801ab8533ae1d8();
     }
 }

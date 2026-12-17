@@ -37,7 +37,7 @@ LOC_00000052:
 // Size: 0xa
 function function_9ac5625caf26591e()
 {
-    thread namespace_b6acd36531d49c27::function_fc7d07d4cc7ae9f1( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_b6acd36531d49c27::function_fc7d07d4cc7ae9f1();
 }
 
 // Namespace namespace_b6acd36531d49c27 / namespace_bed52b18307bf1e0
@@ -177,7 +177,7 @@ function function_71106dd668c1bcab()
     if ( istrue( namespace_b6acd36531d49c27::function_f3bb4f4911a1beb2( "��\r��;��!XkA��", "��Y꩞�1��Q��", self ) ) )
     {
         namespace_b6acd36531d49c27::function_f3bb4f4911a1beb2( "��\r��;��!XkA��", "���1�t����0R��6�:", self, 1 );
-        thread namespace_b6acd36531d49c27::function_f3bb4f4911a1beb2( "��\r��;��!XkA��", "��`�f(�\njFV��U�o������VDm", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_b6acd36531d49c27::function_f3bb4f4911a1beb2( "��\r��;��!XkA��", "��`�f(�\njFV��U�o������VDm" );
     }
 }
 
@@ -226,7 +226,7 @@ function function_e1b16133a0146153()
         var_b8bcef72b20c5461 = function_7509d740e35b3e5d();
         var_b8bcef72b20c5461.var_26947645c3a05a4a = 1;
         var_b8bcef72b20c5461.var_cadc994a4aaa5459 = "�i$�Fi1I��s�";
-        thread namespace_1fbd40990ee60ede\::function_c7b32804cb2e2ca( self.var_221820d7edce65f3, undefined, self, var_b8bcef72b20c5461, 1, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_1fbd40990ee60ede\::function_c7b32804cb2e2ca( self.var_221820d7edce65f3, undefined, self, var_b8bcef72b20c5461, 1 );
 
         while ( self function_793f941d7dff15ed() )
         {

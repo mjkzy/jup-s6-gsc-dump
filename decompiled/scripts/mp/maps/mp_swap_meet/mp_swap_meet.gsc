@@ -46,7 +46,7 @@ function function_c92dd50e8e081414()
     game[ "�����7����" ] = "�M\t��ۑ���#";
     level function_3c37e8e4377aa2b3();
     level.var_4b3eb59133e222b6 = "�F`��D��";
-    level thread function_eef2ac625010459c( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_eef2ac625010459c();
 }
 
 // Namespace namespace_26f7c0b02191bd30 / namespace_52cc23964e7edcd

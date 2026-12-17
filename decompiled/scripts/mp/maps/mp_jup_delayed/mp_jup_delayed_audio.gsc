@@ -11,7 +11,7 @@
 // Size: 0x16
 function function_c92dd50e8e081414()
 {
-    thread function_9f771ef58d17a166( "����\t!GA݁�`I/�", "��o�k#�� Z\r��,��[�i�ب", 3, /* emptypos_prescriptcall */ );
+    thread function_9f771ef58d17a166( "����\t!GA݁�`I/�", "��o�k#�� Z\r��,��[�i�ب", 3 );
 }
 
 // Namespace namespace_29cc5df4e79741f0 / namespace_8f1b04c619266ce2
@@ -26,7 +26,7 @@ function function_9f771ef58d17a166( var_eaad182af1b91884, var_15a44739190d2093, 
 
     foreach ( var_54ed0dc40829774, var_c19156f664737b47 in var_4602cb6c9dce758 )
     {
-        thread function_a0912e6a103cc3a( var_c19156f664737b47, var_15a44739190d2093, var_a37b7b45b8d7eee, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_a0912e6a103cc3a( var_c19156f664737b47, var_15a44739190d2093, var_a37b7b45b8d7eee );
     }
 
     var_54ed0dc40829774 = undefined;

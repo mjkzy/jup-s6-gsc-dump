@@ -71,7 +71,7 @@ LOC_0000002f:
     }
 
     self function_a67b12299918b6bc( "��n����-�7", 0 );
-    thread function_fd9822fcc50318a7( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_fd9822fcc50318a7();
 
     while ( true )
     {

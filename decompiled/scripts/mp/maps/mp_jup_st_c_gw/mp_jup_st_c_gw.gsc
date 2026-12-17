@@ -52,7 +52,7 @@ function function_c92dd50e8e081414()
     function_ce214750dc0ae4a2( @"hash_7686fcb92ccc5edb", 8 );
     function_ce214750dc0ae4a2( @"hash_9365c7a237edaa2f", 1 );
     namespace_a0229183a28ffd3\::function_a09bcc88c44a8d36();
-    level thread namespace_4c970d44ea63fd32\::function_c92dd50e8e081414( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_4c970d44ea63fd32\::function_c92dd50e8e081414();
     level.var_116132aa3ec0291e = 1;
     level.var_b6b69dcab8ee5c59 = 1;
     game[ "�\n+L0��ߵ�" ] = "��i�-��";

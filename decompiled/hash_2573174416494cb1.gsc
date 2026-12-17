@@ -34,7 +34,7 @@ function autoexec function_c92dd50e8e081414()
 
             if ( var_9fe9065ceed7d314.var_ac52cc3092ff1e1e namespace_6f311b9f78e8e82::function_378a89acabf82903() )
             {
-                var_9fe9065ceed7d314 thread function_5f65af64b995ff82( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                var_9fe9065ceed7d314 thread function_5f65af64b995ff82();
             }
         }
 

@@ -34,7 +34,7 @@ function function_161807de85552fb()
 {
     namespace_b6424e073ecedad2::function_8b954303a24f36e8( "��s�k�gV�̓+�����,�v�", &function_36985b9cd291d92 );
     namespace_de0969f065ce9e6c::function_8c77e60abbae83bd();
-    thread function_692d3f57a32b93d9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_692d3f57a32b93d9();
 }
 
 // Namespace namespace_de0969f065ce9e6c / namespace_42cd599857fc6c45

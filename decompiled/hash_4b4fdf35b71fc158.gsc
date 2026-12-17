@@ -171,7 +171,7 @@ function function_3bc86b6f6e18eea7( var_f3cadc51d63225c7 )
     if ( !isdefined( level.var_986acb83cc29ed77.var_e4c2d4cb4855b6fe[ var_8c7c6282b017568f ] ) )
     {
         level.var_986acb83cc29ed77.var_e4c2d4cb4855b6fe[ var_8c7c6282b017568f ] = [];
-        level thread function_d62127a5f04bf35a( var_f3cadc51d63225c7.var_221820d7edce65f3, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_d62127a5f04bf35a( var_f3cadc51d63225c7.var_221820d7edce65f3 );
     }
 
     level.var_986acb83cc29ed77.var_e4c2d4cb4855b6fe[ var_8c7c6282b017568f ][ var_f3cadc51d63225c7.var_f2b008caa199813c function_834d6e34d701302d() ] = function_9b7ff7ef73c3451a();

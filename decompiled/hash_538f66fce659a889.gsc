@@ -30,7 +30,7 @@ function function_fe852f92145c24a6()
 // Size: 0x14
 function function_1a86afc387820604( var_17953215dd7c5f9b )
 {
-    thread function_78d7a14c7dfb37c4( var_17953215dd7c5f9b, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_78d7a14c7dfb37c4( var_17953215dd7c5f9b );
 }
 
 // Namespace namespace_dbc1018dd2e067e / namespace_587d60d37119a29f

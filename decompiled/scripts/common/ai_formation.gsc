@@ -81,7 +81,7 @@ function function_73d6d4ee28a18071( var_89bc1179ee536d3, var_129f5d1ec2e3fec5, v
     foreach ( var_54ed0dc40829774, var_ce0f4078f560201b in var_129f5d1ec2e3fec5 )
     {
         var_ce0f4078f560201b function_72f3ddfe9ce296e9( level.var_c4383be682666f38[ var_89bc1179ee536d3 ] );
-        var_ce0f4078f560201b thread function_a29a8b13dcdf7efd( var_89bc1179ee536d3, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_ce0f4078f560201b thread function_a29a8b13dcdf7efd( var_89bc1179ee536d3 );
     }
 
     var_54ed0dc40829774 = undefined;

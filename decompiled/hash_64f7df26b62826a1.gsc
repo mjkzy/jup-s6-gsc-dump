@@ -42,7 +42,7 @@ function function_c1459cd4ebd856d()
     namespace_368305526c25d762::function_d761a955fc25b534( "�s����ƭĮ�nG��V2�" );
 
     /#
-        level thread function_439421327ad70eb( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_439421327ad70eb();
     #/
 }
 
@@ -82,7 +82,7 @@ function function_a428cc7d938fa416( var_f38b22e730ea1629, var_d8e110443d274922, 
     }
     else
     {
-        thread function_9f7e53b0c8a95ee( var_f38b22e730ea1629, var_d8e110443d274922, var_367301041e5f57ff, var_ecb7c97381742f16, var_f0ef9cda017e0151, var_9ab7e530409cd92b, var_ba9075040d40e82a, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_9f7e53b0c8a95ee( var_f38b22e730ea1629, var_d8e110443d274922, var_367301041e5f57ff, var_ecb7c97381742f16, var_f0ef9cda017e0151, var_9ab7e530409cd92b, var_ba9075040d40e82a );
     }
 }
 

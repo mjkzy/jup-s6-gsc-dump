@@ -36,7 +36,7 @@ function function_659c38a2f52dc596()
 {
     namespace_b6424e073ecedad2::function_8b954303a24f36e8( "��s�k�gV�̓+�����,�v�", &function_36985b9cd291d92 );
     namespace_609eb53ca299cce5::function_8c77e60abbae83bd();
-    thread function_692d3f57a32b93d9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_692d3f57a32b93d9();
 }
 
 // Namespace namespace_609eb53ca299cce5 / namespace_d072ae166408a92b
@@ -111,7 +111,7 @@ function private function_692d3f57a32b93d9()
         self waittill( "�$\r�I�������B" );
         var_495013b00a0d6f28 = self.var_47399212b3052720.var_96e932e5fc805af8[ 0 ].var_840e8a737ac7b258;
         namespace_609eb53ca299cce5::function_f1e5805da192a1ef( var_495013b00a0d6f28, "��S���", 22 );
-        thread function_931d5acb3377ff79( "�\\�g`y��c��", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_931d5acb3377ff79( "�\\�g`y��c��" );
         self waittill( "�\\�g`y��c��" );
         namespace_609eb53ca299cce5::function_f1e5805da192a1ef( undefined, "��S���" );
     }

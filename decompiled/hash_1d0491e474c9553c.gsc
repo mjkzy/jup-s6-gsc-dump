@@ -32,7 +32,7 @@ function function_fe9929b42e5a99e4()
 {
     /#
         function_cbaab1c2dd1316bc( @"hash_9dd191a7e11820fd", 0 );
-        thread function_995a6309e572cf14( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_995a6309e572cf14();
     #/
 }
 

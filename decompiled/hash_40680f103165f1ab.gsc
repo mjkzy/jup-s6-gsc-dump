@@ -37,11 +37,11 @@ function function_ad3d69b62bc6fb2f()
         if ( function_833ff7f6baa0d39b() )
         {
             function_b4775d8fc73bc544();
-            thread function_c53f0344e549edd5( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            thread function_c53f0344e549edd5();
         }
         else
         {
-            thread namespace_91fad7208d9cd856\::function_ad3d69b62bc6fb2f( &namespace_be856862625a33f5\::function_9fcc9920ba3dbe3, &namespace_b5e6108f786dfb5a\::function_8b40ab90e906603c, &namespace_be856862625a33f5\::function_b73181b6c636632f, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            thread namespace_91fad7208d9cd856\::function_ad3d69b62bc6fb2f( &namespace_be856862625a33f5\::function_9fcc9920ba3dbe3, &namespace_b5e6108f786dfb5a\::function_8b40ab90e906603c, &namespace_be856862625a33f5\::function_b73181b6c636632f );
         }
     }
 }
@@ -92,7 +92,7 @@ LOC_00000012:
     {
         var_f2b008caa199813c function_dec6429d4bf84464( "��%��I�҈GQ���@GXQS�J9�;X:J�s�����?" );
         var_f2b008caa199813c.var_56f36fd7cc3d8098 = 1;
-        thread namespace_de07b9ab09edf46a\::function_c53f0344e549edd5( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_de07b9ab09edf46a\::function_c53f0344e549edd5();
         var_f2b008caa199813c namespace_91fad7208d9cd856\::function_a73346037eb9b85f();
     }
     else

@@ -36,11 +36,11 @@ function function_c92dd50e8e081414()
         namespace_f0893f8b59f579e9\::function_3ececb453fbf07fe();
         namespace_6d31e91c26415292\::function_c92dd50e8e081414();
         namespace_609a41b1d504a8a3\::function_429e921f8ad411ff();
-        thread namespace_faa32e45e1d64c2::function_ad3d69b62bc6fb2f( 1, undefined, 1, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_faa32e45e1d64c2::function_ad3d69b62bc6fb2f( 1, undefined, 1 );
         return;
     }
 
     level namespace_7a0daa40a5650029::function_993c89b6ccce803d( "�m@�+�*����Q�3�P��@�#�)\\K9" );
-    thread namespace_614554f86e52695c\::function_b1fa4578ef08136f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_614554f86e52695c\::function_b1fa4578ef08136f();
 }
 

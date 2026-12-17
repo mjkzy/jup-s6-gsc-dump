@@ -88,7 +88,7 @@ function function_d6b90e186f5704b7( var_886abf8cf3d7854e )
         namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( "��%", undefined, 1000, "�\r����W/9�]" );
     }
 
-    thread function_ef5a2fd990a632b2( "�\r����W/9�]", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_ef5a2fd990a632b2( "�\r����W/9�]" );
     namespace_378f8281e2d12ced\::function_e23b0906b02cd179( "�\"�'�b���[�", 20 );
 }
 
@@ -101,7 +101,7 @@ function function_ef5a2fd990a632b2( var_36f28a99b57ac10b )
     self endon( "�u#���\r" );
     self endon( "��8r�M#ڊu�)%zP0�׳�/Ӄ}�" );
     self function_398b1f68d174741e();
-    childthread function_522562e28309afaa( 10, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    childthread function_522562e28309afaa( 10 );
 
     while ( true )
     {

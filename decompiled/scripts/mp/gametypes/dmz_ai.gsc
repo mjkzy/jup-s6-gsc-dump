@@ -36,8 +36,8 @@ LOC_00000036:
     function_3875866b3a6d349( 1 );
     function_4ff17efd15d01d3f( 256 );
     function_1611d0f6b5f84b9a( 700 );
-    level thread function_3c5c2e3402f0431e( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_bbbd3531ab976b5e( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_3c5c2e3402f0431e();
+    level thread function_bbbd3531ab976b5e();
 }
 
 // Namespace namespace_a94301cfd15abd9b / namespace_b27abd42d87cb8c0

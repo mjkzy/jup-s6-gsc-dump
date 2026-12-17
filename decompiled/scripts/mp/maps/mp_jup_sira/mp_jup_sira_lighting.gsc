@@ -17,7 +17,7 @@
 // Size: 0x11
 function function_c92dd50e8e081414()
 {
-    thread function_2958ecb8d21aa026( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_2958ecb8d21aa026();
     function_448f852a8710b8ea();
 }
 
@@ -62,7 +62,7 @@ function function_bfd6485208f4b621( var_f3cadc51d63225c7 )
 
     foreach ( var_54ed2dc40829bda, var_827c2f92b949936 in level.var_840b0efad7cd12bf )
     {
-        var_827c2f92b949936 thread function_e05a4e827e4d647a( var_af0a7c0e5e820011, 0, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_827c2f92b949936 thread function_e05a4e827e4d647a( var_af0a7c0e5e820011, 0 );
     }
 
     var_54ed2dc40829bda = undefined;

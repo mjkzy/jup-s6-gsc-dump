@@ -26,7 +26,7 @@ function function_ad3d69b62bc6fb2f()
     #/
 
     function_3cc3de7db472c9e7( "��\"/��" );
-    level thread function_2366683817cdb090( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_2366683817cdb090();
 }
 
 // Namespace namespace_438781effce634d4 / namespace_2c19af30dc7a566c
@@ -128,7 +128,7 @@ function function_2366683817cdb090()
         }
     #/
 
-    level thread function_758e9c2961fa23e0( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_758e9c2961fa23e0();
 
     foreach ( var_54ed0dc40829774, var_f90358454413407f in level.var_69def5c06e03559 )
     {
@@ -146,7 +146,7 @@ function function_2366683817cdb090()
             var_b62c52ef1b5e3a49 = level.var_737572a27a1ca724;
         }
 
-        level thread namespace_e4a5fcd525f0b19b\::function_cfc9450e66ed2c1b( var_b62c52ef1b5e3a49, var_f90358454413407f, undefined, undefined, undefined, "��\b��kK�j�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread namespace_e4a5fcd525f0b19b\::function_cfc9450e66ed2c1b( var_b62c52ef1b5e3a49, var_f90358454413407f, undefined, undefined, undefined, "��\b��kK�j�" );
     }
 
     var_54ed0dc40829774 = undefined;

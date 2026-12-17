@@ -26,7 +26,7 @@ function function_ad3d69b62bc6fb2f()
         if ( function_fbdb5fd2ac2902f( @"hash_50363b4004713d67" ) )
         {
             level.var_401483e4ec1e51d0.var_84cc26fcabcafce7 = &function_9856971a6bda1bea;
-            level thread namespace_4d62562249d2171e\::function_a5ff5e1965faf40e( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            level thread namespace_4d62562249d2171e\::function_a5ff5e1965faf40e();
         }
     }
 }

@@ -62,7 +62,7 @@ function function_306feec3952fc2ef( var_eb81d0d8f22175 )
     }
 
     namespace_2b7d0556a98cd96::function_ac90fa5cc0a80298( "���+�7g�K���칃" );
-    thread function_ed0aa045ccc205dd( var_5090aa0e7287800a, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_ed0aa045ccc205dd( var_5090aa0e7287800a );
 }
 
 // Namespace namespace_2b7d0556a98cd96 / namespace_327b19764ab26912
@@ -109,7 +109,7 @@ function private function_7ed594e1ada9063e( var_2ae01f9836c08415, var_41f4445da3
         return;
     }
 
-    thread function_c2de30ecd5f08178( var_41f4445da3ba6566, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_c2de30ecd5f08178( var_41f4445da3ba6566 );
     var_d5685b7baee6505e = self function_7f19025a98976973( self.var_35bcbbe0ba774121 );
     var_268a2463fa58d460 = var_2ae01f9836c08415 - var_d5685b7baee6505e;
 
@@ -127,7 +127,7 @@ function private function_7ed594e1ada9063e( var_2ae01f9836c08415, var_41f4445da3
     var_43957ae1526916df = ( 0.5 * var_550768b5349e3d11 * function_be17571b6af76ad2( var_455bc5f6c5816328 ) + var_268a2463fa58d460[ 2 ] ) / var_455bc5f6c5816328;
     var_268a2463fa58d460 = function_14adc0ea67fc5d95( ( var_268a2463fa58d460[ 0 ], var_268a2463fa58d460[ 1 ], 0 ) );
     var_5f47fa902fd981f1 = function_9a10e3e7bf8b0740( self.var_bc0ea58ae7f0fc45, var_d5685b7baee6505e, ( var_268a2463fa58d460[ 0 ] * 700, var_268a2463fa58d460[ 1 ] * 700, var_43957ae1526916df ), 8, self );
-    var_5f47fa902fd981f1 thread function_6dd93827edeb79f0( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    var_5f47fa902fd981f1 thread function_6dd93827edeb79f0();
 }
 
 // Namespace namespace_2b7d0556a98cd96 / namespace_327b19764ab26912
@@ -137,7 +137,7 @@ function private function_7ed594e1ada9063e( var_2ae01f9836c08415, var_41f4445da3
 function private function_6dd93827edeb79f0()
 {
     self endon( "���_d�����" );
-    childthread function_e87ce79d38fbd53f( "�u#���\r", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    childthread function_e87ce79d38fbd53f( "�u#���\r" );
     self waittill( "�%䷦+�іʯ��8���86��+'", var_1d9fb21b4f3023f3 );
 
     if ( function_3bba92c48cdb30ec( var_1d9fb21b4f3023f3 ) )

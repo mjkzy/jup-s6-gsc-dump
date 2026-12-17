@@ -56,7 +56,7 @@ function function_7f13a1d25af45f64()
                 continue;
             }
 
-            var_f2b008caa199813c thread function_50671850efded058( self, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            var_f2b008caa199813c thread function_50671850efded058( self );
         }
 
         var_54ed0dc40829774 = undefined;
@@ -76,13 +76,13 @@ function function_50671850efded058( var_f2b008caa199813c )
 
     if ( self != var_f2b008caa199813c )
     {
-        var_f2b008caa199813c thread namespace_271864dbf821135c::function_366980b6a8796ae( #"hash_aa59ced8c6dda32d", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread namespace_271864dbf821135c::function_366980b6a8796ae( #"hash_aa59ced8c6dda32d" );
     }
 
     self function_cf4a59a7da29163f( "�.-��K:�I0���?w�'", 1 );
     namespace_271864dbf821135c::function_a5d3c1702980ed84( "������-��G����ܣ9V�{2" );
     self function_3db5ea986e1f62b5( "�u����ݩ���g�g�x" );
-    thread function_727a40f6ab6520c( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_727a40f6ab6520c();
     wait 5;
     self function_3db5ea986e1f62b5( "��O����j�@����f�" );
     self notify( "������g��'��lm�w," );

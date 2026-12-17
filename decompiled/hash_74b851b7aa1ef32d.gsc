@@ -106,7 +106,7 @@ function function_558e5516ee7925aa( var_c7cba7d0db108110 )
 
     if ( isdefined( var_bf6a1a3c5a542a3a ) )
     {
-        thread namespace_48a08c5037514e04\::function_366980b6a8796ae( var_c7cba7d0db108110, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, 1, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_48a08c5037514e04\::function_366980b6a8796ae( var_c7cba7d0db108110, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, undefined, 1 );
     }
 }
 

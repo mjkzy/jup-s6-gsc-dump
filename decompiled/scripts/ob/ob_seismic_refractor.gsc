@@ -139,7 +139,7 @@ function private function_cbbab99365ff243f( var_f2b008caa199813c )
 // Size: 0x67
 function private function_d62d4fe8da417ddd( var_f2b008caa199813c )
 {
-    thread function_f083c5f7558264f4( var_f2b008caa199813c, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_f083c5f7558264f4( var_f2b008caa199813c );
 
     foreach ( var_54ed2dc40829bda, var_cfc28598af783b4b in self.var_8b222c47a4c5bc24 )
     {

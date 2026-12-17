@@ -63,7 +63,7 @@ function function_e366f768381eb363()
 
     if ( game[ "�N�k��X:+%V7��9Y" ].var_170bf51dbc7bc7ba )
     {
-        thread function_c197c8f84a75b476( self, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_c197c8f84a75b476( self );
     }
 }
 
@@ -198,7 +198,7 @@ function function_bc001c2ebd383fff()
 
     function_9f5611f9df9b6bee( var_a1b29777f1d4d2dc );
     function_9923a531144757a( "<dev string:8>" );
-    level thread namespace_d576b6dc7cef9c62\::function_236fb1c819bcd1f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_d576b6dc7cef9c62\::function_236fb1c819bcd1f();
 }
 
 // Namespace namespace_696acabe96023fa6 / namespace_78664ff0ec715b75

@@ -39,7 +39,7 @@ function function_2a31a579270a3a95()
             var_e59efdfaa45671af = 500;
         }
 
-        var_6b0b803400a6db3 thread function_a41a4c9aabd6ba66( var_e59efdfaa45671af, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_6b0b803400a6db3 thread function_a41a4c9aabd6ba66( var_e59efdfaa45671af );
     }
 
     var_54ed0dc40829774 = undefined;

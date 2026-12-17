@@ -25,13 +25,13 @@ function function_ad6fde6a4dc38d62()
         {
             case #"hash_f6ab701adbab8ee":
                 var_4c561d08d8d8ace4.var_684fe18b13b38981 = 1.1;
-                var_4c561d08d8d8ace4 thread function_76e800296b2f9057( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                var_4c561d08d8d8ace4 thread function_76e800296b2f9057();
                 break;
             case #"hash_b53ae7f76fa3f3ed":
-                var_4c561d08d8d8ace4 thread namespace_91faf49cc72f0b47::function_b8554b5efa2488b0( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                var_4c561d08d8d8ace4 thread namespace_91faf49cc72f0b47::function_b8554b5efa2488b0();
                 break;
             case #"hash_badd0faf7f7ec594":
-                var_4c561d08d8d8ace4 thread function_c68de1abc965cc8( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                var_4c561d08d8d8ace4 thread function_c68de1abc965cc8();
                 break;
             default:
                 break;
@@ -48,7 +48,7 @@ function function_ad6fde6a4dc38d62()
         switch ( var_3c481c9f5e43f814.var_27dfedf925c290bf )
         {
             case #"hash_badd0faf7f7ec594":
-                var_3c481c9f5e43f814 thread function_9b6351833e5d2963( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                var_3c481c9f5e43f814 thread function_9b6351833e5d2963();
                 break;
             default:
                 break;

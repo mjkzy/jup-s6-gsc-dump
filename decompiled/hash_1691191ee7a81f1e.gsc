@@ -17,8 +17,8 @@
 // Size: 0x17
 function function_9642c94f003bc908()
 {
-    thread function_4350f8559421d61d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread namespace_b83014d8f7173cb5::function_492b4dec632917ec( "�y��-�N��4�{�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_4350f8559421d61d();
+    thread namespace_b83014d8f7173cb5::function_492b4dec632917ec( "�y��-�N��4�{�" );
 }
 
 // Namespace namespace_b83014d8f7173cb5 / namespace_7ca3ed5b6519e0a4

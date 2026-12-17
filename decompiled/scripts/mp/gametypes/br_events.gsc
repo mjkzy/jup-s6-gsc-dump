@@ -25,22 +25,22 @@ function function_23f2cca35a53bf6a()
 
     if ( var_99015e34f2ad75f & 1 )
     {
-        thread function_b67ddffbea78789e( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_b67ddffbea78789e();
     }
 
     if ( var_99015e34f2ad75f & 2 )
     {
-        thread function_b67ddefbea78766b( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_b67ddefbea78766b();
     }
 
     if ( var_99015e34f2ad75f & 4 )
     {
-        thread function_b67dddfbea787438( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_b67dddfbea787438();
     }
 
     if ( var_99015e34f2ad75f & 8 )
     {
-        thread function_b67de4fbea78839d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_b67de4fbea78839d();
     }
 }
 
@@ -134,7 +134,7 @@ function function_b67ddffbea78789e( var_4f105563ca74cf73 )
 
         var_972d1889bbe8cc7c = function_4d9a080429f7bcd0( var_f519f16439798fc9.var_cefc229ff6de3343, var_f2b008caa199813c.var_cefc229ff6de3343 );
         var_93fb177493bb3d9d = var_972d1889bbe8cc7c / var_a80d06a72abbb6cc;
-        var_f2b008caa199813c thread function_33f017fa9e2137b1( var_93fb177493bb3d9d, var_a4b40c6df88184d5, var_4f105563ca74cf73, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_33f017fa9e2137b1( var_93fb177493bb3d9d, var_a4b40c6df88184d5, var_4f105563ca74cf73 );
     }
 
     var_54ed0dc40829774 = undefined;

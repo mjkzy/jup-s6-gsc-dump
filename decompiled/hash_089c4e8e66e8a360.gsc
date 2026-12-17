@@ -13,7 +13,7 @@
 // Size: 0x26
 function function_1efd3ef097bc71ef( var_f2b008caa199813c, var_4fc3ebd0a2f2e41f, var_4b930e7c10433564 )
 {
-    thread function_52d6054e90ed0551( var_f2b008caa199813c, var_4fc3ebd0a2f2e41f, var_4b930e7c10433564, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop> );
+    thread function_52d6054e90ed0551( var_f2b008caa199813c, var_4fc3ebd0a2f2e41f, var_4b930e7c10433564 );
 }
 
 // Namespace namespace_39a53563bf72cee5 / namespace_ece84bc21c1cad6c

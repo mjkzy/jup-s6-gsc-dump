@@ -32,7 +32,7 @@ function function_ad3d69b62bc6fb2f()
 
     if ( function_fbdb5fd2ac2902f( @"hash_af186b5cfdb2e7c0", 1 ) )
     {
-        thread function_d963b1c1ea4328e6( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_d963b1c1ea4328e6();
     }
 }
 

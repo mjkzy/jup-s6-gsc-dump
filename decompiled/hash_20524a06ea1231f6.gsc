@@ -19,7 +19,7 @@
 // Size: 0x2d
 function function_15b91450d5e5b2e3( var_1df6de077e30f8c2, var_fe59c44529c721a0 )
 {
-    level thread namespace_2e3ee09106b36548::function_f3a23df892bf82f6( "�K��ʱZ6�˾���2���", var_1df6de077e30f8c2, var_fe59c44529c721a0, &function_fb85ff56425bfefe, &function_f252b4813a411be8, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_2e3ee09106b36548::function_f3a23df892bf82f6( "�K��ʱZ6�˾���2���", var_1df6de077e30f8c2, var_fe59c44529c721a0, &function_fb85ff56425bfefe, &function_f252b4813a411be8 );
 }
 
 // Namespace namespace_2e3ee09106b36548 / namespace_ec03fe4c25da9c9e

@@ -67,7 +67,7 @@ function function_b6f69d3336218238()
         namespace_9e48e5655d984ef0::function_fe953f000498048f();
         namespace_9e48e5655d984ef0::function_ff72cf17a0a5fac();
         namespace_9e48e5655d984ef0::function_781d567ca3db5852();
-        thread function_8d19261815178038( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_8d19261815178038();
     #/
 }
 

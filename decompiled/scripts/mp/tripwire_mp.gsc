@@ -34,6 +34,6 @@ function function_ea6c096b9b96dcc3( var_f2b008caa199813c, var_801c53c0ed06495b )
 // Size: 0x25
 function function_9cf9b16757a90bfc( var_f2b008caa199813c, var_801c53c0ed06495b )
 {
-    var_f2b008caa199813c thread namespace_48a08c5037514e04\::function_366980b6a8796ae( #"hash_8ebedeb366a503f7", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    var_f2b008caa199813c thread namespace_48a08c5037514e04\::function_366980b6a8796ae( #"hash_8ebedeb366a503f7" );
 }
 

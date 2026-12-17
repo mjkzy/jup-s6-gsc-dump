@@ -34,7 +34,7 @@ function function_ad3d69b62bc6fb2f()
     level.var_4ea3e75e13f80da0 = function_ab10a695b43fc2b4( @"hash_ca4ce52ff089426", 0.2 );
     level.var_b726ca5fbb4df39f = namespace_36f464722d326bbe\::function_7d04fc91bee2ccd1();
     function_83d654133c70810e( level.var_b726ca5fbb4df39f, "��ۢ��ЋY��wW�()E�" );
-    level thread function_fed44e6ad46e8825( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_fed44e6ad46e8825();
 }
 
 // Namespace namespace_dcdf1982ed3fb5af / namespace_4cd6e0abb58d4200

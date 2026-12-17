@@ -19,7 +19,7 @@ function function_8fe71ba980fd6749()
 
     foreach ( var_54ed0dc40829774, var_e749829cd971c69d in var_dada11d7451d2e6 )
     {
-        var_e749829cd971c69d thread function_4c1e29fbd2f64593( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_e749829cd971c69d thread function_4c1e29fbd2f64593();
     }
 
     var_54ed0dc40829774 = undefined;

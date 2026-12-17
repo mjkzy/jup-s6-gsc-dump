@@ -51,7 +51,7 @@ function function_84c0e1e271bafa7b( var_7f99bc1f14808866, var_b15088d5cc05c0f9 )
 // Size: 0x13
 function function_3894840410c9bf11( var_f3cadc51d63225c7 )
 {
-    thread function_c4ef2862368cd25b( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_c4ef2862368cd25b();
 }
 
 // Namespace namespace_fd7d952a8a7decb8 / namespace_a56834c83a5b0f07

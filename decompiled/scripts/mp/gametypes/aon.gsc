@@ -39,7 +39,7 @@ function function_c92dd50e8e081414()
     {
         level.var_a38801bd1155e447 = &function_a38801bd1155e447;
         [[ level.var_a38801bd1155e447 ]]();
-        level thread namespace_8bc51f03a28343f9::function_23cf7fda4c03a48d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread namespace_8bc51f03a28343f9::function_23cf7fda4c03a48d();
     }
     else
     {

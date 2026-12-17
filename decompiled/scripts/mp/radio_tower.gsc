@@ -27,7 +27,7 @@ function private autoexec function_ff5d6bd3bfad980c()
 function private function_13dad5c9339829d7()
 {
     /#
-        level thread function_a2551378bc08f089( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_a2551378bc08f089();
     #/
 }
 
@@ -64,7 +64,7 @@ function function_bfe75e4a1ee58ef( var_dedb65f72361d44e, var_f2b008caa199813c )
 function function_a2551378bc08f089()
 {
     /#
-        thread function_e1ac401f0f3bf679( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_e1ac401f0f3bf679();
         waitframe();
         namespace_b032b0cc17b10064\::function_6e7290c8ee4f558b( "<dev string:0>" );
         namespace_b032b0cc17b10064\::function_b2159fbbd7ac094e( "<dev string:1>", @"hash_1d2ba00bff4b4bf8" );

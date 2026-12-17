@@ -31,7 +31,7 @@ function function_210b4d286feae145()
     self endon( "��2�7�������" );
     level endon( "�7_+��Qp��8" );
     self waittill( "�����_�+��" );
-    thread function_82e6f3bac838a703( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_82e6f3bac838a703();
 }
 
 // Namespace namespace_aedee6a379ec09b9 / namespace_b08dd2d4e74abdfa

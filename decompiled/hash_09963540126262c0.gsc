@@ -25,7 +25,7 @@ function function_69b64f047b0af1db( var_e59efdfaa45671af )
 
     if ( !isdefined( level.var_3c59090ee220ab3d.var_79f6e2f0b660a88.var_5b25e7620e424cb2 ) )
     {
-        level thread function_f1f01b106bb7bd95( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_f1f01b106bb7bd95();
     }
 }
 

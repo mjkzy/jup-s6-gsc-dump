@@ -59,7 +59,7 @@ function function_e8ab535c260b2949( var_f107bedf52c7f562, var_f0500919d8c387b9, 
     #/
 
     wait 5;
-    level thread namespace_d576b6dc7cef9c62\::function_f76977404933afae( var_f107bedf52c7f562, var_f0500919d8c387b9, undefined, var_64881be131e45790, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_d576b6dc7cef9c62\::function_f76977404933afae( var_f107bedf52c7f562, var_f0500919d8c387b9, undefined, var_64881be131e45790 );
 }
 
 // Namespace namespace_8c8677d2a078818d / namespace_f77f8b2f20f85e34

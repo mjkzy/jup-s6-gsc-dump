@@ -35,7 +35,7 @@ function private function_45f38d9c4f09112b()
 function private function_e726b604876ebd84()
 {
     /#
-        thread function_945e8b4a4a05b526( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_945e8b4a4a05b526();
     #/
 }
 

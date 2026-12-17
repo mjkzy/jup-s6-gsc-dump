@@ -20,19 +20,19 @@ function function_5ad32ab5f21ddf93( var_4eac56982b6ca449, var_f3cadc51d63225c7 )
 
     if ( var_f3cadc51d63225c7.size == 1 )
     {
-        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], undefined, undefined, "�\b���EU)", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], undefined, undefined, "�\b���EU)" );
     }
     else if ( var_f3cadc51d63225c7.size == 2 )
     {
-        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], var_f3cadc51d63225c7[ 1 ], undefined, "�\b���EU)", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], var_f3cadc51d63225c7[ 1 ], undefined, "�\b���EU)" );
     }
     else if ( var_f3cadc51d63225c7.size == 3 )
     {
-        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], var_f3cadc51d63225c7[ 1 ], var_f3cadc51d63225c7[ 2 ], "�\b���EU)", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], var_f3cadc51d63225c7[ 1 ], var_f3cadc51d63225c7[ 2 ], "�\b���EU)" );
     }
     else if ( var_f3cadc51d63225c7.size == 4 )
     {
-        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], var_f3cadc51d63225c7[ 1 ], var_f3cadc51d63225c7[ 2 ], var_f3cadc51d63225c7[ 3 ], /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_d3b312ec98e9299b\::function_f79b7b44c8bbff1( var_f3cadc51d63225c7[ 0 ], var_f3cadc51d63225c7[ 1 ], var_f3cadc51d63225c7[ 2 ], var_f3cadc51d63225c7[ 3 ] );
     }
     else
     {

@@ -20,7 +20,7 @@
 function function_58adef5faf094375()
 {
     level.var_dfee642d94e9a227 = [];
-    level thread function_12d0f398c50fd950( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_12d0f398c50fd950();
 }
 
 // Namespace namespace_3ffbdf8bac74c31e / namespace_73f07f62510f0f5b

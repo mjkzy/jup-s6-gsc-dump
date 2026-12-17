@@ -11,8 +11,8 @@
 // Size: 0x2a
 function function_c92dd50e8e081414()
 {
-    thread function_fea0f3c4cd1b7548( "��+\"��Pn[��h٘�W�a", "��¶�}�k:�����Ks�ؾ����V��c", 5, /* emptypos_prescriptcall */ );
-    thread function_9f771ef58d17a166( "����\t!GA݁�`I/�", "��X���V�:���ڥ7�k��,��F�", 3, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop> );
+    thread function_fea0f3c4cd1b7548( "��+\"��Pn[��h٘�W�a", "��¶�}�k:�����Ks�ؾ����V��c", 5 );
+    thread function_9f771ef58d17a166( "����\t!GA݁�`I/�", "��X���V�:���ڥ7�k��,��F�", 3 );
 }
 
 // Namespace namespace_3c5bc7b4b3305080 / namespace_cba6c4b3a2979a8c
@@ -50,7 +50,7 @@ function function_9f771ef58d17a166( var_eaad182af1b91884, var_15a44739190d2093, 
 
     foreach ( var_54ed0dc40829774, var_c19156f664737b47 in var_4602cb6c9dce758 )
     {
-        thread function_a0912e6a103cc3a( var_c19156f664737b47, var_15a44739190d2093, var_a37b7b45b8d7eee, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_a0912e6a103cc3a( var_c19156f664737b47, var_15a44739190d2093, var_a37b7b45b8d7eee );
     }
 
     var_54ed0dc40829774 = undefined;

@@ -11,7 +11,7 @@
 // Size: 0x73
 function function_194f4ef43fea07dc( var_f2b008caa199813c )
 {
-    thread function_2b593d9757d3f47c( var_f2b008caa199813c, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop> );
+    thread function_2b593d9757d3f47c( var_f2b008caa199813c );
 
     if ( isdefined( level.var_11fecf0f56c21d57 ) )
     {

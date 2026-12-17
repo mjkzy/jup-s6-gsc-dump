@@ -23,6 +23,6 @@
 // Size: 0xb
 function private function_ad3d69b62bc6fb2f()
 {
-    level thread namespace_143053cbd5a5349c\::function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_143053cbd5a5349c\::function_ad3d69b62bc6fb2f();
 }
 

@@ -25,7 +25,7 @@ function function_abeab68e34b24949()
 // Size: 0x18
 function function_36acc07bbc238f35()
 {
-    thread function_9d1c07a68cda90d2( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_9d1c07a68cda90d2();
     self.var_c8de7f73babe502d = &function_c8de7f73babe502d;
 }
 
@@ -110,7 +110,7 @@ function private function_9d1c07a68cda90d2()
     {
         self waittill( "���k��ʕnG�9:��" );
         function_b1e744c326fc0159( self.var_f0741145f9c1046f );
-        thread function_24db30577155f620( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_24db30577155f620();
         self waittill( "��&֬�YYY7FV�" );
         self.var_4507177651176666 = 0;
         self.var_a97ac004f00c5df9 = 0;

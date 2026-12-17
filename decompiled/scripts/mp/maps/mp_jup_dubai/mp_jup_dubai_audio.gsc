@@ -11,7 +11,7 @@
 // Size: 0x16
 function function_c92dd50e8e081414()
 {
-    thread function_bff236de5d3b85ba( "����c��/��1S���ڡ��_��", "�w!�{�q?;I�c�g��}K���;v�\nIO�n ��", 3, /* emptypos_prescriptcall */ );
+    thread function_bff236de5d3b85ba( "����c��/��1S���ڡ��_��", "�w!�{�q?;I�c�g��}K���;v�\nIO�n ��", 3 );
 }
 
 // Namespace namespace_bf830bafc40f562b / namespace_2e668fe54ca19f3c

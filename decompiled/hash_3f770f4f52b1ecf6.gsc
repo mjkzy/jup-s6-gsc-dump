@@ -23,12 +23,12 @@ function function_1bdc76359002a87d()
 // Size: 0x2f
 function function_6c1e0eb333fee7fe()
 {
-    thread function_d2c67316e3340d42( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread function_517868cbd5c81d7f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_d2c67316e3340d42();
+    thread function_517868cbd5c81d7f();
     self endon( "�u#���\r" );
     self endon( "��2�7�������" );
     self endon( "�����+1 ���XAҨ/Ok��" );
-    childthread function_6a4d394e7f9fc34e( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    childthread function_6a4d394e7f9fc34e();
 }
 
 // Namespace namespace_359eabeed0aa16a9 / namespace_6215040ccc256734
@@ -43,14 +43,14 @@ function function_6a4d394e7f9fc34e()
         {
             if ( isdefined( level.var_ca0f41fe9610167a ) && level.var_ca0f41fe9610167a )
             {
-                childthread function_844dc249ef1b3a5e( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                childthread function_844dc249ef1b3a5e();
             }
             else
             {
-                childthread function_48c1bb804931bb07( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                childthread function_48c1bb804931bb07();
             }
 
-            childthread function_808cd37a5a40862d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            childthread function_808cd37a5a40862d();
         }
 
         self waittill( "�9w�����l�,7��" );
@@ -103,7 +103,7 @@ function function_48c1bb804931bb07()
 function function_844dc249ef1b3a5e()
 {
     self endon( "�9w�����l�,7��" );
-    thread function_46d948b40cc362dc( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_46d948b40cc362dc();
     var_b1d14b08356125bf = namespace_359eabeed0aa16a9::function_a0e1863bdee9be40( 1, 1, 1, 0, 0, 1, 0, 0, 0, 0 );
 
     while ( true )
@@ -115,7 +115,7 @@ function function_844dc249ef1b3a5e()
             waitframe();
         }
 
-        thread function_3e83a8605613947c( var_b1d14b08356125bf, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_3e83a8605613947c( var_b1d14b08356125bf );
 
     LOC_00000050:
         if ( !isdefined( level.var_8d206297c3cb29d4 ) )
@@ -159,7 +159,7 @@ function function_3e83a8605613947c( var_b1d14b08356125bf )
 function function_46d948b40cc362dc()
 {
     var_8963df9eb4aa344b = undefined;
-    thread function_86dae4285c17eba2( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_86dae4285c17eba2();
 
     while ( true )
     {
@@ -189,7 +189,7 @@ function function_46d948b40cc362dc()
 
         var_8963df9eb4aa344b = var_80c53303fb317fe2;
         waittillframeend();
-        thread function_1e14956a236da6d8( var_80c53303fb317fe2, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_1e14956a236da6d8( var_80c53303fb317fe2 );
     }
 }
 

@@ -53,9 +53,9 @@ function function_f3cadc51d63225c7()
     namespace_9a8cc0e0b9d06106::function_b1d0ec5af4fb9315( "�qI��)�op�g" );
     var_ac0e434ac96a7346 function_cfc28598af783b4b( 1, "�LP", var_ac0e434ac96a7346 );
     namespace_9a8cc0e0b9d06106::function_b1d0ec5af4fb9315( "�z�\r�h���Z�'�Fb�+" );
-    thread function_cfc28598af783b4b( 1, "�LP", var_ac0e434ac96a7346, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_cfc28598af783b4b( 1, "�LP", var_ac0e434ac96a7346 );
     namespace_9a8cc0e0b9d06106::function_b1d0ec5af4fb9315( "����,��R}��z�#@�b" );
-    var_ac0e434ac96a7346 thread function_cfc28598af783b4b( 1, "�LP", var_ac0e434ac96a7346, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    var_ac0e434ac96a7346 thread function_cfc28598af783b4b( 1, "�LP", var_ac0e434ac96a7346 );
     var_ac0e584ac96aa175 = &function_cfc28598af783b4b;
     namespace_9a8cc0e0b9d06106::function_b1d0ec5af4fb9315( "�y�U\nnzS��r=�y�s" );
     thread [[ var_ac0e584ac96aa175 ]]( 1, "�LP", var_ac0e434ac96a7346 );

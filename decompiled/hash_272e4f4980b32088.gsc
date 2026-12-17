@@ -131,7 +131,7 @@ function private function_c0aafded157c2f8a( var_f3cadc51d63225c7 )
         self.var_897a47b0de73e14d = function_60ec71076d4f96b6();
     }
 
-    thread namespace_6db9b2dcda758664\::function_c92dd50e8e081414( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_6db9b2dcda758664\::function_c92dd50e8e081414();
     namespace_e124d8b75dab4be0\::function_8b12ae0a37fc5ece( "�d:���19��ÀS", &function_a7dc8702a26f1e8d );
 }
 

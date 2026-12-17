@@ -26,7 +26,7 @@ function function_c92dd50e8e081414( var_97282c14346a7fcf, var_cdda4278f5259f6d )
 
     namespace_dd29d74fb1910ea7::function_53f9cfa02ee2daae( "�� �{��#�7���a�6ۯ�&�]���]x�w�+" );
     var_ac0e434ac96a7346 = function_7509d740e35b3e5d();
-    level thread function_4ef2b1ea302d24fb( var_cdda4278f5259f6d, var_ac0e434ac96a7346, "�� �{��#�7���a�6ۯ�&�]���]x�w�+", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_4ef2b1ea302d24fb( var_cdda4278f5259f6d, var_ac0e434ac96a7346, "�� �{��#�7���a�6ۯ�&�]���]x�w�+" );
 
     if ( !namespace_dd29d74fb1910ea7::function_3e08d5007388a5be() )
     {
@@ -50,8 +50,8 @@ function function_4ef2b1ea302d24fb( var_cdda4278f5259f6d, var_ac0e434ac96a7346, 
 
     var_ac0e434ac96a7346 namespace_dd29d74fb1910ea7::function_ce3a75936a5bfb94( var_cdda4278f5259f6d, "�� �{��#�7���a�6ۯ�&�]���]x�w�+" );
     namespace_dd29d74fb1910ea7::function_e717d998f495b6c6( var_ac0e434ac96a7346 );
-    level thread function_754058aa41c6ab75( var_ac0e434ac96a7346, var_cdda4278f5259f6d, var_ce173d78f5680530, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread namespace_dd29d74fb1910ea7::function_b7aad851c65802b0( var_ac0e434ac96a7346, "�� �{��#�7���a�6ۯ�&�]���]x�w�+", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_754058aa41c6ab75( var_ac0e434ac96a7346, var_cdda4278f5259f6d, var_ce173d78f5680530 );
+    level thread namespace_dd29d74fb1910ea7::function_b7aad851c65802b0( var_ac0e434ac96a7346, "�� �{��#�7���a�6ۯ�&�]���]x�w�+" );
 }
 
 // Namespace namespace_dd29d74fb1910ea7 / namespace_6802e73310a37df6

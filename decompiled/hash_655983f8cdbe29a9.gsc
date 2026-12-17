@@ -28,7 +28,7 @@ function function_6a7daea470efc1d9()
     namespace_2554c2c2cdfe946a::function_8b5b2a3392fc7e2a( "�}:���%h@��", &function_a04e24f1e02f64a3 );
     namespace_2554c2c2cdfe946a::function_8b5b2a3392fc7e2a( "�m���'��(@:", &function_364921384956c883 );
     namespace_2554c2c2cdfe946a::function_8b5b2a3392fc7e2a( "��I(��sUI$�", &function_74463513226ae6d8 );
-    level thread function_926d53d0ef3b934f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_926d53d0ef3b934f();
 }
 
 // Namespace namespace_2554c2c2cdfe946a / namespace_b4d282b6f16e6a67

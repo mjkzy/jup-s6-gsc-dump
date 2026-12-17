@@ -15,7 +15,7 @@
 // Size: 0x5c
 function function_7f1a5cba2db537c5()
 {
-    thread function_abafe9cd03c2c0ab( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_abafe9cd03c2c0ab();
     self.var_f5f3d824a53fcf0b.var_d182b3cdaa8e3be7 = 3000;
     self.var_f5f3d824a53fcf0b.var_d1a5a1cdaab45c09 = 5000;
     self.var_f5f3d824a53fcf0b.var_4a850e88a81da5f9 = 7;

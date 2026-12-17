@@ -22,7 +22,7 @@ function function_ad3d69b62bc6fb2f()
         return;
     }
 
-    thread function_387228c079399606( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_387228c079399606();
 }
 
 // Namespace namespace_707f4e559a586342 / namespace_2c9cb80adc9e5a31
@@ -42,7 +42,7 @@ function function_387228c079399606()
 
         if ( isdefined( var_fdb3e627b5201317.var_54391427b2d54068 ) )
         {
-            var_fdb3e627b5201317 thread function_776e0185df41fb73( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            var_fdb3e627b5201317 thread function_776e0185df41fb73();
         }
     }
 

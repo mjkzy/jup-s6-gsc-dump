@@ -18,8 +18,8 @@
 // Size: 0x17
 function function_c9cfdf276fba4138()
 {
-    thread function_4350f8559421d61d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread namespace_787d03193ebf9e5::function_492b4dec632917ec( "���X�XH�9S�;h�\b�\b�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_4350f8559421d61d();
+    thread namespace_787d03193ebf9e5::function_492b4dec632917ec( "���X�XH�9S�;h�\b�\b�" );
 }
 
 // Namespace namespace_787d03193ebf9e5 / namespace_a63df633a0ba2866
@@ -57,7 +57,7 @@ function function_cccdb1b3d660c940()
     {
         var_f2b008caa199813c namespace_6b5aa03401077c0::function_c9d0b43701bdba00( "��ͬ������+" );
         var_f2b008caa199813c function_161ac8f19725e406( var_f2b008caa199813c.var_c1229a908e2f8c21 );
-        var_f2b008caa199813c.<error field> = undefined;
+        var_f2b008caa199813c.var_c1229a908e2f8c21 = undefined;
     }
 
     var_54ed0dc40829774 = undefined;

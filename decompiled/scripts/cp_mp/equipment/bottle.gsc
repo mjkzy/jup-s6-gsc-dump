@@ -78,7 +78,7 @@ function function_d647f861e60f2d5f( var_5e6b07e3a2131ca9 )
     #/
 
     var_5e6b07e3a2131ca9 function_33827c42853b31e6();
-    thread namespace_8a967b32ba39402d::function_fe212cbaf54115ae( "�\b1��Y�ZcQ_!m(��", var_9fe400eae7424996, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_8a967b32ba39402d::function_fe212cbaf54115ae( "�\b1��Y�ZcQ_!m(��", var_9fe400eae7424996 );
     var_f21ba6f9e1702589 = undefined;
 
     if ( namespace_8a967b32ba39402d::function_6ec37fbad41e108e( var_3e293abd063aa9f5, ( 0.0, 0.0, 1.0 ) ) || namespace_8a967b32ba39402d::function_6ec37fbad41e108e( var_3e293abd063aa9f5, ( 0.0, 0.0, -1.0 ) ) )
@@ -96,7 +96,7 @@ function function_d647f861e60f2d5f( var_5e6b07e3a2131ca9 )
 
     if ( isdefined( var_7ba74eaa28e9479a ) && function_dff8b9b70d60d62b( var_7ba74eaa28e9479a ) )
     {
-        thread function_a32bb7bb61372225( var_7ba74eaa28e9479a, var_9fe400eae7424996, var_41453c3c237f2df, var_aa416133e3cf5bf5, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_a32bb7bb61372225( var_7ba74eaa28e9479a, var_9fe400eae7424996, var_41453c3c237f2df, var_aa416133e3cf5bf5 );
     }
 
     if ( !function_3bba92c48cdb30ec( self ) )

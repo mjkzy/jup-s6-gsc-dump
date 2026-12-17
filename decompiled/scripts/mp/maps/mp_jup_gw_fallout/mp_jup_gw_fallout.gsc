@@ -73,7 +73,7 @@ function function_c92dd50e8e081414()
     game[ "��kkț9SvP" ] = "�e�B� ";
     game[ "�����7����" ] = "�M\t��ۑ���#";
     namespace_a0229183a28ffd3\::function_a09bcc88c44a8d36();
-    level thread namespace_26cb40d0737f75b0\::function_c92dd50e8e081414( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_26cb40d0737f75b0\::function_c92dd50e8e081414();
 
     if ( namespace_4a8f9571d702849b::function_9d51f6d5a4e8ed39() == "��" )
     {

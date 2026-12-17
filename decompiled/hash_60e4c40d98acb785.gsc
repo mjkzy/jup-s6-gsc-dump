@@ -96,6 +96,6 @@ function function_35671b7b1a04bf58( var_b5e3a203c0df0e32 )
 // Size: 0x20
 function function_f4caae7e8af9d32c( var_1ac9f4db355032a3 )
 {
-    var_1ac9f4db355032a3.var_a0185a724941f02f.<error field> = undefined;
+    var_1ac9f4db355032a3.var_a0185a724941f02f.var_b32868a9471d2caa = undefined;
 }
 

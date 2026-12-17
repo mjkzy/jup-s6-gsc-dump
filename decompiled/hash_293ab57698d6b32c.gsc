@@ -67,7 +67,7 @@ function private function_f4df458e2841cbf1( var_f3cadc51d63225c7 )
             /#
                 if ( function_fbdb5fd2ac2902f( @"hash_9a839e4c50b45b13", 0 ) )
                 {
-                    thread function_160aa80fac8de160( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                    thread function_160aa80fac8de160();
                 }
             #/
         }
@@ -130,7 +130,7 @@ function private function_39ca08d93892ca74( var_f3cadc51d63225c7 )
                         var_96674628376eaba6.var_c6c2e6d7497d13bc = 1;
                         namespace_fc89f9b99b72df11\::function_65e52fad2bce952c( var_3b5afcfeed8fb9cf, "��'�)��3����Y\b}�\b��*ж��ث�M�\tS��s����\"�", self.var_cefc229ff6de3343 );
                         var_6f21e5abf098a6d1 = var_3b5afcfeed8fb9cf namespace_ca7b90256548aa40\::function_5a009fe17f688c92();
-                        thread namespace_446fc987a980892f\::function_d87d5deb069bf8e5( "�f��E����M�������-���'��%{�'��c", var_6f21e5abf098a6d1, 3, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                        thread namespace_446fc987a980892f\::function_d87d5deb069bf8e5( "�f��E����M�������-���'��%{�'��c", var_6f21e5abf098a6d1, 3 );
                     }
                     else
                     {

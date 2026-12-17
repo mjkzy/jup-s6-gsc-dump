@@ -45,7 +45,7 @@ function function_cbd6a7a14d9bb07b()
     level.var_986acb83cc29ed77.var_feea62f594ad9284 = function_fbdb5fd2ac2902f( @"hash_ac1ee90233495500", 0 );
 
     /#
-        thread function_95cd4c99989f7140( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_95cd4c99989f7140();
     #/
 }
 
@@ -921,7 +921,7 @@ function function_6cf4b48de9a4bc39( var_25ccc75bcc171452, var_2b7331baea302df8, 
     if ( !istrue( var_66053ca426d82316 ) )
     {
         var_2ae27d8437947d56 = namespace_736197e4d378b91b::function_53c4c53197386572( var_e36297ddeefc9f5a, 90 );
-        var_ed58eab716c4a02a thread namespace_736197e4d378b91b::function_33ee459f817ccf86( var_2ae27d8437947d56, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_ed58eab716c4a02a thread namespace_736197e4d378b91b::function_33ee459f817ccf86( var_2ae27d8437947d56 );
     }
 
     return var_ed58eab716c4a02a;
@@ -2210,7 +2210,7 @@ function private function_c6fb716427c35c50( var_f3cadc51d63225c7 )
 
             if ( level.var_61e6e1b83a8f3486.var_bdbda066e5e5a822[ var_9ec97bdad14a0a5b ].var_5d511dfb0da42511 == 0 )
             {
-                thread function_a99e8a91fa0b3b39( var_9ec97bdad14a0a5b, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                thread function_a99e8a91fa0b3b39( var_9ec97bdad14a0a5b );
             }
         }
         else if ( var_10d8148f3496f8de == "<dev string:92>" )

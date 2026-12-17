@@ -32,7 +32,7 @@ function function_e34fac34da9e3a3()
 // Size: 0x41
 function function_411f5ede0ccd95e1( var_fdb3e627b5201317, var_dd47832cd570074b, var_be3314f77fef5d6b, var_1fa4e076aba70ab9, var_768b0479668f27b, var_7de0efbf334063a9 )
 {
-    var_fdb3e627b5201317 thread function_ac9b4e5c8ff87be5( var_dd47832cd570074b, var_be3314f77fef5d6b, var_1fa4e076aba70ab9, var_768b0479668f27b, var_7de0efbf334063a9, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    var_fdb3e627b5201317 thread function_ac9b4e5c8ff87be5( var_dd47832cd570074b, var_be3314f77fef5d6b, var_1fa4e076aba70ab9, var_768b0479668f27b, var_7de0efbf334063a9 );
 }
 
 // Namespace namespace_fdb3e627b5201317 / namespace_f1565a2788ab1e89
@@ -45,7 +45,7 @@ function function_ac9b4e5c8ff87be5( var_dd47832cd570074b, var_be3314f77fef5d6b, 
     self endon( "�u#���\r" );
     self.var_2ea7686a8163209 = [];
     self.var_1c5ebf0b988f688f = [];
-    thread function_be06d0d45ed9b0a1( var_be3314f77fef5d6b, var_768b0479668f27b, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_be06d0d45ed9b0a1( var_be3314f77fef5d6b, var_768b0479668f27b );
 
     while ( true )
     {

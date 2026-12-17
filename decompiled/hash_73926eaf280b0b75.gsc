@@ -39,7 +39,7 @@ function function_22f3304215baaab4( var_473d8bdf00aa1996, var_7b73d3c03a2d9cc6, 
 // Size: 0x6d
 function private function_2353dea549961531( var_12c084a213d7ad2 )
 {
-    thread function_8ca6d968f6bcfe21( var_12c084a213d7ad2, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_8ca6d968f6bcfe21( var_12c084a213d7ad2 );
 
     if ( isdefined( var_12c084a213d7ad2.var_aaf0465944b061ed ) && var_12c084a213d7ad2.var_aaf0465944b061ed == "�X�8�6�L՜7��[-6�" )
     {

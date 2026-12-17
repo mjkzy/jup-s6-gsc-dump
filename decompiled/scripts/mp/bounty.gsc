@@ -24,7 +24,7 @@ function function_ad3d69b62bc6fb2f()
 
     if ( true )
     {
-        thread function_fed44e6ad46e8825( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_fed44e6ad46e8825();
         namespace_f1d40c362677777e\::function_6a3fbe3fc03f950a( &function_6983c082fd4e5047 );
         namespace_1309ce202b9aa92b\::function_f87b13e374f4c93a( &function_b64f1bbb4200cfad );
     }
@@ -237,12 +237,12 @@ function function_2ea3ef88008fcf94( var_d55dc1ee4d799341, var_11fbc6946af7e858 )
         {
             for ( var_ac0e594ac96aa3a8 = 0; var_ac0e594ac96aa3a8 < var_d55dc1ee4d799341; var_ac0e594ac96aa3a8++ )
             {
-                thread namespace_dc401f458e995072::function_366980b6a8796ae( #"hash_532c064caf1e3ca6", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                thread namespace_dc401f458e995072::function_366980b6a8796ae( #"hash_532c064caf1e3ca6" );
                 function_66d0f0eb17cbc3c8();
                 function_f2ab0ccaa1936131( namespace_dc401f458e995072::function_3aa958bebeb1bc5( "�M{�S��}�CO�'���ZS ��`" ), var_11fbc6946af7e858 + ( 0.0, 0.0, 45.0 ) );
             }
 
-            thread namespace_dc401f458e995072::function_32b25fc4ed237348( "�NX���G�{��ї�l{c���GV�", self, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            thread namespace_dc401f458e995072::function_32b25fc4ed237348( "�NX���G�{��ї�l{c���GV�", self );
         }
     }
 }

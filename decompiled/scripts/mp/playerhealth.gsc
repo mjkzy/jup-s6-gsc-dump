@@ -52,7 +52,7 @@ function function_ad3d69b62bc6fb2f()
 // Size: 0x1f
 function function_4350f8559421d61d()
 {
-    thread namespace_54a2eae43eaa8bf5\::function_f1d6c88ace3e00f8( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_54a2eae43eaa8bf5\::function_f1d6c88ace3e00f8();
     self function_f5e8cb73a674d2b8( game[ "�J���9k±���-��" ] );
     namespace_4887422e77f3514e\::function_9bc46d4b8891a740();
 }
@@ -84,7 +84,7 @@ function function_56485bf5fcdbca33( var_4a2ae12522ad9d95, var_823ca369fafd4a36, 
 
     if ( var_823ca369fafd4a36 )
     {
-        level thread namespace_25c5a6f43bb97b43\::function_8ad1cafcc1e315d7( self, #"hash_122e9b7f62bdb160", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread namespace_25c5a6f43bb97b43\::function_8ad1cafcc1e315d7( self, #"hash_122e9b7f62bdb160" );
     }
 }
 

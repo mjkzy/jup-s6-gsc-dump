@@ -17,7 +17,7 @@ function private autoexec function_c92dd50e8e081414()
 {
     if ( function_fbdb5fd2ac2902f( @"hash_292601f5bad99456", 0 ) > 0 )
     {
-        thread function_ad3d69b62bc6fb2f( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_ad3d69b62bc6fb2f();
     }
 }
 
@@ -28,7 +28,7 @@ function private autoexec function_c92dd50e8e081414()
 function function_ad3d69b62bc6fb2f()
 {
     level endon( "�7_+��Qp��8" );
-    thread function_f3fde6cdcc37ae72( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_f3fde6cdcc37ae72();
     level waittill( "��NV���\r�2�Ͳ" );
     function_93a8cc186ef89237();
 }

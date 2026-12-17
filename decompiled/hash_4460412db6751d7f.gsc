@@ -16,7 +16,7 @@ function autoexec function_c92dd50e8e081414()
 {
     if ( function_fbdb5fd2ac2902f( @"hash_b8a83388f6ca3fec", 0 ) == 1 )
     {
-        level thread function_79c42f7615a30d74( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_79c42f7615a30d74();
     }
 }
 

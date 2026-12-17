@@ -32,7 +32,7 @@ function function_4c7588aa6aa2fec9()
 // Size: 0xa
 function function_387cc6a2d32e43fb()
 {
-    thread function_ff7dca0ebf4ba2c4( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_ff7dca0ebf4ba2c4();
 }
 
 // Namespace namespace_8b38ba18d4db0baf / namespace_bc06084df083b232

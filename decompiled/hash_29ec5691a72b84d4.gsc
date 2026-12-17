@@ -20,7 +20,7 @@ function function_ad3d69b62bc6fb2f()
     function_cbaab1c2dd1316bc( @"hash_514e71a29fd848df", 25 );
     function_cbaab1c2dd1316bc( @"hash_d91cb66b19053d12", 10 );
     function_cbaab1c2dd1316bc( @"hash_269a7fb521925fa5", 25 );
-    thread function_4350f8559421d61d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_4350f8559421d61d();
     namespace_b6424e073ecedad2::function_8b954303a24f36e8( "�Q\r�HIbݐ_��", &function_ddcb9338c5cd1d29 );
 }
 

@@ -47,7 +47,7 @@ function function_c92dd50e8e081414( var_f3cadc51d63225c7 )
 
             if ( function_fbdb5fd2ac2902f( @"hash_2525b3dcd5ac602c", 1 ) )
             {
-                thread function_866ec2626b84937a( var_e27d1a769ce1ca2e, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                thread function_866ec2626b84937a( var_e27d1a769ce1ca2e );
             }
 
             break;

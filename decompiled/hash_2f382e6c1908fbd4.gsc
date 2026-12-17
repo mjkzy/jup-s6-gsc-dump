@@ -23,7 +23,7 @@
 function function_32ab7b20f72916ba()
 {
     level.var_703fd38f7a42a1ec = &function_703fd38f7a42a1ec;
-    thread function_4350f8559421d61d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_4350f8559421d61d();
     function_93753111ae4c3c24();
 }
 
@@ -52,7 +52,7 @@ function function_4350f8559421d61d()
         var_3184653fdf31db44 = namespace_d325722f2754c2c4\::function_eeaa22f0cd1ff845( "�$��r׶��̖n���8" );
         var_f2b008caa199813c function_eb90439ff464a7d4( var_3184653fdf31db44 );
         var_f2b008caa199813c function_e49fcfa17706cf72( var_3184653fdf31db44 );
-        var_f2b008caa199813c thread function_e03e8cb5b6e2a744( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_e03e8cb5b6e2a744();
     }
 }
 
@@ -100,12 +100,12 @@ function function_e03e8cb5b6e2a744()
     {
         self function_6b61992f636c116e( "��\n��)㓕", "�{�", 0 );
         namespace_4fb9dddfb8c1a67a\::function_3d653f3713f0e6f8( "�!��W�iY��0Zk�G�B0q��", "�\b҃��҆K" );
-        thread function_55d7b5a05b173e83( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-        thread namespace_44abc05161e2e2cb\::function_827d2b9dbbbbb907( "���''����\r]�}4��:�'", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_55d7b5a05b173e83();
+        thread namespace_44abc05161e2e2cb\::function_827d2b9dbbbbb907( "���''����\r]�}4��:�'" );
     }
     else
     {
-        thread namespace_44abc05161e2e2cb\::function_827d2b9dbbbbb907( "��w_Ss�R!P��eq�u���", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread namespace_44abc05161e2e2cb\::function_827d2b9dbbbbb907( "��w_Ss�R!P��eq�u���" );
     }
 }
 

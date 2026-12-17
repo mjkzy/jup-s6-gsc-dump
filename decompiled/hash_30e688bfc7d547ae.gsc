@@ -20,7 +20,7 @@ function function_a200bcd0732bbd1c()
 {
     namespace_b6424e073ecedad2::function_8b954303a24f36e8( "�Q\r�HIbݐ_��", &function_ddcb9338c5cd1d29 );
     level.var_6298f362ec23d83.var_4225ef1f84a4b62 = [];
-    thread namespace_d774e91068c77f01::function_492b4dec632917ec( "�N?��d��c8�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_d774e91068c77f01::function_492b4dec632917ec( "�N?��d��c8�" );
 }
 
 // Namespace namespace_d774e91068c77f01 / namespace_ae6eef0c3cb85cbc

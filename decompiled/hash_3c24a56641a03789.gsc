@@ -20,7 +20,7 @@ function function_ad3d69b62bc6fb2f()
         return;
     }
 
-    thread function_38317b48d412b1d5( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_38317b48d412b1d5();
 }
 
 // Namespace namespace_963441cb55eef69e / namespace_33fccacad4892a25

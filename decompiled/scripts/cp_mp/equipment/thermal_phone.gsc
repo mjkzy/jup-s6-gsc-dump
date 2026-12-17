@@ -22,7 +22,7 @@ function function_7c59b9d44aff939b()
 // Size: 0x23
 function function_d7b50d4592cd5421( var_8ab43839b6f79784, var_cbb2b3d05e48bd27, var_fa2cdac29e90052f )
 {
-    thread function_d985ced7c32c7258( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_d985ced7c32c7258();
 }
 
 // Namespace namespace_a613c1f6a562f40b / namespace_c0468fb70a78d525

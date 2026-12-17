@@ -39,7 +39,7 @@ function function_ad3d69b62bc6fb2f()
     level.var_5b4fdabd6ff8ac60 = function_eee09bd49d34d254( level.var_78794c7cfbb450d5 );
 
     /#
-        level thread function_f1c3dc8c80e536c4( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_f1c3dc8c80e536c4();
     #/
 }
 

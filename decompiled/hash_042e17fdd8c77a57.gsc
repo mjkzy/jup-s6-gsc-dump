@@ -17,8 +17,8 @@
 // Size: 0x17
 function function_3c1a6c0c2ccb4869()
 {
-    thread function_4350f8559421d61d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    thread namespace_7b22a3e328c252ec::function_492b4dec632917ec( "��w'�-ޜ��s�����", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_4350f8559421d61d();
+    thread namespace_7b22a3e328c252ec::function_492b4dec632917ec( "��w'�-ޜ��s�����" );
 }
 
 // Namespace namespace_7b22a3e328c252ec / namespace_9763669b9aad9111
@@ -37,7 +37,7 @@ function function_4350f8559421d61d()
         var_79095225efa846fa = namespace_d325722f2754c2c4\::function_eeaa22f0cd1ff845( "�,\rYI��B�`��#��w�v�g�v�" );
         var_f2b008caa199813c function_eb90439ff464a7d4( var_79095225efa846fa );
         var_f2b008caa199813c function_e49fcfa17706cf72( var_79095225efa846fa );
-        var_f2b008caa199813c thread function_724cc0f31814881c( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_724cc0f31814881c();
     }
 }
 

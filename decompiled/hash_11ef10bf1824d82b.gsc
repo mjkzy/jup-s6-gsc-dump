@@ -48,7 +48,7 @@ function private function_6fd3118699a8948b( var_f3cadc51d63225c7 )
     namespace_b6424e073ecedad2::function_8b954303a24f36e8( "��J�(���� �߹�X�\"��", &function_13da6f593406ec4d );
     self.var_fe9174386ff8b1f = 1;
     namespace_9e6ef02d993a7eba\::function_dd8dcd65f2ebbb35( 1 );
-    thread function_692d3f57a32b93d9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_692d3f57a32b93d9();
 }
 
 // Namespace namespace_b33bbc2484de3752 / namespace_757f0fc2fc31608f
@@ -84,7 +84,7 @@ function private function_ec481db6f0a4e653()
     function_f2ab0ccaa1936131( level.var_fb1d6af3c3554b37[ "�t!X`���O���'w�)&����ry�qR��sb�_" ], self.var_cefc229ff6de3343 );
     function_f2ab0ccaa1936131( level.var_fb1d6af3c3554b37[ "���{[�����,��ׅ1����'»�Y���۬" ], self.var_cefc229ff6de3343 );
     namespace_46501a24d102a143::function_3ab9164ef76940fd( "��®Z��8��Ȳ", "�\b\b/K���\t�" );
-    thread function_5b62af1eb5b04cc9( self.var_cefc229ff6de3343, self.var_816461f6f23f6650, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_5b62af1eb5b04cc9( self.var_cefc229ff6de3343, self.var_816461f6f23f6650 );
     wait 0.2;
     self.var_5798e77a09418892 = 1;
     self function_206784e76bc07965();
@@ -155,7 +155,7 @@ function private function_692d3f57a32b93d9()
     {
         self waittill( "�$\r�I�������B" );
         self.var_f5f3d824a53fcf0b.var_46621811c1024018 = self.var_cefc229ff6de3343;
-        thread function_3ef8c54a29b98522( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_3ef8c54a29b98522();
         self waittill( "�\\�g`y��c��" );
     }
 }
@@ -212,7 +212,7 @@ function private function_6e789d7df8701ad3()
             if ( level.var_3c408363d81b00e0 < var_fc3f1cd5f74c5908 )
             {
                 var_b038488e06f13dd0 = 1;
-                level thread namespace_b33bbc2484de3752::function_d01c8da69fe6ad5( self, "��:cS�E�o�*�/#", "������`�Q�U�Y�O71�� !�", 1, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                level thread namespace_b33bbc2484de3752::function_d01c8da69fe6ad5( self, "��:cS�E�o�*�/#", "������`�Q�U�Y�O71�� !�", 1 );
             }
         }
 

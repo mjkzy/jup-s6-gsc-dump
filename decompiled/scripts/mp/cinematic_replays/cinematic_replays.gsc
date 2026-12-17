@@ -27,9 +27,9 @@ function function_8f6bd6174ab91a9d()
     level.var_e368ea2e6590e034 = 1;
     level.var_ad92cd5252d03b69 = [];
     level.var_fe931f93c0c3a249 = [];
-    level thread function_4350f8559421d61d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_a430449733c8346( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_2da9a6b194a5d106( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_4350f8559421d61d();
+    level thread function_a430449733c8346();
+    level thread function_2da9a6b194a5d106();
 }
 
 // Namespace namespace_89315b05617ef689 / namespace_6a29cf77f47f4ae5
@@ -129,7 +129,7 @@ function function_4350f8559421d61d()
         level waittill( "��\nl�ܛ+�:��", var_f2b008caa199813c );
         var_f2b008caa199813c.var_6e1bf6063dda9ef0 = [];
         var_f2b008caa199813c.var_1079895498b240e3 = [];
-        var_f2b008caa199813c thread function_3fae8ce7e61e057( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_3fae8ce7e61e057();
     }
 }
 

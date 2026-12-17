@@ -71,7 +71,7 @@ function function_844dfe93476d59ab( var_4eac56982b6ca449, var_f3cadc51d63225c7 )
     }
 
     self function_b6822a392212c77e( "��\\޻��#:␿�cP{�Ԯ���pc+" );
-    thread function_6cdcfd04e3704a8a( var_2f67a016c007b82b.var_1f76883e524b41a5, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_6cdcfd04e3704a8a( var_2f67a016c007b82b.var_1f76883e524b41a5 );
     self waittill( "�����WA�Ũs���%�@:" );
 }
 

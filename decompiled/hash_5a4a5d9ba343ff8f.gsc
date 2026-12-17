@@ -15,7 +15,7 @@
 function function_e82e8aa41de42513()
 {
     /#
-        level thread function_a29b12dda2453832( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_a29b12dda2453832();
     #/
 }
 
@@ -88,7 +88,7 @@ function function_41fdf8221173f4dd( var_aa79aebb9b434848 )
         self [[ var_aa79aebb9b434848.var_1210f943697910a2 ]]( var_aa79aebb9b434848 );
     }
 
-    thread function_6ce497fffc21bd1c( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_6ce497fffc21bd1c();
     return true;
 }
 

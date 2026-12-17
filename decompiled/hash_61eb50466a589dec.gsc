@@ -32,7 +32,7 @@ LOC_0000000d:
 // Size: 0xa
 function function_767efe0110bfa73a()
 {
-    thread namespace_f388b4b671470a7d::function_a9c6f7587066ce13( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_f388b4b671470a7d::function_a9c6f7587066ce13();
 }
 
 // Namespace namespace_f388b4b671470a7d / namespace_46454e0fdfc84088

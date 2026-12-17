@@ -16,6 +16,6 @@
 // Size: 0xf
 function function_22096e1dcb46edfa()
 {
-    thread namespace_64339b1014967b77::function_492b4dec632917ec( "�N/3�ˁ���K ", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_64339b1014967b77::function_492b4dec632917ec( "�N/3�ˁ���K " );
 }
 

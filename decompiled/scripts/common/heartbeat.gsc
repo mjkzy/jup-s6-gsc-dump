@@ -27,7 +27,7 @@ function function_a9c6f7587066ce13()
 {
     self.var_7fb1b36bdc873cab = function_7509d740e35b3e5d();
     self.var_7fb1b36bdc873cab.var_2dfcb20664656dab = 0;
-    thread function_59afa4f0666570d0( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_59afa4f0666570d0();
 }
 
 // Namespace namespace_7fb1b36bdc873cab / namespace_a81abcc503139256
@@ -66,7 +66,7 @@ function function_59afa4f0666570d0()
         if ( isdefined( var_be61059bb932ddd5 ) )
         {
             var_80b36d51e63183a3 = var_be61059bb932ddd5[ 0 ];
-            childthread function_7c867ea17d64a37c( var_80b36d51e63183a3, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+            childthread function_7c867ea17d64a37c( var_80b36d51e63183a3 );
             var_b50e35d9c370899b = 2;
             var_134842f971b65ef6 = var_be61059bb932ddd5[ 1 ] * 1000 * 0.5;
 
@@ -115,7 +115,7 @@ function function_8b94dcc60025c0de( var_134842f971b65ef6 )
 
     var_7ac5b3b3e8df90d6 = var_134842f971b65ef6 / 1000;
     wait var_7ac5b3b3e8df90d6 * 0.1;
-    childthread function_b7c36a804415225b( "�#E2{Ĉ����m)�N���ٽ", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    childthread function_b7c36a804415225b( "�#E2{Ĉ����m)�N���ٽ" );
 }
 
 // Namespace namespace_7fb1b36bdc873cab / namespace_a81abcc503139256

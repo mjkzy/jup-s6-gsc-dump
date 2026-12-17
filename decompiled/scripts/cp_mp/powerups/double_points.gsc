@@ -51,7 +51,7 @@ function function_2b97852ce0dd2415( var_7f9ab5cbb4c8d107, var_4d44d70760d7ad71 )
 
     foreach ( var_54ed0dc40829774, var_f2b008caa199813c in var_6f21e5abf098a6d1 )
     {
-        var_f2b008caa199813c thread function_44e15a446f4d00a9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_44e15a446f4d00a9();
     }
 
     var_54ed0dc40829774 = undefined;
@@ -77,7 +77,7 @@ function function_44e15a446f4d00a9()
         var_5ed2ffb8d01c0e35 = self [[ level.var_6680bed8f52bbd1c ]]( var_5ed2ffb8d01c0e35 );
     }
 
-    thread namespace_2b1145f62aa835b8::function_a93fbc5ac33fc2f2( "����\rhI��qGJ�X", var_5ed2ffb8d01c0e35, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_2b1145f62aa835b8::function_a93fbc5ac33fc2f2( "����\rhI��qGJ�X", var_5ed2ffb8d01c0e35 );
     namespace_6365db0d342350a2::function_9fd0b28892b778f3( var_5ed2ffb8d01c0e35, "�;���_��@�Ǘ��摏", "�u#���\r" );
 
     if ( isdefined( self ) )

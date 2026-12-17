@@ -48,13 +48,13 @@ function function_ad3d69b62bc6fb2f()
         function_db6b88280d41e1de( 1 );
     }
 
-    level thread function_9ab3ab72b77c3268( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_13f6e591fe607d78( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_b002c9fc1ab267ba( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_9f1faf01d0138f3e( "���X�ơNV��K7���䷮�2볬Z�6�", "�D��Gm�\t�!�L��W", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_9f1faf01d0138f3e( "�5$-���,�+���K\tx��3����C�)s![9S9A", "�w��Pb��%�U�������1�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_9f1faf01d0138f3e( "�=k���'Y{N�-s�����Y", "���U��q�@��u�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
-    level thread function_9f1faf01d0138f3e( "�gX�DA�G����#(����'�{�k", "�D�\b��'\t��@+[���", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_9ab3ab72b77c3268();
+    level thread function_13f6e591fe607d78();
+    level thread function_b002c9fc1ab267ba();
+    level thread function_9f1faf01d0138f3e( "���X�ơNV��K7���䷮�2볬Z�6�", "�D��Gm�\t�!�L��W" );
+    level thread function_9f1faf01d0138f3e( "�5$-���,�+���K\tx��3����C�)s![9S9A", "�w��Pb��%�U�������1�" );
+    level thread function_9f1faf01d0138f3e( "�=k���'Y{N�-s�����Y", "���U��q�@��u�" );
+    level thread function_9f1faf01d0138f3e( "�gX�DA�G����#(����'�{�k", "�D�\b��'\t��@+[���" );
 }
 
 // Namespace namespace_2f8890c7d5191619 / namespace_dd65bffb586a92ba
@@ -659,7 +659,7 @@ function function_13f6e591fe607d78()
     while ( true )
     {
         level waittill( "��\nl�ܛ+�:��", var_f2b008caa199813c );
-        var_f2b008caa199813c thread function_f1f4793ded1db1c9( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_f1f4793ded1db1c9();
     }
 }
 
@@ -798,7 +798,7 @@ function function_a9d042a77bc47425( var_e8e12c0a3441ad85 )
         return;
     }
 
-    thread function_910bb5ef215aaee2( var_f794f29935653f3e, var_e8e12c0a3441ad85, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_910bb5ef215aaee2( var_f794f29935653f3e, var_e8e12c0a3441ad85 );
 
     while ( true )
     {

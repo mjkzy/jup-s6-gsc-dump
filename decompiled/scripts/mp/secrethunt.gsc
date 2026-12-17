@@ -27,7 +27,7 @@ LOC_0000002c:
 
     foreach ( var_54ed0dc40829774, var_546a570434b056a6 in var_c5eec6817cb3208b )
     {
-        var_546a570434b056a6 thread function_f7e873f4cc5252a1( var_c5eec6817cb3208b.size, /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_546a570434b056a6 thread function_f7e873f4cc5252a1( var_c5eec6817cb3208b.size );
     }
 
     var_54ed0dc40829774 = undefined;
@@ -45,7 +45,7 @@ function function_f7e873f4cc5252a1( var_aa030029a5b16ae5 )
     self.var_eacc6f27682b203b = [];
 
     /#
-        thread function_1840f0ff4bc56f18( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        thread function_1840f0ff4bc56f18();
     #/
 
     while ( true )

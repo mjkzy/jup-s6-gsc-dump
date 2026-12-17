@@ -21,7 +21,7 @@ function function_fc61ac927e47d181()
     namespace_49e179ec476603d6::function_900f562c61c6a5d6( "��\b�{����", &function_189af61df49b7ea4, &function_272b7fbf2263f898 );
 
     /#
-        level thread function_ca829898e71230d5( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        level thread function_ca829898e71230d5();
     #/
 }
 

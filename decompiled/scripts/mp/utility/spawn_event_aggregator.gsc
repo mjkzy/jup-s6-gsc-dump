@@ -16,7 +16,7 @@ function function_ad3d69b62bc6fb2f()
         level.var_17205419c316d4bc = [];
     }
 
-    level thread function_fed44e6ad46e8825( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_fed44e6ad46e8825();
 }
 
 // Namespace namespace_b8f8e2f86acf53ed / namespace_71eef510d7f364cf
@@ -31,7 +31,7 @@ function function_fed44e6ad46e8825()
     for ( ;; )
     {
         level waittill( "��\nl�ܛ+�:��", var_f2b008caa199813c );
-        var_f2b008caa199813c thread function_4350f8559421d61d( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_4350f8559421d61d();
     }
 }
 

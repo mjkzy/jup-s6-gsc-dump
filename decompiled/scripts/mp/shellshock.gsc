@@ -77,7 +77,7 @@ function function_5cabce910a1efe57( var_6075e193f757745, var_7bb0eac0599aa23d )
     function_cd0acb4784e8defa( !isdefined( var_6075e193f757745 ) || var_6075e193f757745 > 0, "<dev string:0>" );
     self notify( "�4���������-\b*�?��" );
     self endon( "�4���������-\b*�?��" );
-    thread function_f6da4818468db93( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_f6da4818468db93();
     self endon( "����T�!�P@g" );
     var_9fe400eae7424996 = undefined;
 
@@ -131,7 +131,7 @@ function function_ad14a607ebeb521c( var_8038dfa496baab76 )
 // Size: 0xb6
 function function_b2d4c1fd41845f16()
 {
-    thread function_f6da4818468db93( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_f6da4818468db93();
     self endon( "����T�!�P@g" );
     self waittill( "�\b\b/K���\t�", var_9fe400eae7424996 );
     function_f1d6542136a2ee0c( "��vNV��#+�9�[c�", var_9fe400eae7424996 );
@@ -214,7 +214,7 @@ function function_98a77eea48f7db98( var_7bb0eac0599aa23d )
 {
     self notify( "��'U�K��0ZO���鮝Џs3�J" );
     self endon( "��'U�K��0ZO���鮝Џs3�J" );
-    thread function_f6da4818468db93( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_f6da4818468db93();
     self endon( "����T�!�P@g" );
     var_9fe400eae7424996 = undefined;
 
@@ -253,7 +253,7 @@ function function_d76498ebdfce8bee( var_7bb0eac0599aa23d )
 {
     self notify( "��'U�K��0ZO���鮝Џs3�J" );
     self endon( "��'U�K��0ZO���鮝Џs3�J" );
-    thread function_f6da4818468db93( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_f6da4818468db93();
     self endon( "����T�!�P@g" );
     var_9fe400eae7424996 = undefined;
 

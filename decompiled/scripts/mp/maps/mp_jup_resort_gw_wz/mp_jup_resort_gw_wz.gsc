@@ -42,12 +42,12 @@ function function_c92dd50e8e081414()
             if ( namespace_7a30a240a58b3649::function_9d51f6d5a4e8ed39() == "��w��k" )
             {
                 function_ce214750dc0ae4a2( @"hash_6beec004cdf37c0", 188 );
-                thread function_40066db0bee45b43( "���Ў�]`�iX", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                thread function_40066db0bee45b43( "���Ў�]`�iX" );
             }
             else
             {
                 function_ce214750dc0ae4a2( @"hash_6beec004cdf37c0", 187 );
-                thread function_40066db0bee45b43( "����K bG#9�", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+                thread function_40066db0bee45b43( "����K bG#9�" );
             }
         }
 
@@ -63,7 +63,7 @@ function function_c92dd50e8e081414()
     }
 
     namespace_a0229183a28ffd3\::function_a09bcc88c44a8d36();
-    level thread namespace_cea3a630d232b3cc\::function_c92dd50e8e081414( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread namespace_cea3a630d232b3cc\::function_c92dd50e8e081414();
     namespace_3e528bdeb387613a\::function_1d2145d24b9e39f9( "�F�O���;�p22��?Z������ɏ�" );
     function_ce214750dc0ae4a2( @"hash_7686fcb92ccc5edb", 8 );
     game[ "�\n+L0��ߵ�" ] = "��i�-��";

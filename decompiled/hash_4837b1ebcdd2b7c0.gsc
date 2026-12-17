@@ -13,6 +13,6 @@
 // Size: 0xf
 function function_c92dd50e8e081414()
 {
-    thread namespace_8ea0582eb9234290\::function_e432a784b51a380c( "���!S", /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread namespace_8ea0582eb9234290\::function_e432a784b51a380c( "���!S" );
 }
 

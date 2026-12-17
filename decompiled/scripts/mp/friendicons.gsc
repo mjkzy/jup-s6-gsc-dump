@@ -20,7 +20,7 @@ function function_ad3d69b62bc6fb2f()
     game[ "�v4�#Z���}�c���" ] = namespace_60a641c7b5c12025::function_93d34ee9f9ed5c05( "��i�-��" );
     game[ "�OZ�K��ם�6A�" ] = namespace_60a641c7b5c12025::function_93d34ee9f9ed5c05( "��X�K�" );
     function_71811ff55b13a641( "�{��\tc���m��j�\bn�" );
-    level thread function_fed44e6ad46e8825( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    level thread function_fed44e6ad46e8825();
     namespace_71eef510d7f364cf\::function_5bb24e8c3b648cd8( &function_4350f8559421d61d );
 
     for ( ;; )
@@ -44,7 +44,7 @@ function function_fed44e6ad46e8825()
     for ( ;; )
     {
         level waittill( "��\nl�ܛ+�:��", var_f2b008caa199813c );
-        var_f2b008caa199813c thread function_703fd38f7a42a1ec( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+        var_f2b008caa199813c thread function_703fd38f7a42a1ec();
     }
 }
 
@@ -59,7 +59,7 @@ function function_4350f8559421d61d()
         return;
     }
 
-    thread function_4f506f08bf330031( /* emptypos_prescriptcall */, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop>, <error pop> );
+    thread function_4f506f08bf330031();
 }
 
 // Namespace namespace_60a641c7b5c12025 / namespace_ce17ea5c67b0ee34
