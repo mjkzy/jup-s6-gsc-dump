@@ -2,16 +2,6 @@
 
 cod JUP (MWIII) S6 gsc dump
 
-## usage
-
-`compiled/` holds each `.gscc` once. `decompiled/` is `compiled/` decompiled. To decompile `compiled/` again:
-
-```
-python decompile.py <cinnabar.exe>
-```
-
-The script replaces `decompiled/` and lists the scripts that do not decompile.
-
 ## resources
 
 - [x64-zt](https://github.com/auroramod/x64-zt)
