@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x8da3bbc (148519868)
 
+#file namespace_689de5b2bc60d21a;
+
 #namespace namespace_68d062fad885eeb3;
 
 // Namespace namespace_68d062fad885eeb3 / namespace_689de5b2bc60d21a
@@ -46,9 +48,9 @@ function private function_4142a252055b545a( var_cf24794c0804b49c, var_d8e110443d
         return;
     }
 
-    if ( self.var_724e11f70a80f620.var_e9490d512e1272d7 == "��\r8� �'�W�����" )
+    if ( self.var_724e11f70a80f620.var_e9490d512e1272d7 == "_encstr_86FE0D38CB20E127B257F9F3CFCAE0" )
     {
-        if ( var_963aeeb427d1794b == "���}��" || var_963aeeb427d1794b == "��0����" || var_963aeeb427d1794b == "��\t�a�S͕" )
+        if ( var_963aeeb427d1794b == "_encstr_82DA079A7DA1AC1619" || var_963aeeb427d1794b == "_encstr_B4AB073091FDA301DF" || var_963aeeb427d1794b == "_encstr_ACBB09C0618C531017CD95" )
         {
             var_56f249fd2bf57724 = 70;
         }
@@ -76,6 +78,6 @@ function private function_4142a252055b545a( var_cf24794c0804b49c, var_d8e110443d
 // Size: 0xb5
 function private function_ac0ee1e1db63abb9()
 {
-    return self.var_c21476b5e76641a0 == "�ُ�F'�ϰ/�(" || self.var_c21476b5e76641a0 == "�\\ߑe��I�ݾ�I}" || self.var_c21476b5e76641a0 == "�7��\t�aEu�]េ��7�" || self.var_c21476b5e76641a0 == "�9��=_2��r��[�n��<g��" || ( self.var_724e11f70a80f620.var_62061b8cb8666fc0 == "�7*@�MU" || self.var_724e11f70a80f620.var_62061b8cb8666fc0 == "��-��{6" && self.var_724e11f70a80f620.var_e9490d512e1272d7 != "��\r8� �'�W�����" && self.var_c21476b5e76641a0 != "��\n�z�Ԣ���" );
+    return self.var_c21476b5e76641a0 == "_encstr_931B0CD98FF4462781CFB02F9728" || self.var_c21476b5e76641a0 == "_encstr_945C0EDF9165AFA049D715DDBEB3497D" || self.var_c21476b5e76641a0 == "_encstr_AF0B13379FDD09BF6145758E5DE19F818F018F37F9" || self.var_c21476b5e76641a0 == "_encstr_923916C8F43D5F32B9AF7205CFF10C5BD56EA1A13C6797FC" || ( self.var_724e11f70a80f620.var_62061b8cb8666fc0 == "_encstr_AA0707372A40B04D55" || self.var_724e11f70a80f620.var_62061b8cb8666fc0 == "_encstr_9694070E2D9B8E7B36" && self.var_724e11f70a80f620.var_e9490d512e1272d7 != "_encstr_86FE0D38CB20E127B257F9F3CFCAE0" && self.var_c21476b5e76641a0 != "_encstr_BAED0A9A7A11EBD4A289A2A8" );
 }
 

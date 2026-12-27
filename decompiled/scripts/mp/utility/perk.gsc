@@ -7,6 +7,8 @@
 #using script_0052b5f3faed29f517;
 #using script_04f61c97bba28f546;
 
+#file namespace_82dcd1d5ae30ff7;
+
 #namespace namespace_72bcf9f07510e41;
 
 // Namespace namespace_72bcf9f07510e41 / namespace_82dcd1d5ae30ff7
@@ -117,14 +119,9 @@ function function_8039d2ae7d413c8e( var_f2588778ed467fa )
                     }
                 }
 
-                var_54ed1dc408299a7 = undefined;
-                var_57acadc40b2f0a8 = undefined;
                 break;
             }
         }
-
-        var_72bcf9f07510e41 = undefined;
-        var_57accdc40b2f50e = undefined;
     }
 
     /#
@@ -156,7 +153,7 @@ function function_ab31ddb5f738c56b( var_f2588778ed467fa )
             {
                 if ( var_f2588778ed467fa == var_72bcf9f07510e41 )
                 {
-                    foreach ( var_54eccdc40828ea8, var_43596460393338e5 in var_c866a7dbc395acfa )
+                    foreach ( var_43596460393338e5 in var_c866a7dbc395acfa )
                     {
                         function_cd0acb4784e8defa( function_8641edd897d42547( var_43596460393338e5 ) && istrue( self.var_8a6b0e7dbe3a5a52[ var_43596460393338e5 ] > 0 ) || isdefined( level.var_c3f9d12099feef5f ), "<dev string:16>" );
                         self.var_8a6b0e7dbe3a5a52[ var_43596460393338e5 ]--;
@@ -168,14 +165,9 @@ function function_ab31ddb5f738c56b( var_f2588778ed467fa )
                         }
                     }
 
-                    var_54eccdc40828ea8 = undefined;
-                    var_57ad1dc40b3000d = undefined;
                     break;
                 }
             }
-
-            var_72bcf9f07510e41 = undefined;
-            var_57acbdc40b2f2db = undefined;
         }
     }
 
@@ -190,7 +182,7 @@ function function_ab31ddb5f738c56b( var_f2588778ed467fa )
 // Size: 0x29
 function function_5ca03b7273c0c4b9( var_f2588778ed467fa )
 {
-    if ( function_d292fbfbd21ddea9( var_f2588778ed467fa, "�)�" ) )
+    if ( function_d292fbfbd21ddea9( var_f2588778ed467fa, "_encstr_B61A04297FA3" ) )
     {
         var_f2588778ed467fa = function_94f85a4db0f161e( var_f2588778ed467fa, 0, var_f2588778ed467fa.size - 3 );
     }

@@ -18,6 +18,8 @@
 #using script_0054823a29593228c;
 #using script_036e9988c3be2565;
 
+#file namespace_c9399f376bc4d741;
+
 #namespace namespace_ee24bc630a3a65d4;
 
 // Namespace namespace_ee24bc630a3a65d4 / namespace_c9399f376bc4d741
@@ -31,9 +33,9 @@ function function_c92dd50e8e081414()
     namespace_a969c2c01f770b87\::function_c92dd50e8e081414();
     namespace_5d14b47bb04d56e4\::function_c92dd50e8e081414();
     namespace_3ee2bb4833156856\::function_c92dd50e8e081414();
-    level.var_8cdec1f99a15b456 = function_bebe1fb6103cc4bd( "�r}!8���7SГ", "��͙3��pr" );
-    level.var_7463f009ba79ce24 = function_bebe1fb6103cc4bd( "���\b�$����ݝq���'W�", "��͙3��pr" );
-    namespace_3e528bdeb387613a\::function_1d2145d24b9e39f9( "��6�����[���ྦ�8�7՘�X7+" );
+    level.var_8cdec1f99a15b456 = function_bebe1fb6103cc4bd( "_encstr_BB720C157D2138B69DA03753D093", "_encstr_95CE0BCD993311CB1BEA187072" );
+    level.var_7463f009ba79ce24 = function_bebe1fb6103cc4bd( "_encstr_A5B114EF08C824B995E0C27FDD9D71E4D3E02757F0A3", "_encstr_95CE0BCD993311CB1BEA187072" );
+    namespace_3e528bdeb387613a\::function_1d2145d24b9e39f9( "_encstr_96D31B36BDAD07169BB9AF5BB00EFADAE0BEA6EA38BE37D5988958372B" );
     function_ce214750dc0ae4a2( @"hash_7686fcb92ccc5edb", 8 );
     function_ce214750dc0ae4a2( @"hash_2e38c6027743fefc", 1024 );
     function_ce214750dc0ae4a2( @"hash_71fe8b216d50a24c", 0.68 );
@@ -45,10 +47,10 @@ function function_c92dd50e8e081414()
     function_ce214750dc0ae4a2( @"hash_43a74b2ca0523ded", 1 );
     function_ce214750dc0ae4a2( @"hash_a7d3d16432fa5feb", 1 );
     function_ce214750dc0ae4a2( @"hash_ed0c0ee0926e1d16", 1500 );
-    game[ "�\n+L0��ߵ�" ] = "��i�-��";
-    game[ "��\n#+3V�#�9�" ] = "��X�K�";
-    game[ "��kkț9SvP" ] = "�e�B� ";
-    game[ "�����7����" ] = "�M\t��ۑ���#";
+    game[ "_encstr_861C0A192B4C308EF2DFB5BF" ] = "_encstr_BE850769892D19BBE8";
+    game[ "_encstr_94A70A232B33569B23CA39CD" ] = "_encstr_A7840558F04BCD";
+    game[ "_encstr_AC9F0E1B6B1A6BC89B3918531B76501D" ] = "_encstr_9F6506DB42B62010";
+    game[ "_encstr_B5030C9FC0A8BF378813930B8CBB" ] = "_encstr_944D09BBDBDB918DC2E623";
     level thread function_b1262e3cb659add1();
     thread namespace_e292583729e26adb\::function_57be3636b97cb863();
 }
@@ -59,13 +61,13 @@ function function_c92dd50e8e081414()
 // Size: 0x85
 function function_b1262e3cb659add1()
 {
-    level waittill( "��-�̴���VW�6{�8ƕ��" );
-    var_ee23f0b1f42da962 = function_c8dbab7e3c0aec0( "���������\b)1��(", "��͙3��pr" );
+    level waittill( "_encstr_8FDB152DDCCCB4C6D7CD561D571CAF367BB638C6958ECA" );
+    var_ee23f0b1f42da962 = function_c8dbab7e3c0aec0( "_encstr_A7C412AEEBF713C80E8F82028E082931BD18BF28", "_encstr_95CE0BCD993311CB1BEA187072" );
 
-    if ( namespace_ee24bc630a3a65d4::function_c1af1092ad81c675( "�$HM�f(?�^��" ) && isdefined( var_ee23f0b1f42da962 ) )
+    if ( namespace_ee24bc630a3a65d4::function_c1af1092ad81c675( "_encstr_917F0F24484D12E466283F13C85EB29B05" ) && isdefined( var_ee23f0b1f42da962 ) )
     {
         var_ee23f0b1f42da962 function_32c573ca9cc63169();
-        level waittill( "���:�{���y�ɽ" );
+        level waittill( "_encstr_93F80E9F3AF27BB1EC1FC879C706C9BD" );
         var_ee23f0b1f42da962 function_98fe6eb14de14ad8();
         function_ce214750dc0ae4a2( @"hash_43a74b2ca0523ded", 1 );
         function_ce214750dc0ae4a2( @"hash_ed0c0ee0926e1d16", 29.31 );

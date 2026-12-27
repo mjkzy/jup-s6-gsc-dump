@@ -5,6 +5,8 @@
 
 #using script_4a55403d502e794f;
 
+#file namespace_4ad0bd66eaa05ae7;
+
 #namespace namespace_d033e1c685c63a9b;
 
 // Namespace namespace_d033e1c685c63a9b / namespace_4ad0bd66eaa05ae7
@@ -24,11 +26,11 @@ function function_360128ec8c9d243()
 // Size: 0x54
 function function_8371656cac31e3e5()
 {
-    level endon( "�7_+��Qp��8" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
 
     while ( true )
     {
-        level waittill( "��5��G�� [8�", var_cdc9bee1ecfe4526, var_c9e6ebe68f4d666b );
+        level waittill( "_encstr_BB900C358FF347EAD920035B38C1", var_cdc9bee1ecfe4526, var_c9e6ebe68f4d666b );
 
         if ( !isdefined( var_cdc9bee1ecfe4526 ) || function_1c2935928ba5d0c2( var_cdc9bee1ecfe4526 ) )
         {
@@ -45,11 +47,11 @@ function function_8371656cac31e3e5()
 // Size: 0x5e
 function function_ee39a757e5ab8fbe()
 {
-    level endon( "�7_+��Qp��8" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
 
     while ( true )
     {
-        level waittill( "��\rk0��-Ik;�k", var_cdc9bee1ecfe4526 );
+        level waittill( "_encstr_85C80D6B30D5E1AB2D10496B3BA96B", var_cdc9bee1ecfe4526 );
 
         if ( function_1c2935928ba5d0c2( var_cdc9bee1ecfe4526 ) )
         {

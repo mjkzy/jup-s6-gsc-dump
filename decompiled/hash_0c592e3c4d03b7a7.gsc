@@ -8,6 +8,8 @@
 #using script_006867234ffdc3d080;
 #using script_04a0d1f5f6be0f8c7;
 
+#file namespace_90dd6c6a7bc0b893;
+
 #namespace namespace_3a4379fc54497efd;
 
 // Namespace namespace_3a4379fc54497efd / namespace_90dd6c6a7bc0b893
@@ -16,12 +18,12 @@
 // Size: 0x89
 function function_c92dd50e8e081414()
 {
-    level.var_678d42aa0c5f90ef = "��[����Y(��0�)�M�=��\n�";
+    level.var_678d42aa0c5f90ef = "_encstr_A9061A825BF8F303E0D7141D5928CEDF1F308B29E04DA33DC1A50AED";
     namespace_de6395f901f322c3\::function_c92dd50e8e081414();
 
     if ( namespace_36f464722d326bbe\::function_6493ec89ae923684() )
     {
-        var_a9100c265509decb = namespace_3a4379fc54497efd::function_74def57a7cf6934a( "�l^kYZ�k����ĖW��*Fq�{�", "��3;�3q��B#m����2" );
+        var_a9100c265509decb = namespace_3a4379fc54497efd::function_74def57a7cf6934a( "_encstr_956C195E6B595A8F6BB7DB17A3EBC4961B57D7F22A4671AC7BF71D", "_encstr_B5ED12333BB2330371D1EA42236DAFC0AAE01132" );
 
         if ( isdefined( var_a9100c265509decb ) )
         {

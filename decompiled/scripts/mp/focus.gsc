@@ -10,6 +10,8 @@
 #using script_005a7ffcf1a1689317;
 #using script_02669878cf5a1b6bc;
 
+#file namespace_cefad0e4840165ba;
+
 #namespace namespace_1df61626d162210f;
 
 // Namespace namespace_1df61626d162210f / namespace_cefad0e4840165ba
@@ -38,16 +40,14 @@ function function_4350f8559421d61d()
 // Size: 0x34
 function function_668d6646de9f85e6()
 {
-    self endon( "��2���о������ƽ��ʱ" );
-    level endon( "�7_+��Qp��8" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
 
     while ( true )
     {
-    LOC_00000014:
-        if ( !self function_c70fa4a09705b8be() )
+        while ( !self function_c70fa4a09705b8be() )
         {
             waitframe();
-            goto LOC_00000014;
         }
 
         childthread function_ed919a465e89e98f();
@@ -74,7 +74,7 @@ function function_31801ab8533ae1d8()
         waitframe();
     }
 
-    self notify( "�w�����{՛뙴9+��:�CY9" );
+    self notify( "_encstr_8277189BE8BDC1EBCC7B1BD59BEB99B4392BF5EE853AB1435939" );
 
     if ( var_663dab9b536c9a71 )
     {
@@ -89,8 +89,8 @@ function function_31801ab8533ae1d8()
 // Size: 0x1f
 function function_ed919a465e89e98f()
 {
-    self endon( "�w�����{՛뙴9+��:�CY9" );
-    self waittill( "�\r�Y,��}��9Y2" );
+    self endon( "_encstr_8277189BE8BDC1EBCC7B1BD59BEB99B4392BF5EE853AB1435939" );
+    self waittill( "_encstr_9A140DDD592C07F6B97DCCD2395932" );
     self.var_54f2b36b0d0243e = function_9b7ff7ef73c3451a();
 }
 
@@ -104,17 +104,18 @@ function function_bd0d33f283ede2f8()
 
     switch ( var_7c9c92fae76f6225 )
     {
-        case #"hash_fa0ed9f6bd4f4e9a":
-        case #"hash_fa18d2f6bd57925a":
-        case #"hash_fa21c4f6bd5e3815":
-        case #"hash_fa27b9f6bd62a3f2":
-        case #"hash_fa4dbdf6bd80bf52":
-        case #"hash_fa50b4f6bd82efbe":
-        case #"hash_fa50b6f6bd82f2e4":
-        case #"hash_fa50b9f6bd82f79d":
+        case #text"hash_fa0ed9f6bd4f4e9a":
+        case #text"hash_fa18d2f6bd57925a":
+        case #text"hash_fa21c4f6bd5e3815":
+        case #text"hash_fa27b9f6bd62a3f2":
+        case #text"hash_fa4dbdf6bd80bf52":
+        case #text"hash_fa50b4f6bd82efbe":
+        case #text"hash_fa50b6f6bd82f2e4":
+        case #text"hash_fa50b9f6bd82f79d":
             return true;
         default:
             return false;
+            break;
     }
 }
 
@@ -124,6 +125,6 @@ function function_bd0d33f283ede2f8()
 // Size: 0x13
 function function_bcd83cc8bed2f95b()
 {
-    self function_4c2996825f502abc( "��KR�?�", 0.57 );
+    self function_4c2996825f502abc( "_encstr_87AF064B52FF3FEB", 0.57 );
 }
 

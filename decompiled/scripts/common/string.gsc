@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xab117b9 (179378105)
 
+#file namespace_15bcbf57b169d5f3;
+
 #namespace namespace_d9e30ee835e01eac;
 
 // Namespace namespace_d9e30ee835e01eac / namespace_15bcbf57b169d5f3
@@ -13,10 +15,10 @@ function function_8345560e22fe3b10( var_6b5c8034010b9ba )
 {
     if ( isdefined( var_6b5c8034010b9ba ) )
     {
-        return "�" + var_6b5c8034010b9ba;
+        return "_encstr_890101" + var_6b5c8034010b9ba;
     }
 
-    return "�";
+    return "_encstr_890101";
 }
 
 // Namespace namespace_d9e30ee835e01eac / namespace_15bcbf57b169d5f3
@@ -25,7 +27,7 @@ function function_8345560e22fe3b10( var_6b5c8034010b9ba )
 // Size: 0x1a
 function function_46b9c00bb0535aa3( var_be61eb030b1f444c )
 {
-    return !isdefined( var_be61eb030b1f444c ) || var_be61eb030b1f444c == "�";
+    return !isdefined( var_be61eb030b1f444c ) || var_be61eb030b1f444c == "_encstr_890101";
 }
 
 // Namespace namespace_d9e30ee835e01eac / namespace_15bcbf57b169d5f3

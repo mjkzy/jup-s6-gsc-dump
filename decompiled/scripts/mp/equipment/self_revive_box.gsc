@@ -3,3 +3,5 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x1a56ad31 (441888049)
 
+#file namespace_651d58aae509b50d;
+

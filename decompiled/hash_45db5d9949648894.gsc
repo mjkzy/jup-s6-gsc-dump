@@ -7,6 +7,8 @@
 #using script_0040ee7223a578cbc8;
 #using script_038eb8f4be20d54f4;
 
+#file namespace_fc8e35fbcefcfd94;
+
 #namespace namespace_453f6d7726d3161e;
 
 // Namespace namespace_453f6d7726d3161e / namespace_fc8e35fbcefcfd94
@@ -48,11 +50,11 @@ function function_550c2a40a7f8e322()
 // Size: 0x5e
 function private function_abafe9cd03c2c0ab()
 {
-    self endon( "�u#���\r" );
+    self endon( "_encstr_94750623B2C2D10D" );
 
     while ( true )
     {
-        self waittill( "���ܓ��6\r,��+�����n�X9" );
+        self waittill( "_encstr_BEAC19AEDC9395C2360D2CC4D82BF516E8A30BD8D6F56E8E58391D" );
         function_cd0acb4784e8defa( istrue( self.var_f5f3d824a53fcf0b.var_285a93cddadff26a ), "<dev string:0>" );
         function_3f11738e6c8250e1( self.var_f0741145f9c1046f, self.var_f5f3d824a53fcf0b.var_37325e73c2b39c28 );
     }

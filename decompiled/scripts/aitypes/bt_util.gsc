@@ -5,6 +5,8 @@
 
 #using script_c7fa313d48d792b;
 
+#file namespace_f08e04b63067d27f;
+
 #namespace namespace_8259b43da74930e4;
 
 // Namespace namespace_8259b43da74930e4 / namespace_f08e04b63067d27f

@@ -9,6 +9,8 @@
 #using script_00362c58e8bb39bcda;
 #using script_04a975d4ec578d9b0;
 
+#file namespace_a7d5183f69e271b0;
+
 #namespace namespace_2711c9ad461eb709;
 
 // Namespace namespace_2711c9ad461eb709 / namespace_a7d5183f69e271b0
@@ -17,10 +19,10 @@
 // Size: 0x50
 function function_fe852f92145c24a6()
 {
-    namespace_2711c9ad461eb709::function_ac97a4f2ab8c2d53( "��\t�H�J%M[", "�>�R[K�������W", &function_851152959e7c1c87 );
-    namespace_2711c9ad461eb709::function_ac97a4f2ab8c2d53( "��\t�H�J%M[", "��S[�DP�Z�`��۳�", &function_f06f2a906262b65c );
-    namespace_71073fa38f11492\::function_bd11566d9bece37c( "�n�Q3b�l[:pQ-\b<)lEx", &function_3002136254d4d287 );
-    namespace_71073fa38f11492\::function_bd11566d9bece37c( "���Wy/�����)p}G\bLG�'", &function_1c43a59aa76726f3 );
+    namespace_2711c9ad461eb709::function_ac97a4f2ab8c2d53( "_encstr_B58F09FD4810C54A254D5B", "_encstr_AF3E0EF5525B4BABB31F88D8F3F9E357", &function_851152959e7c1c87 );
+    namespace_2711c9ad461eb709::function_ac97a4f2ab8c2d53( "_encstr_B58F09FD4810C54A254D5B", "_encstr_82D711535BAB134450E17F5A95608EB3DBB3DA", &function_f06f2a906262b65c );
+    namespace_71073fa38f11492\::function_bd11566d9bece37c( "_encstr_946E15A81E513362E0A16C5B3A70512D15083C296C4578", &function_3002136254d4d287 );
+    namespace_71073fa38f11492\::function_bd11566d9bece37c( "_encstr_ACF21517E057792FB3EFB3F5F88B29707D47084C47F327", &function_1c43a59aa76726f3 );
 }
 
 // Namespace namespace_2711c9ad461eb709 / namespace_a7d5183f69e271b0
@@ -43,12 +45,12 @@ function function_4da8fcef740e954f( var_17953215dd7c5f9b )
         return;
     }
 
-    level endon( "�7_+��Qp��8" );
-    var_17953215dd7c5f9b endon( "�;\tSC��'X�" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+    var_17953215dd7c5f9b endon( "_encstr_823B095343C6CA2758A07F" );
 
     while ( var_17953215dd7c5f9b.var_cb04aabe0bf86e4f < var_17953215dd7c5f9b.var_ad1e82b62ba4e049.var_4d283b9521569cb4 )
     {
-        foreach ( var_54ed0dc40829774, var_f2b008caa199813c in level.var_8477335b1c0ba238[ var_17953215dd7c5f9b.var_816461f6f23f6650 ][ "�u\bA#��p" ] )
+        foreach ( var_f2b008caa199813c in level.var_8477335b1c0ba238[ var_17953215dd7c5f9b.var_816461f6f23f6650 ][ "_encstr_9D75081F412399B0701B" ] )
         {
             var_62866adf7b058f4d = var_f2b008caa199813c function_17aae3fd2c16468( var_17953215dd7c5f9b );
 
@@ -62,8 +64,6 @@ function function_4da8fcef740e954f( var_17953215dd7c5f9b )
             var_f2b008caa199813c.var_7f4e080484f571f6 = undefined;
         }
 
-        var_54ed0dc40829774 = undefined;
-        var_57acddc40b2f741 = undefined;
         wait 0.1;
     }
 }
@@ -100,11 +100,11 @@ function function_17aae3fd2c16468( var_17953215dd7c5f9b )
 
     switch ( var_17953215dd7c5f9b.var_ad1e82b62ba4e049.var_cba420031462f836 )
     {
-        case #"hash_dbbbdac18e6db00d":
+        case #text"hash_dbbbdac18e6db00d":
             return self function_5854427ec968b7f();
-        case #"hash_a38d380991002d3b":
+        case #text"hash_a38d380991002d3b":
             return self function_793f941d7dff15ed();
-        case #"hash_7768ce0d537e9bbc":
+        case #text"hash_7768ce0d537e9bbc":
             return self function_bf19835f22615d63();
         default:
             function_4afbe349a074b850( "<dev string:0>" + var_17953215dd7c5f9b.var_ad1e82b62ba4e049.var_cba420031462f836 );
@@ -139,7 +139,7 @@ function function_1c43a59aa76726f3( var_221820d7edce65f3, var_b7e50a5d219435c4 )
         var_b7e50a5d219435c4 namespace_2711c9ad461eb709::function_afe6658cffe7d1a8();
     }
 
-    foreach ( var_54ed2dc40829bda, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+    foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
     {
         var_600955d039b2fd47 = isdefined( var_f2b008caa199813c.var_b8abadd2c4d56fd8 ) && isdefined( var_f2b008caa199813c.var_b8abadd2c4d56fd8.var_ed58eab716c4a02a ) && var_f2b008caa199813c.var_b8abadd2c4d56fd8.var_ed58eab716c4a02a == var_221820d7edce65f3;
         var_618adc4f1f1c1872 = var_b7e50a5d219435c4.var_816461f6f23f6650 != var_f2b008caa199813c.var_816461f6f23f6650;
@@ -149,9 +149,6 @@ function function_1c43a59aa76726f3( var_221820d7edce65f3, var_b7e50a5d219435c4 )
             var_f2b008caa199813c namespace_2711c9ad461eb709::function_8fd21242a694aa72();
         }
     }
-
-    var_54ed2dc40829bda = undefined;
-    var_57acbdc40b2f2db = undefined;
 }
 
 // Namespace namespace_2711c9ad461eb709 / namespace_a7d5183f69e271b0
@@ -160,12 +157,12 @@ function function_1c43a59aa76726f3( var_221820d7edce65f3, var_b7e50a5d219435c4 )
 // Size: 0x98
 function function_59c1dbdc2ad03ad6( var_17953215dd7c5f9b, var_221820d7edce65f3 )
 {
-    if ( isdefined( var_221820d7edce65f3.var_816461f6f23f6650 ) && var_221820d7edce65f3.var_816461f6f23f6650 != var_17953215dd7c5f9b.var_816461f6f23f6650 && var_221820d7edce65f3.var_816461f6f23f6650 != "��\b]ih��i" )
+    if ( isdefined( var_221820d7edce65f3.var_816461f6f23f6650 ) && var_221820d7edce65f3.var_816461f6f23f6650 != var_17953215dd7c5f9b.var_816461f6f23f6650 && var_221820d7edce65f3.var_816461f6f23f6650 != "_encstr_9BA4085D6968B49B0769" )
     {
         return false;
     }
 
-    if ( isdefined( var_221820d7edce65f3.var_b1e0021f8e1d71e1 ) && var_221820d7edce65f3.var_b1e0021f8e1d71e1 != var_17953215dd7c5f9b.var_816461f6f23f6650 && var_221820d7edce65f3.var_b1e0021f8e1d71e1 != "��\b]ih��i" )
+    if ( isdefined( var_221820d7edce65f3.var_b1e0021f8e1d71e1 ) && var_221820d7edce65f3.var_b1e0021f8e1d71e1 != var_17953215dd7c5f9b.var_816461f6f23f6650 && var_221820d7edce65f3.var_b1e0021f8e1d71e1 != "_encstr_9BA4085D6968B49B0769" )
     {
         return false;
     }
@@ -179,7 +176,7 @@ function function_59c1dbdc2ad03ad6( var_17953215dd7c5f9b, var_221820d7edce65f3 )
 // Size: 0x63
 function function_f06f2a906262b65c( var_17953215dd7c5f9b )
 {
-    if ( var_17953215dd7c5f9b.var_ad1e82b62ba4e049.var_cba420031462f836 != "��k�7�d�u�X���" || self function_793f941d7dff15ed() )
+    if ( var_17953215dd7c5f9b.var_ad1e82b62ba4e049.var_cba420031462f836 != "_encstr_8AB40E6BCB3703D164F375B0589082AD" || self function_793f941d7dff15ed() )
     {
         return;
     }

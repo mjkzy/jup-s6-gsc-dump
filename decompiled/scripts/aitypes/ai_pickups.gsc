@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x12b6fba8 (313981864)
 
+#file namespace_8e96ae2f715116d8;
+
 #namespace namespace_80d06b984eaaa7a9;
 
 // Namespace namespace_80d06b984eaaa7a9 / namespace_8e96ae2f715116d8
@@ -59,7 +61,7 @@ function function_48eefcb82b853c11( var_7f0af479171bfebd )
     var_1361f1a11ba15c7e = function_53d57c112257ea8a();
     var_38dc9ccee3b4b86f = function_4351d0a15b2e02e7( var_1361f1a11ba15c7e, self.var_cefc229ff6de3343 );
 
-    foreach ( var_54ed0dc40829774, var_326a108db3341ff9 in var_38dc9ccee3b4b86f )
+    foreach ( var_326a108db3341ff9 in var_38dc9ccee3b4b86f )
     {
         var_910f3f6c8b8693e0 = function_7bf8496cb1c4eee8( var_326a108db3341ff9 );
 
@@ -70,8 +72,6 @@ function function_48eefcb82b853c11( var_7f0af479171bfebd )
         }
     }
 
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
     return anim.var_93c602088f1b9045;
 }
 

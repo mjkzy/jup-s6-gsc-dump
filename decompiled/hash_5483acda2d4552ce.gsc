@@ -5,6 +5,8 @@
 
 #using script_a9ff503c643e71a;
 
+#file namespace_8efd0baaa3c82596;
+
 #namespace namespace_663f50e054d832d7;
 
 // Namespace namespace_663f50e054d832d7 / namespace_8efd0baaa3c82596
@@ -13,6 +15,6 @@
 // Size: 0xf
 function function_c92dd50e8e081414()
 {
-    thread namespace_87aa8ad55dad1e84\::function_626fb204e5a41e30( "��fl�" );
+    thread namespace_87aa8ad55dad1e84\::function_626fb204e5a41e30( "_encstr_831D0618DB666CA7" );
 }
 

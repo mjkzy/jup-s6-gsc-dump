@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xca0e8823 (3389949987)
 
+#file namespace_f3adc1a051236823;
+
 #namespace namespace_fa8af08caff1e89;
 
 // Namespace namespace_fa8af08caff1e89 / namespace_f3adc1a051236823
@@ -13,7 +15,7 @@ function function_5191187bf22b1785( var_433e80959fee26e6 )
 {
     self function_5e03f3d2f6b324f7();
 
-    foreach ( var_54ed0dc40829774, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+    foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
     {
         if ( var_f2b008caa199813c != var_433e80959fee26e6 )
         {
@@ -23,9 +25,6 @@ function function_5191187bf22b1785( var_433e80959fee26e6 )
 
         self function_b0ccb977e93a2462( var_f2b008caa199813c );
     }
-
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
 }
 
 // Namespace namespace_fa8af08caff1e89 / namespace_f3adc1a051236823
@@ -34,13 +33,10 @@ function function_5191187bf22b1785( var_433e80959fee26e6 )
 // Size: 0x56
 function function_891e965fe868c78d()
 {
-    foreach ( var_54ed2dc40829bda, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+    foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
     {
         self function_766594025cfa0369( var_f2b008caa199813c );
     }
-
-    var_54ed2dc40829bda = undefined;
-    var_57acbdc40b2f2db = undefined;
 }
 
 // Namespace namespace_fa8af08caff1e89 / namespace_f3adc1a051236823
@@ -59,11 +55,11 @@ function function_e1d17b93700838a6( var_816461f6f23f6650 )
 // Size: 0x8c
 function function_80edf27ac5bd357e( var_816461f6f23f6650 )
 {
-    self endon( "�u#���\r" );
+    self endon( "_encstr_94750623B2C2D10D" );
 
     for ( ;; )
     {
-        foreach ( var_54eccdc40828ea8, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+        foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
         {
             if ( var_f2b008caa199813c.var_816461f6f23f6650 == var_816461f6f23f6650 )
             {
@@ -74,9 +70,7 @@ function function_80edf27ac5bd357e( var_816461f6f23f6650 )
             self function_766594025cfa0369( var_f2b008caa199813c );
         }
 
-        var_54eccdc40828ea8 = undefined;
-        var_57ad1dc40b3000d = undefined;
-        level waittill( "��=�W�`" );
+        level waittill( "_encstr_A6170CC23DE3AD571BF003071B60" );
     }
 }
 
@@ -96,14 +90,14 @@ function function_3d192ff7c8c45f2d( var_90d9dd72e4455c98, var_418a5c9b9391dfc7 )
 // Size: 0x159
 function function_c0592138c2518ef5( var_90d9dd72e4455c98, var_418a5c9b9391dfc7 )
 {
-    self endon( "�u#���\r" );
+    self endon( "_encstr_94750623B2C2D10D" );
     var_816461f6f23f6650 = var_90d9dd72e4455c98.var_816461f6f23f6650;
 
     for ( ;; )
     {
         if ( level.var_12a5d9a3518bf9e3 )
         {
-            foreach ( var_54ecedc4082930e, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+            foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
             {
                 if ( istrue( var_418a5c9b9391dfc7 ) )
                 {
@@ -127,13 +121,10 @@ function function_c0592138c2518ef5( var_90d9dd72e4455c98, var_418a5c9b9391dfc7 )
 
                 self function_766594025cfa0369( var_f2b008caa199813c );
             }
-
-            var_54ecedc4082930e = undefined;
-            var_57acfdc40b2fba7 = undefined;
         }
         else
         {
-            foreach ( var_54ec8dc408285dc, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+            foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
             {
                 if ( istrue( var_418a5c9b9391dfc7 ) )
                 {
@@ -149,12 +140,9 @@ function function_c0592138c2518ef5( var_90d9dd72e4455c98, var_418a5c9b9391dfc7 )
 
                 self function_766594025cfa0369( var_f2b008caa199813c );
             }
-
-            var_54ec8dc408285dc = undefined;
-            var_57ac5dc40b2e5a9 = undefined;
         }
 
-        level waittill( "��=�W�`" );
+        level waittill( "_encstr_A6170CC23DE3AD571BF003071B60" );
     }
 }
 
@@ -164,16 +152,16 @@ function function_c0592138c2518ef5( var_90d9dd72e4455c98, var_418a5c9b9391dfc7 )
 // Size: 0x6c
 function function_2a5ea72db1e97e5b( var_90d9dd72e4455c98 )
 {
-    self notify( "�-H�S+oֲ��\nm��D?t���K" );
-    self endon( "�u#���\r" );
-    level endon( "�7_+��Qp��8" );
-    var_90d9dd72e4455c98 endon( "��2���о������ƽ��ʱ" );
-    self endon( "�-H�S+oֲ��\nm��D?t���K" );
-    self endon( "����[������KgV�s���&��" );
+    self notify( "_encstr_892D1848EF532B6FD6B2F8880A6D13CD7F86443F74AF129BFA4B" );
+    self endon( "_encstr_94750623B2C2D10D" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+    var_90d9dd72e4455c98 endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_892D1848EF532B6FD6B2F8880A6D13CD7F86443F74AF129BFA4B" );
+    self endon( "_encstr_BEAF16ADC25B958A870E8DDEE64B6756AA73ABDCC2268DAC" );
 
     while ( true )
     {
-        level waittill( "�1c�k�1���`�j", var_f2b008caa199813c );
+        level waittill( "_encstr_A97F0F3163C26BF0923183FBA67F60AD6A", var_f2b008caa199813c );
 
         if ( isdefined( self ) && isdefined( var_f2b008caa199813c ) && var_f2b008caa199813c != var_90d9dd72e4455c98 )
         {
@@ -188,16 +176,16 @@ function function_2a5ea72db1e97e5b( var_90d9dd72e4455c98 )
 // Size: 0x56
 function function_848eabd547d7ac3b( var_90d9dd72e4455c98, var_135e2fd5369f00db )
 {
-    self notify( "�U��-��(�\\]�xK�V��z�_���O%" );
-    self endon( "�u#���\r" );
-    level endon( "�7_+��Qp��8" );
-    var_90d9dd72e4455c98 endon( "��2���о������ƽ��ʱ" );
-    self endon( "�U��-��(�\\]�xK�V��z�_���O%" );
-    self endon( "����[������KgV�s���&��" );
+    self notify( "_encstr_8F551AF2F82DCFC228ED5C5D83784BF75690FB7A01865FFCF0CD4F25" );
+    self endon( "_encstr_94750623B2C2D10D" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+    var_90d9dd72e4455c98 endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_8F551AF2F82DCFC228ED5C5D83784BF75690FB7A01865FFCF0CD4F25" );
+    self endon( "_encstr_BEAF16ADC25B958A870E8DDEE64B6756AA73ABDCC2268DAC" );
 
     while ( true )
     {
-        var_135e2fd5369f00db waittill( "�B\r���VN���ٕ�" );
+        var_135e2fd5369f00db waittill( "_encstr_BA420DB7DDE6564ED0D00B9BD9958C" );
         self function_766594025cfa0369( var_90d9dd72e4455c98 );
     }
 }

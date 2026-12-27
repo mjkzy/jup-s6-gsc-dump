@@ -9,6 +9,8 @@
 #using script_006a4dd5b41c09d1dc;
 #using script_04145a7b3d8867dc9;
 
+#file namespace_27f6f09425d5aa60;
+
 #namespace namespace_345c03315f647a48;
 
 // Namespace namespace_345c03315f647a48 / namespace_27f6f09425d5aa60
@@ -37,7 +39,7 @@ function function_e45e46b7c35deadb()
 // Size: 0x17
 function function_af397096c70dc429()
 {
-    level.var_97eba0b0f5c79da2[ "�a�K�[�G/]P���" ] = &function_93856c0dcbc3235f;
+    level.var_97eba0b0f5c79da2[ "_encstr_AB610FE2984BD75BAA471D2F5D50F7DDEF" ] = &function_93856c0dcbc3235f;
 }
 
 // Namespace namespace_345c03315f647a48 / namespace_27f6f09425d5aa60
@@ -57,20 +59,18 @@ function function_b6e391999326a262()
 // Size: 0xde
 function function_93856c0dcbc3235f()
 {
-    self notify( "��I�|�3���� " );
-    self endon( "��I�|�3���� " );
-    self endon( "��2���о������ƽ��ʱ" );
-    level endon( "�7_+��Qp��8" );
+    self notify( "_encstr_BE990F49DD7CF1BC33A3E997E3BAF3200B" );
+    self endon( "_encstr_BE990F49DD7CF1BC33A3E997E3BAF3200B" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
     self function_1d1f4cf1edbe0a17();
 
-LOC_0000002f:
-    if ( !isdefined( level.var_47fd390194697095 ) )
+    while ( !isdefined( level.var_47fd390194697095 ) )
     {
         wait 0.05;
-        goto LOC_0000002f;
     }
 
-    self function_a67b12299918b6bc( "��n����-�7", 0 );
+    self function_a67b12299918b6bc( "_encstr_9DF30B6E95E0C293C2D12DF637", 0 );
     thread function_fd9822fcc50318a7();
 
     while ( true )
@@ -88,7 +88,7 @@ LOC_0000002f:
 
             if ( isdefined( var_9fe400eae7424996 ) )
             {
-                self function_b57bdf89353b7502( var_9fe400eae7424996.var_cefc229ff6de3343, 0, "�+\n^\b���8" );
+                self function_b57bdf89353b7502( var_9fe400eae7424996.var_cefc229ff6de3343, 0, "_encstr_AD2B0A105E08EAEE1BE70B38" );
             }
         }
         else if ( !namespace_345c03315f647a48::function_946809ec584c3038() )
@@ -112,7 +112,7 @@ function function_fd9822fcc50318a7()
 {
     while ( true )
     {
-        level waittill( "�t����}Nʹ��" );
+        level waittill( "_encstr_8F740BF4BD9BB27D4ECAB9B2E8" );
 
         if ( namespace_345c03315f647a48::function_946809ec584c3038() )
         {

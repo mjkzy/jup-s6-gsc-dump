@@ -9,6 +9,8 @@
 #using script_006849a875af56e3e;
 #using script_023ef6c1e2fc0a20f;
 
+#file namespace_b47d9e242ea192bc;
+
 #namespace namespace_1c4c07369f28b4f1;
 
 // Namespace namespace_1c4c07369f28b4f1 / namespace_b47d9e242ea192bc

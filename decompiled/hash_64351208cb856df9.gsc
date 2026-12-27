@@ -8,6 +8,8 @@
 #using script_0041387eecc35b88bf;
 #using script_07956d56c4922bd1;
 
+#file namespace_279f1071df8a38d7;
+
 #namespace namespace_eabc780d2f9ee9d2;
 
 // Namespace namespace_eabc780d2f9ee9d2 / namespace_279f1071df8a38d7
@@ -71,14 +73,11 @@ function function_c674a361b3768cf3( var_7669bfa60fd97d51 )
 
     if ( isdefined( var_2ac3a103e9dc3bc4.var_5a446eb1e25a8405 ) )
     {
-        foreach ( var_54ed0dc40829774, var_5ce59734270d5894 in var_2ac3a103e9dc3bc4.var_5a446eb1e25a8405 )
+        foreach ( var_5ce59734270d5894 in var_2ac3a103e9dc3bc4.var_5a446eb1e25a8405 )
         {
             var_6cd7ebc66ad6f7ce = namespace_eabc780d2f9ee9d2::function_4766b60677a139fd( var_5ce59734270d5894 );
             var_35d3425cf6c2d4a7[ var_35d3425cf6c2d4a7.size ] = var_6cd7ebc66ad6f7ce;
         }
-
-        var_54ed0dc40829774 = undefined;
-        var_57acddc40b2f741 = undefined;
     }
 
     /#

@@ -11,6 +11,8 @@
 #using script_003d2770dc09c1243;
 #using script_0642082e8edba5663;
 
+#file namespace_52715711bf01a187;
+
 #namespace namespace_71922c58861a79af;
 
 // Namespace namespace_71922c58861a79af / namespace_52715711bf01a187
@@ -32,7 +34,7 @@ function function_c92dd50e8e081414()
 
     function_af397096c70dc429();
     function_a29ae3fa1c7c3149();
-    namespace_fed7ec0976bb84c5\::function_b84a62e3028640d7( undefined, undefined, [ "�Y�D\t��6�ei��x", "���Y��������;�����" ] );
+    namespace_fed7ec0976bb84c5\::function_b84a62e3028640d7( undefined, undefined, [ "_encstr_A7590EFB074409F3C836A8656989C078", "_encstr_B8A1151BC659C2C9FA9B1B9C960EA3D73BF60BB1FAEDDC" ] );
 }
 
 // Namespace namespace_71922c58861a79af / namespace_52715711bf01a187
@@ -51,7 +53,7 @@ function function_e45e46b7c35deadb()
 // Size: 0x17
 function function_af397096c70dc429()
 {
-    level.var_97eba0b0f5c79da2[ "�a�K�[�G/]P���" ] = &function_f53e067f453eab24;
+    level.var_97eba0b0f5c79da2[ "_encstr_AB610FE2984BD75BAA471D2F5D50F7DDEF" ] = &function_f53e067f453eab24;
 }
 
 // Namespace namespace_71922c58861a79af / namespace_52715711bf01a187
@@ -68,10 +70,10 @@ function function_a29ae3fa1c7c3149()
 // Size: 0x57
 function function_f53e067f453eab24()
 {
-    self notify( "�Y�D\t��6�ei��x" );
-    self endon( "�Y�D\t��6�ei��x" );
-    self endon( "��2���о������ƽ��ʱ" );
-    level endon( "�7_+��Qp��8" );
+    self notify( "_encstr_A7590EFB074409F3C836A8656989C078" );
+    self endon( "_encstr_A7590EFB074409F3C836A8656989C078" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
 
     while ( true )
     {

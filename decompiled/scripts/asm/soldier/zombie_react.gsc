@@ -10,6 +10,8 @@
 #using script_00692b19b8e5f8f9e8;
 #using script_02b79931b08683e0a;
 
+#file namespace_b6aa490da8d36b49;
+
 #namespace namespace_952f8c68f7ecfd1b;
 
 // Namespace namespace_952f8c68f7ecfd1b / namespace_b6aa490da8d36b49
@@ -18,6 +20,6 @@
 // Size: 0x63
 function function_6213f661e1cab0c5( var_301694ba27d93ff7, var_4eac56982b6ca449, var_f2b19b25d457c2a6, var_f3cadc51d63225c7 )
 {
-    return isdefined( self.var_f0741145f9c1046f ) && isdefined( self.var_f0741145f9c1046f.var_923f43b1c30c2593 ) && self.var_f0741145f9c1046f.var_923f43b1c30c2593 == "���Z0*a";
+    return isdefined( self.var_f0741145f9c1046f ) && isdefined( self.var_f0741145f9c1046f.var_923f43b1c30c2593 ) && self.var_f0741145f9c1046f.var_923f43b1c30c2593 == "_encstr_83CB07BA5A302A6115";
 }
 

@@ -9,6 +9,8 @@
 #using script_006fefaca85ccc3691;
 #using script_022a6a30cd2caed85;
 
+#file namespace_de5151d68164781a;
+
 #namespace namespace_777f15a00eb29dd4;
 
 // Namespace namespace_777f15a00eb29dd4 / namespace_de5151d68164781a
@@ -17,7 +19,7 @@
 // Size: 0x18
 function function_c90a833ef2e8e20f()
 {
-    namespace_777f15a00eb29dd4::function_2344ee6a8c207eb3( "�\"\ro�`Wo�����", "����;<�pa�0�w?9�����{�", &function_e45ca4d992c163a6 );
+    namespace_777f15a00eb29dd4::function_2344ee6a8c207eb3( "_encstr_B5220D6FCB60576FAD93B2EA1805AF", "_encstr_89B31617DDE33B3CBB7061DA30FF773F39B19DBBEDE97B83", &function_e45ca4d992c163a6 );
 }
 
 // Namespace namespace_777f15a00eb29dd4 / namespace_de5151d68164781a
@@ -37,17 +39,20 @@ function function_9a2fd0d19774edde()
 {
     switch ( namespace_cd0b2d039510b38d\::function_9d51f6d5a4e8ed39() )
     {
-        case #"hash_1e4846dca3ccf38":
-        case #"hash_ca6516c10db2c95":
-        case #"hash_5e78ea9021845d4a":
-        case #"hash_7f9c384a34cc392f":
-        case #"hash_9a6f07d0214a87db":
-        case #"hash_c065cef60f38490a":
-        case #"hash_c7f4420f385eeb3d":
+        case #text"hash_1e4846dca3ccf38":
+        case #text"hash_ca6516c10db2c95":
+        case #text"hash_5e78ea9021845d4a":
+        case #text"hash_7f9c384a34cc392f":
+        case #text"hash_9a6f07d0214a87db":
+        case #text"hash_c065cef60f38490a":
+        case #text"hash_c7f4420f385eeb3d":
             return true;
         default:
             return false;
+            break;
     }
+
+    return false;
 }
 
 // Namespace namespace_777f15a00eb29dd4 / namespace_de5151d68164781a
@@ -60,13 +65,13 @@ function function_7e1e20776bab2af9( var_fdb3e627b5201317 )
     {
         switch ( namespace_cd0b2d039510b38d\::function_9d51f6d5a4e8ed39() )
         {
-            case #"hash_1e4846dca3ccf38":
-            case #"hash_ca6516c10db2c95":
-            case #"hash_5e78ea9021845d4a":
-            case #"hash_7f9c384a34cc392f":
-            case #"hash_9a6f07d0214a87db":
-            case #"hash_c065cef60f38490a":
-            case #"hash_c7f4420f385eeb3d":
+            case #text"hash_1e4846dca3ccf38":
+            case #text"hash_ca6516c10db2c95":
+            case #text"hash_5e78ea9021845d4a":
+            case #text"hash_7f9c384a34cc392f":
+            case #text"hash_9a6f07d0214a87db":
+            case #text"hash_c065cef60f38490a":
+            case #text"hash_c7f4420f385eeb3d":
                 return true;
             default:
                 return false;

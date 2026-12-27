@@ -25,6 +25,8 @@
 #using script_00532a248adf1d29c1;
 #using script_070eae1b2101a187;
 
+#file namespace_a9afa590a6465da6;
+
 #namespace namespace_aa82a714f10d598b;
 
 // Namespace namespace_aa82a714f10d598b / namespace_a9afa590a6465da6

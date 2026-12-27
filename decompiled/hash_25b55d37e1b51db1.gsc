@@ -6,6 +6,8 @@
 #using script_00d74ae0b4aa21186;
 #using script_04a55403d502e794f;
 
+#file namespace_3df563b7c04eb8eb;
+
 #namespace namespace_300f1cce1122a2ea;
 
 // Namespace namespace_300f1cce1122a2ea / namespace_3df563b7c04eb8eb
@@ -21,16 +23,16 @@ function function_69b64f047b0af1db( var_325752cb29127eeb )
     if ( !isdefined( level.var_3c59090ee220ab3d.var_79f6e2f0b660a88.var_cbd599cc41b2a3f1 ) )
     {
         var_2a96d0ea58c991be = [];
-        var_2a96d0ea58c991be[ 0 ] = "��\t�O�c���";
-        var_2a96d0ea58c991be[ 1 ] = "�k��j[Q���i�";
-        var_2a96d0ea58c991be[ 2 ] = "��Y//�'��1����3�$";
-        var_2a96d0ea58c991be[ 5 ] = "�u#���\r";
-        var_2a96d0ea58c991be[ 9 ] = "��\b���+ڿ]";
-        var_2a96d0ea58c991be[ 12 ] = "�0{K��Q�Tw���";
-        var_2a96d0ea58c991be[ 14 ] = "����Y��wC�OL�";
-        var_2a96d0ea58c991be[ 15 ] = "�! v������\b�T��W��";
-        var_2a96d0ea58c991be[ 31 ] = "��\b�-I?�";
-        var_2a96d0ea58c991be[ 32 ] = "���";
+        var_2a96d0ea58c991be[ 0 ] = "_encstr_BD8E09C04F9F630FA387EF";
+        var_2a96d0ea58c991be[ 1 ] = "_encstr_9D140E6BF010ED6A5B0B51D9DCD369B0";
+        var_2a96d0ea58c991be[ 2 ] = "_encstr_BAA310592F2FC12793E331F8E0F0F3339324";
+        var_2a96d0ea58c991be[ 5 ] = "_encstr_94750623B2C2D10D";
+        var_2a96d0ea58c991be[ 9 ] = "_encstr_B1FD08CFF8982BDABF5D";
+        var_2a96d0ea58c991be[ 12 ] = "_encstr_86300E7B4B911FFB51855477A618B7E3";
+        var_2a96d0ea58c991be[ 14 ] = "_encstr_94010E13D5D8C659A3F57743964F4C97";
+        var_2a96d0ea58c991be[ 15 ] = "_encstr_A921122076A0E31F8798A2EA08A754B7FB57BBBC";
+        var_2a96d0ea58c991be[ 31 ] = "_encstr_95F8087FD92D49163FF2";
+        var_2a96d0ea58c991be[ 32 ] = "_encstr_B41106131905BFA2";
         level.var_3c59090ee220ab3d.var_79f6e2f0b660a88.var_cbd599cc41b2a3f1 = var_2a96d0ea58c991be;
     }
 
@@ -46,13 +48,13 @@ function function_69b64f047b0af1db( var_325752cb29127eeb )
 // Size: 0x127
 function function_712abddb7195a3ee()
 {
-    level endon( "�7_+��Qp��8" );
-    self endon( "�u#���\r" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+    self endon( "_encstr_94750623B2C2D10D" );
     var_31e0a58d7f56932b = self.var_3c59090ee220ab3d.var_3c91684198954c83.var_83f7c458a67d43;
 
     while ( true )
     {
-        self waittill( "���M�K#0\t��p�", var_bd73c7acc56cd20c, var_5edf4abb60dd7033, var_455bc5f6c5816328, var_b205c30302d9fea5 );
+        self waittill( "_encstr_8E980CFB4DE84B233009CBE270FD", var_bd73c7acc56cd20c, var_5edf4abb60dd7033, var_455bc5f6c5816328, var_b205c30302d9fea5 );
 
         if ( isdefined( level.var_3c59090ee220ab3d.var_79f6e2f0b660a88.var_cbd599cc41b2a3f1[ var_5edf4abb60dd7033 ] ) && isdefined( var_bd73c7acc56cd20c ) && isdefined( var_5edf4abb60dd7033 ) && isdefined( var_455bc5f6c5816328 ) && isdefined( var_b205c30302d9fea5 ) )
         {

@@ -13,6 +13,8 @@
 #using script_002d9d24f7c63ac143;
 #using script_0600b944a95c3a7bf;
 
+#file namespace_bdc206d01804f08f;
+
 #namespace namespace_3763052d4f11ce3d;
 
 // Namespace namespace_3763052d4f11ce3d / namespace_bdc206d01804f08f
@@ -21,9 +23,9 @@
 // Size: 0x44
 function function_12d7ca3ff609caba()
 {
-    namespace_3763052d4f11ce3d::function_2344ee6a8c207eb3( "�@\nCJpxj�sM", "�o�h�Lˡ", &function_e7715ffb329c1b40 );
-    namespace_3763052d4f11ce3d::function_2344ee6a8c207eb3( "�@\nCJpxj�sM", "��۹���Y", &function_92e126d1a5d3fb2 );
-    namespace_3763052d4f11ce3d::function_2344ee6a8c207eb3( "�@\nCJpxb�sM", "��1U�?�ȟ��", &function_94dcdd399513b2ce );
+    namespace_3763052d4f11ce3d::function_2344ee6a8c207eb3( "_encstr_A9400A434A0370786ACC734D", "_encstr_8F6F07EA68974CCBA1", &function_e7715ffb329c1b40 );
+    namespace_3763052d4f11ce3d::function_2344ee6a8c207eb3( "_encstr_A9400A434A0370786ACC734D", "_encstr_87CE07DBB9A885AD59", &function_92e126d1a5d3fb2 );
+    namespace_3763052d4f11ce3d::function_2344ee6a8c207eb3( "_encstr_A9400A434A03707862CC734D", "_encstr_BEC10C315510D53F91C89FA00B80", &function_94dcdd399513b2ce );
 }
 
 // Namespace namespace_3763052d4f11ce3d / namespace_bdc206d01804f08f
@@ -61,16 +63,16 @@ function function_94dcdd399513b2ce( var_8ab43839b6f79784 )
     {
         namespace_1a507865f681850e\::function_dd35df43cf0f64f4( var_8ab43839b6f79784 );
     }
-    else if ( namespace_aead94004cf4c147\::function_7e103028c464ab9a( namespace_38b993c4618e76cd\::function_b88cfb4893ceedac( var_8ab43839b6f79784 ) ) && namespace_aead94004cf4c147\::function_8a160d9935d47f5e( var_8ab43839b6f79784, "��\n�մ����:", 1 ) )
+    else if ( namespace_aead94004cf4c147\::function_7e103028c464ab9a( namespace_38b993c4618e76cd\::function_b88cfb4893ceedac( var_8ab43839b6f79784 ) ) && namespace_aead94004cf4c147\::function_8a160d9935d47f5e( var_8ab43839b6f79784, "_encstr_BE8F0AB217D5B4E0DACADC3A", 1 ) )
     {
-        namespace_aead94004cf4c147\::function_9d094fac5ae6454e( var_8ab43839b6f79784, "��\n�մ����:", 1 );
+        namespace_aead94004cf4c147\::function_9d094fac5ae6454e( var_8ab43839b6f79784, "_encstr_BE8F0AB217D5B4E0DACADC3A", 1 );
     }
     else
     {
         return false;
     }
 
-    namespace_3763052d4f11ce3d::function_29e7ed965e4483df( "�@\nCJpxb�sM" );
+    namespace_3763052d4f11ce3d::function_29e7ed965e4483df( "_encstr_A9400A434A03707862CC734D" );
     return true;
 }
 

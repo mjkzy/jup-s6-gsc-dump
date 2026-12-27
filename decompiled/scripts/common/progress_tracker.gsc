@@ -6,6 +6,8 @@
 #using script_4a55403d502e794f;
 #using script_692b19b8e5f8f9e8;
 
+#file namespace_96552c234e66ebee;
+
 #namespace namespace_347adb0dcffb8479;
 
 // Namespace namespace_347adb0dcffb8479 / namespace_96552c234e66ebee
@@ -95,7 +97,7 @@ function function_e619a5f97879fa4a()
 {
     var_9eb651441b8f9d6f = 0;
 
-    foreach ( var_54ed0dc40829774, var_b6424e073ecedad2 in self.var_a2ac3aef20ead013 )
+    foreach ( var_b6424e073ecedad2 in self.var_a2ac3aef20ead013 )
     {
         if ( isdefined( var_b6424e073ecedad2 ) )
         {
@@ -105,9 +107,6 @@ function function_e619a5f97879fa4a()
 
         var_9eb651441b8f9d6f = 1;
     }
-
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
 
     if ( var_9eb651441b8f9d6f )
     {

@@ -9,6 +9,8 @@
 #using script_004c770a9a4ad7659c;
 #using script_04a55403d502e794f;
 
+#file namespace_dd03dacb11112649;
+
 #namespace namespace_1b6238014513ce61;
 
 // Namespace namespace_1b6238014513ce61 / namespace_dd03dacb11112649
@@ -25,6 +27,6 @@ function function_8c77e60abbae83bd()
 // Size: 0xe
 function function_3bf2c1ee7854b63a()
 {
-    namespace_1b6238014513ce61::function_39bdf36317018780( "��\b���)��" );
+    namespace_1b6238014513ce61::function_39bdf36317018780( "_encstr_96BB08B1A0CE7F29A3C0" );
 }
 

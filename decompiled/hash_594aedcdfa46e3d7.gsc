@@ -11,6 +11,8 @@
 #using script_00380b66b9cd34d48b;
 #using script_0509a782dd5b89cf1;
 
+#file namespace_9e7b04da80a97ce9;
+
 #namespace namespace_4661781de8850ae4;
 
 // Namespace namespace_4661781de8850ae4 / namespace_9e7b04da80a97ce9
@@ -19,6 +21,6 @@
 // Size: 0x13
 function function_ad3d69b62bc6fb2f()
 {
-    namespace_58a74e7d54b56e8d\::function_780436b8e6b9b1ce( "��Xw�-ra�", &namespace_2c99f682179581bf\::function_e5931b9f76ed6cda );
+    namespace_58a74e7d54b56e8d\::function_780436b8e6b9b1ce( "_encstr_A7900B587786062D7207617FDA", &namespace_2c99f682179581bf\::function_e5931b9f76ed6cda );
 }
 

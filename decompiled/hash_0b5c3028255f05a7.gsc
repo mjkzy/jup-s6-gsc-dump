@@ -5,6 +5,8 @@
 
 #using script_4d5a55fca0ed1835;
 
+#file namespace_d4c274f52daa4e49;
+
 #namespace namespace_f12bb34d03822f82;
 
 // Namespace namespace_f12bb34d03822f82 / namespace_d4c274f52daa4e49
@@ -38,13 +40,13 @@ function function_83964876b5d39a1e()
 // Size: 0x49
 function function_4ae36036bf751abe( var_b6424e073ecedad2 )
 {
-    self endon( "��2���о������ƽ��ʱ" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
 
     while ( true )
     {
-        self waittill( "����s��3^7��gVN", var_7148c1a6f25491f8, var_b1ed99d611af871b );
+        self waittill( "_encstr_B1EB101BAB9673B71DB4335E37959C67564E", var_7148c1a6f25491f8, var_b1ed99d611af871b );
 
-        if ( var_7148c1a6f25491f8 == "�/�8+s��������³" )
+        if ( var_7148c1a6f25491f8 == "_encstr_B12F11ED382B73BE1BF6B08CEDAE1DF5C4C2B3" )
         {
             self [[ var_b6424e073ecedad2 ]]();
             return;
@@ -60,18 +62,18 @@ function function_4ae36036bf751abe( var_b6424e073ecedad2 )
 // Size: 0x5f
 function function_43a9b7793648c22a( var_b6424e073ecedad2 )
 {
-    self endon( "��2���о������ƽ��ʱ" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
 
     while ( true )
     {
-        self waittill( "����s��3^7��gVN", var_7148c1a6f25491f8, var_b1ed99d611af871b );
+        self waittill( "_encstr_B1EB101BAB9673B71DB4335E37959C67564E", var_7148c1a6f25491f8, var_b1ed99d611af871b );
 
-        if ( var_7148c1a6f25491f8 == "��逰E��'K�H\rM�7�" )
+        if ( var_7148c1a6f25491f8 == "_encstr_B19D11E980B04599DB274BC9480D4DDF1E37A4" )
         {
             self [[ var_b6424e073ecedad2 ]]( -1 );
             return;
         }
-        else if ( var_7148c1a6f25491f8 == "��\r�n7}��+؎" )
+        else if ( var_7148c1a6f25491f8 == "_encstr_B8EF0D1BC60B6E377D9BCA1B2BD88E" )
         {
             self [[ var_b6424e073ecedad2 ]]( var_b1ed99d611af871b );
             return;
@@ -87,15 +89,17 @@ function function_43a9b7793648c22a( var_b6424e073ecedad2 )
 // Size: 0x9d
 function function_9f43fc17ca294d1b( var_b6424e073ecedad2 )
 {
-    self endon( "�u#���\r" );
-    self endon( "��2�7�������" );
+    self endon( "_encstr_94750623B2C2D10D" );
+    self endon( "_encstr_83820B329637B1EDCDE6CAC6E8" );
+    var_26462d8fcd79eb0c = level.var_c20b2ffc23334c37.var_17e81120b3674e25.size;
 
-    for ( var_26462d8fcd79eb0c = level.var_c20b2ffc23334c37.var_17e81120b3674e25.size; var_26462d8fcd79eb0c == level.var_c20b2ffc23334c37.var_17e81120b3674e25.size; var_26462d8fcd79eb0c = level.var_c20b2ffc23334c37.var_17e81120b3674e25.size )
+    while ( var_26462d8fcd79eb0c == level.var_c20b2ffc23334c37.var_17e81120b3674e25.size )
     {
         waitframe();
 
         if ( level.var_c20b2ffc23334c37.var_17e81120b3674e25.size < var_26462d8fcd79eb0c )
         {
+            var_26462d8fcd79eb0c = level.var_c20b2ffc23334c37.var_17e81120b3674e25.size;
         }
     }
 

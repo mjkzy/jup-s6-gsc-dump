@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x28ae31cb (682504651)
 
+#file namespace_4b0406965e556711;
+
 #namespace namespace_5228480a1cf77ae8;
 
 // Namespace namespace_5228480a1cf77ae8 / namespace_4b0406965e556711
@@ -11,9 +13,9 @@
 // Size: 0x16
 function function_301e4d62dc30730c()
 {
-    if ( !isdefined( game[ "��36��7" ] ) )
+    if ( !isdefined( game[ "_encstr_B5A9063336B0B337" ] ) )
     {
-        game[ "��36��7" ] = [];
+        game[ "_encstr_B5A9063336B0B337" ] = [];
     }
 }
 
@@ -24,7 +26,7 @@ function function_301e4d62dc30730c()
 function function_94e3a4ba21f0dac3( var_723b8de6d140c070, var_e60552dd6abcc4aa )
 {
     function_d353703eb7e16967( isdefined( game[ "<dev string:0>" ] ) );
-    game[ "��36��7" ][ var_723b8de6d140c070 ] = var_e60552dd6abcc4aa;
+    game[ "_encstr_B5A9063336B0B337" ][ var_723b8de6d140c070 ] = var_e60552dd6abcc4aa;
 }
 
 // Namespace namespace_5228480a1cf77ae8 / namespace_4b0406965e556711
@@ -33,7 +35,7 @@ function function_94e3a4ba21f0dac3( var_723b8de6d140c070, var_e60552dd6abcc4aa )
 // Size: 0x22
 function function_7cb4c5a525588fad( var_723b8de6d140c070 )
 {
-    return isdefined( game[ "��36��7" ] ) && isdefined( game[ "��36��7" ][ var_723b8de6d140c070 ] );
+    return isdefined( game[ "_encstr_B5A9063336B0B337" ] ) && isdefined( game[ "_encstr_B5A9063336B0B337" ][ var_723b8de6d140c070 ] );
 }
 
 // Namespace namespace_5228480a1cf77ae8 / namespace_4b0406965e556711
@@ -43,7 +45,7 @@ function function_7cb4c5a525588fad( var_723b8de6d140c070 )
 function function_c1af1092ad81c675( var_723b8de6d140c070 )
 {
     function_cd0acb4784e8defa( isdefined( game[ "<dev string:0>" ][ var_723b8de6d140c070 ] ), "<dev string:1>" + var_723b8de6d140c070 + "<dev string:2>" );
-    return game[ "��36��7" ][ var_723b8de6d140c070 ];
+    return game[ "_encstr_B5A9063336B0B337" ][ var_723b8de6d140c070 ];
 }
 
 // Namespace namespace_5228480a1cf77ae8 / namespace_4b0406965e556711
@@ -53,7 +55,7 @@ function function_c1af1092ad81c675( var_723b8de6d140c070 )
 function function_5224754a7038ac93( var_723b8de6d140c070 )
 {
     function_cd0acb4784e8defa( isdefined( game[ "<dev string:0>" ][ var_723b8de6d140c070 ] ), "<dev string:1>" + var_723b8de6d140c070 + "<dev string:2>" );
-    game[ "��36��7" ][ var_723b8de6d140c070 ] = 1;
+    game[ "_encstr_B5A9063336B0B337" ][ var_723b8de6d140c070 ] = 1;
     level notify( var_723b8de6d140c070 );
 }
 
@@ -64,7 +66,7 @@ function function_5224754a7038ac93( var_723b8de6d140c070 )
 function function_3156f4aed4dca032( var_723b8de6d140c070 )
 {
     function_cd0acb4784e8defa( isdefined( game[ "<dev string:0>" ][ var_723b8de6d140c070 ] ), "<dev string:1>" + var_723b8de6d140c070 + "<dev string:2>" );
-    game[ "��36��7" ][ var_723b8de6d140c070 ] = 0;
+    game[ "_encstr_B5A9063336B0B337" ][ var_723b8de6d140c070 ] = 0;
 }
 
 // Namespace namespace_5228480a1cf77ae8 / namespace_4b0406965e556711
@@ -75,11 +77,9 @@ function function_332d5751be238a30( var_723b8de6d140c070 )
 {
     function_cd0acb4784e8defa( isdefined( game[ "<dev string:0>" ][ var_723b8de6d140c070 ] ), "<dev string:1>" + var_723b8de6d140c070 + "<dev string:2>" );
 
-LOC_0000002a:
-    if ( !function_c1af1092ad81c675( var_723b8de6d140c070 ) )
+    while ( !function_c1af1092ad81c675( var_723b8de6d140c070 ) )
     {
         level waittill( var_723b8de6d140c070 );
-        goto LOC_0000002a;
     }
 }
 
@@ -89,11 +89,9 @@ LOC_0000002a:
 // Size: 0x21
 function function_1240434f4201ac9d( var_723b8de6d140c070 )
 {
-LOC_0000000a:
-    if ( !function_7cb4c5a525588fad( var_723b8de6d140c070 ) )
+    while ( !function_7cb4c5a525588fad( var_723b8de6d140c070 ) )
     {
         waitframe();
-        goto LOC_0000000a;
     }
 
     function_332d5751be238a30( var_723b8de6d140c070 );
@@ -161,11 +159,9 @@ function function_3af534b9fd3c67ba( var_723b8de6d140c070 )
 {
     function_cd0acb4784e8defa( isdefined( level.var_6752120622af2330[ var_723b8de6d140c070 ] ), "<dev string:3>" + var_723b8de6d140c070 + "<dev string:4>" );
 
-LOC_0000002c:
-    if ( !function_b0585bdab9950063( var_723b8de6d140c070 ) )
+    while ( !function_b0585bdab9950063( var_723b8de6d140c070 ) )
     {
         level waittill( var_723b8de6d140c070 );
-        goto LOC_0000002c;
     }
 }
 

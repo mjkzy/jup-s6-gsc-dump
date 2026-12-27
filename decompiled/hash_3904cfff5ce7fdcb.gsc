@@ -13,6 +13,8 @@
 #using script_0059ff79d681bb860c;
 #using script_0a3e73c9cceafb1;
 
+#file namespace_2913f85acadc353f;
+
 #namespace namespace_acdc5fff33da028b;
 
 // Namespace namespace_acdc5fff33da028b / namespace_2913f85acadc353f
@@ -32,9 +34,9 @@ function function_88039a31ef9e74dd()
     var_f5d1460ce90bfa57 = self.var_7c81e0c83d0a184a;
     var_c31923566c85f07 = self function_a0790e92695cbff3();
 
-    if ( var_c31923566c85f07 != "��\b��kK�j�" )
+    if ( var_c31923566c85f07 != "_encstr_869F08989F6B4BEB6AEB" )
     {
-        self function_2e9d4b3e8575a7b7( "��\b��kK�j�" );
+        self function_2e9d4b3e8575a7b7( "_encstr_869F08989F6B4BEB6AEB" );
     }
     else
     {
@@ -57,9 +59,9 @@ function function_88039a31ef9e74dd()
 // Size: 0x2c
 function function_c1a20b04ac6141bf()
 {
-    self endon( "��2���о������ƽ��ʱ" );
-    self endon( "��\n�]ư���F" );
-    level endon( "�7_+��Qp��8" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_94ED0AB35DC6B0CEEBB2CD46" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
     function_5643932de03d949d();
     function_7b827ec625eac6f5();
     function_35c340e0c5d514f();
@@ -88,7 +90,7 @@ function function_5643932de03d949d()
 // Size: 0x10e
 function function_7b827ec625eac6f5()
 {
-    namespace_acdc5fff33da028b::function_142b713a2846f9ac( "��\t_���tB�}" );
+    namespace_acdc5fff33da028b::function_142b713a2846f9ac( "_encstr_B9D3095FA5D5C074429F7D" );
 
     while ( istrue( self.var_fb840a425dc656cc ) )
     {
@@ -97,7 +99,7 @@ function function_7b827ec625eac6f5()
 
         if ( var_da842ad27513575b < 20 )
         {
-            self function_9fbc3a0153bac305( "����o�" );
+            self function_9fbc3a0153bac305( "_encstr_B4DD05908B6FEF" );
             wait 1;
         }
         else if ( var_da842ad27513575b < 50 )
@@ -114,7 +116,7 @@ function function_7b827ec625eac6f5()
             var_e24929c0e254d7b4 = var_d095f2db0d7f395c.var_76be17cf0915e71[ var_fe8f7703f6313ed4 ].var_cefc229ff6de3343;
             var_815d30728a6ef9d9 = namespace_acdc5fff33da028b::function_207ba502560fa1d2( var_e24929c0e254d7b4 );
             namespace_acdc5fff33da028b::function_9e400058ef021b03( var_815d30728a6ef9d9, function_327f85e8a7fcd114( 50, 400 ) );
-            namespace_acdc5fff33da028b::function_fe0a0fdaa64e078a( 5, self, "�rh�$", self, "��\tZ\b)�Q�", self, "��s��(����\nɬs�" );
+            namespace_acdc5fff33da028b::function_fe0a0fdaa64e078a( 5, self, "_encstr_897205680FD724", self, "_encstr_A1E5095A08297FBB51F50B", self, "_encstr_8A7F10D273B4A328C6169795930AC9AC73B0" );
         }
     }
 }
@@ -138,7 +140,7 @@ function function_35c340e0c5d514f()
     self.var_63bc00e0867b3f69 = 0;
     self.var_7c81e0c83d0a184a = 0;
     self function_1d1f4cf1edbe0a17();
-    namespace_acdc5fff33da028b::function_142b713a2846f9ac( "��\t��{QB��" );
+    namespace_acdc5fff33da028b::function_142b713a2846f9ac( "_encstr_AAD30989E3AD7B5142F9EC" );
     var_d1d6c77a1c1b483f = undefined;
     var_b7e50a5d219435c4 = undefined;
     var_7a336bd948b61bd9 = 20;
@@ -188,7 +190,7 @@ function function_564a1e72e185fedc()
 {
     var_caa829fe86bc833b = 392;
 
-    foreach ( var_54ed0dc40829774, var_f2b008caa199813c in self.var_d095f2db0d7f395c.var_858386da01ed86c6 )
+    foreach ( var_f2b008caa199813c in self.var_d095f2db0d7f395c.var_858386da01ed86c6 )
     {
         if ( var_f2b008caa199813c != self )
         {
@@ -199,8 +201,6 @@ function function_564a1e72e185fedc()
         }
     }
 
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
     return undefined;
 }
 
@@ -212,7 +212,7 @@ function function_80d441566c90edc6()
 {
     var_7bb392e395bdb0d5 = undefined;
 
-    foreach ( var_54ed2dc40829bda, var_f2b008caa199813c in self.var_d095f2db0d7f395c.var_858386da01ed86c6 )
+    foreach ( var_f2b008caa199813c in self.var_d095f2db0d7f395c.var_858386da01ed86c6 )
     {
         if ( var_f2b008caa199813c != self )
         {
@@ -220,9 +220,6 @@ function function_80d441566c90edc6()
             break;
         }
     }
-
-    var_54ed2dc40829bda = undefined;
-    var_57acbdc40b2f2db = undefined;
 
     if ( !isdefined( var_7bb392e395bdb0d5 ) )
     {

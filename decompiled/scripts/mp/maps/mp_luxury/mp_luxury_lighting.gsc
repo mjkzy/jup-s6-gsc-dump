@@ -8,6 +8,8 @@
 #using script_004a55403d502e794f;
 #using script_0692b19b8e5f8f9e8;
 
+#file namespace_52028f6c650af52a;
+
 #namespace namespace_4dbd1db7f7459bcd;
 
 // Namespace namespace_4dbd1db7f7459bcd / namespace_52028f6c650af52a
@@ -16,6 +18,6 @@
 // Size: 0x10
 function function_c92dd50e8e081414()
 {
-    level.var_161b9dd94239b201 = "�2�X����8�ث��";
+    level.var_161b9dd94239b201 = "_encstr_BE0C10329558A3D0FAD638AFD8AB0FEA93E5";
 }
 

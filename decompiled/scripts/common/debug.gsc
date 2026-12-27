@@ -5,6 +5,8 @@
 
 #using script_4a55403d502e794f;
 
+#file namespace_d8bd5ac27a00a48d;
+
 #namespace namespace_c894a0e711a043fc;
 
 // Namespace namespace_c894a0e711a043fc / namespace_d8bd5ac27a00a48d
@@ -89,7 +91,7 @@ function function_e8ee861a699bea81( var_d49b300a0c84b099, var_b3faf4cc160dc6be )
 {
     if ( isdefined( var_d49b300a0c84b099 ) )
     {
-        return var_d49b300a0c84b099 + "�";
+        return var_d49b300a0c84b099 + "_encstr_890101";
     }
 
     if ( isdefined( var_b3faf4cc160dc6be ) )
@@ -97,7 +99,7 @@ function function_e8ee861a699bea81( var_d49b300a0c84b099, var_b3faf4cc160dc6be )
         return var_b3faf4cc160dc6be;
     }
 
-    return "�";
+    return "_encstr_890101";
 }
 
 // Namespace namespace_c894a0e711a043fc / namespace_d8bd5ac27a00a48d
@@ -106,7 +108,7 @@ function function_e8ee861a699bea81( var_d49b300a0c84b099, var_b3faf4cc160dc6be )
 // Size: 0x9f
 function function_f9304b74bdeafdb0( var_14f0951643e8f745, var_f816676ecdbb0e28, var_4b3406bb2856b79d )
 {
-    self endon( "�u#���\r" );
+    self endon( "_encstr_94750623B2C2D10D" );
 
     while ( true )
     {
@@ -141,7 +143,7 @@ function function_f9304b74bdeafdb0( var_14f0951643e8f745, var_f816676ecdbb0e28, 
     }
     else if ( isdefined( var_f816676ecdbb0e28 ) )
     {
-        function_d55733a782411736( "���\r��/�CA�" + var_f816676ecdbb0e28 );
+        function_d55733a782411736( "_encstr_A5DC0BFB0DCAEC2F18B54341AF" + var_f816676ecdbb0e28 );
     }
 }
 
@@ -231,7 +233,7 @@ function function_64f6fe11a0db2eef( var_ac0e4a4ac96a82ab, var_ac0e494ac96a8078, 
                 var_455bc5f6c5816328 = function_9b7ff7ef73c3451a();
                 var_7918c27cb3e1349a = 0;
 
-                foreach ( var_54ed0dc40829774, var_ac0e594ac96aa3a8 in var_580539e793a261b1 )
+                foreach ( var_ac0e594ac96aa3a8 in var_580539e793a261b1 )
                 {
                     if ( var_455bc5f6c5816328 > level.var_44bacfb643ca44f[ var_ac0e594ac96aa3a8 ] )
                     {
@@ -244,9 +246,6 @@ function function_64f6fe11a0db2eef( var_ac0e4a4ac96a82ab, var_ac0e494ac96a8078, 
                     var_7918c27cb3e1349a++;
                     function_50bf0043d47cef57( var_dcebffdb83b0ff93, var_dcebfedb83b0fd60 + var_1499c6e91b1a2b2d * 12 * var_7918c27cb3e1349a, level.var_e28e2fe7eef54cc2[ var_ac0e594ac96aa3a8 ], level.var_1ed355bf4419acb4[ var_ac0e594ac96aa3a8 ], var_1499c6e91b1a2b2d );
                 }
-
-                var_54ed0dc40829774 = undefined;
-                var_57acddc40b2f741 = undefined;
             }
 
             waitframe();
@@ -713,59 +712,59 @@ function function_9dd540534e35295b( var_9da3fdb928271bf4 )
     /#
         switch ( var_9da3fdb928271bf4 )
         {
-            case #"hash_97430f6c58e61cbc":
+            case #text"hash_97430f6c58e61cbc":
                 return ( 1.0, 0.0, 0.0 );
-            case #"hash_35bb3bd014c77f4b":
+            case #text"hash_35bb3bd014c77f4b":
                 return ( 1.0, 0.5, 0.0 );
-            case #"hash_2ac407c1cd5943a9":
+            case #text"hash_2ac407c1cd5943a9":
                 return ( 1.0, 1.0, 0.0 );
-            case #"hash_883ff07272b4f9c":
+            case #text"hash_883ff07272b4f9c":
                 return ( 0.0, 1.0, 0.0 );
-            case #"hash_6686d129776d649a":
+            case #text"hash_6686d129776d649a":
                 return ( 0.0, 1.0, 1.0 );
-            case #"hash_778bb52ecd08072d":
+            case #text"hash_778bb52ecd08072d":
                 return ( 0.0, 0.0, 1.0 );
-            case #"hash_40fc63173753ec52":
+            case #text"hash_40fc63173753ec52":
                 return ( 1.0, 0.5, 1.0 );
-            case #"hash_598a30e44f53045f":
+            case #text"hash_598a30e44f53045f":
                 return ( 0.5, 0.0, 1.0 );
-            case #"hash_6eb69eb2e91f9fc8":
+            case #text"hash_6eb69eb2e91f9fc8":
                 return ( 1.0, 0.0, 1.0 );
-            case #"hash_8c6e8e84936881cd":
+            case #text"hash_8c6e8e84936881cd":
                 return ( 1.0, 0.75, 0.75 );
-            case #"hash_1393412d7401c646":
+            case #text"hash_1393412d7401c646":
                 return ( 1.0, 1.0, 1.0 );
-            case #"hash_a4324aac758f0a84":
+            case #text"hash_a4324aac758f0a84":
                 return ( 0.0, 0.0, 0.0 );
-            case #"hash_dd71850f436e7706":
-            case #"hash_dd7e8d0f437910fa":
+            case #text"hash_dd71850f436e7706":
+            case #text"hash_dd7e8d0f437910fa":
                 return ( 0.75, 0.75, 0.75 );
-            case #"hash_82bae0726e5ab95":
-            case #"hash_2748da0737956f91":
+            case #text"hash_82bae0726e5ab95":
+            case #text"hash_2748da0737956f91":
                 return ( 0.1, 0.1, 0.1 );
-            case #"hash_82bab0726e5a6dc":
-            case #"hash_2748d70737956ad8":
+            case #text"hash_82bab0726e5a6dc":
+            case #text"hash_2748d70737956ad8":
                 return ( 0.2, 0.2, 0.2 );
-            case #"hash_82bac0726e5a86f":
-            case #"hash_2748d80737956c6b":
+            case #text"hash_82bac0726e5a86f":
+            case #text"hash_2748d80737956c6b":
                 return ( 0.3, 0.3, 0.3 );
-            case #"hash_82ba90726e5a3b6":
-            case #"hash_2748dd073795744a":
+            case #text"hash_82ba90726e5a3b6":
+            case #text"hash_2748dd073795744a":
                 return ( 0.4, 0.4, 0.4 );
-            case #"hash_82baa0726e5a549":
-            case #"hash_2748de07379575dd":
+            case #text"hash_82baa0726e5a549":
+            case #text"hash_2748de07379575dd":
                 return ( 0.5, 0.5, 0.5 );
-            case #"hash_82ba70726e5a090":
-            case #"hash_2748db0737957124":
+            case #text"hash_82ba70726e5a090":
+            case #text"hash_2748db0737957124":
                 return ( 0.6, 0.6, 0.6 );
-            case #"hash_82ba80726e5a223":
-            case #"hash_2748dc07379572b7":
+            case #text"hash_82ba80726e5a223":
+            case #text"hash_2748dc07379572b7":
                 return ( 0.7, 0.7, 0.7 );
-            case #"hash_82bb50726e5b69a":
-            case #"hash_2748d10737956166":
+            case #text"hash_82bb50726e5b69a":
+            case #text"hash_2748d10737956166":
                 return ( 0.8, 0.8, 0.8 );
-            case #"hash_82bb60726e5b82d":
-            case #"hash_2748d207379562f9":
+            case #text"hash_82bb60726e5b82d":
+            case #text"hash_2748d207379562f9":
                 return ( 0.9, 0.9, 0.9 );
             default:
                 function_4afbe349a074b850( "<dev string:24>" );

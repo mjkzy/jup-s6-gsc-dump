@@ -7,6 +7,8 @@
 #using script_692b19b8e5f8f9e8;
 #using script_7ef95bba57dc4b82;
 
+#file namespace_61488f1e10ead762;
+
 #namespace namespace_ce8ad31297609c6c;
 
 // Namespace namespace_ce8ad31297609c6c / namespace_61488f1e10ead762
@@ -42,7 +44,7 @@ function function_d4497d44e79a8764( var_8d74294401bb1c97, var_fd773ed7f8ab59de, 
 // Size: 0x7a
 function function_ece21ff26dac708c( var_8d74294401bb1c97, var_fd773ed7f8ab59de, var_3880925df9d5088c, var_24b393fa046f4151, var_540d580f7a9505de, var_600fbc6f980f694b )
 {
-    if ( !isdefined( var_8d74294401bb1c97 ) || var_8d74294401bb1c97 == "�" )
+    if ( !isdefined( var_8d74294401bb1c97 ) || var_8d74294401bb1c97 == "_encstr_890101" )
     {
         return;
     }

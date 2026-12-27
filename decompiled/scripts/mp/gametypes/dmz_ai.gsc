@@ -8,6 +8,8 @@
 #using script_0048814951e916af89;
 #using script_0778027edf01bd587;
 
+#file namespace_b27abd42d87cb8c0;
+
 #namespace namespace_a94301cfd15abd9b;
 
 // Namespace namespace_a94301cfd15abd9b / namespace_b27abd42d87cb8c0
@@ -18,19 +20,17 @@ function function_ad3d69b62bc6fb2f()
 {
     if ( function_ab10a695b43fc2b4( @"hash_3545ca86ff96cb37", 0.34 ) != 0 )
     {
-        namespace_3c37cb17ade254d\::function_2344ee6a8c207eb3( "���", "�I��5|Go=�v'���AX��y", &namespace_bfef6903bca5845d\::function_82ed67ae79913551 );
+        namespace_3c37cb17ade254d\::function_2344ee6a8c207eb3( "_encstr_8F0703A298", "_encstr_964915C8CB35117C476F3DA87627C1F3DD134158928B79", &namespace_bfef6903bca5845d\::function_82ed67ae79913551 );
     }
 
     namespace_bfef6903bca5845d\::function_5aee5d819f7dfd1c();
 
-LOC_00000036:
-    if ( !namespace_4b0406965e556711\::function_7cb4c5a525588fad( "��NV���\r�2�Ͳ" ) )
+    while ( !namespace_4b0406965e556711\::function_7cb4c5a525588fad( "_encstr_BA9F0E1C4E56B6C21DB10DD732EDCDB2" ) )
     {
         waitframe();
-        goto LOC_00000036;
     }
 
-    namespace_4b0406965e556711\::function_332d5751be238a30( "��NV���\r�2�Ͳ" );
+    namespace_4b0406965e556711\::function_332d5751be238a30( "_encstr_BA9F0E1C4E56B6C21DB10DD732EDCDB2" );
     function_df1849a2b8eda32f( @"hash_df03d7ac5b31599", 1 );
     function_e00cc8c1c5cc38fb( 1 );
     function_3875866b3a6d349( 1 );
@@ -79,6 +79,6 @@ function function_bbbd3531ab976b5e()
 // Size: 0x9a
 function function_428703950599c9e9()
 {
-    namespace_bfef6903bca5845d\::function_b1d1e7e3b23e0dfe( [ "��\b�B�_]�", "�J���~,��;� b", "��̽N:�+n7���Ɍ�", "����N�͛AX:�{��", "���Y�ܙ��Y[��:n", "�Ee�S+:", "���Us���Σ\b�", "�s\r���Sn����", "��k�P�8��zAY����", "��\rZG�?��G����+", "��\t�|�H����", "��0�P��7O�Kk��", "�]^(X��", "���~��M�\bu�", "��ۛg��X:�±�", "�\nC��:�.�XF" ] );
+    namespace_bfef6903bca5845d\::function_b1d1e7e3b23e0dfe( [ "_encstr_BEC808D742F39F5F5D98", "_encstr_814A0C908BE57E2CBDAB3BBB2062", "_encstr_959A0FCCBD4E3A9C2B6E37A3ABB0C98CE6", "_encstr_89041099EDE48E4EB2CD9B41583AE47BB1B9", "_encstr_92BB0FC95996DC99BD9C1B595B95DC3A6E", "_encstr_99450765B47F532B3A", "_encstr_87E20C19F95573A3B585CEA308D3", "_encstr_AD730D12EB1B9ED1536EE8F382DDF8", "_encstr_BBCF106BAC509A38A8E27A415990C9D4EFBB", "_encstr_9BDA0D5A47A93FD5CB47A9D0C8F72B", "_encstr_85E809B97C8B48FBABEBFD", "_encstr_B4B50E3017E850BFB2374FEF4B6B9FB8", "_encstr_A65D075E2858B3EA0E", "_encstr_ACE20C057FF37EA1B94DF008758B", "_encstr_931C0EC6DB9B67DEE5BE583AA3C2B1AD", "_encstr_93110A43AB9B3AA92EEA5846" ] );
 }
 

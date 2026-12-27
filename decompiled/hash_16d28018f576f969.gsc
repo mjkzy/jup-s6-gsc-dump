@@ -27,6 +27,8 @@
 #using script_0027af1dac0930f28e;
 #using script_0781de0ee4cd5153;
 
+#file namespace_197ebe97e16266ab;
+
 #namespace namespace_d02d9ea23a283808;
 
 // Namespace namespace_d02d9ea23a283808 / namespace_197ebe97e16266ab
@@ -44,6 +46,6 @@ function function_b831ccf10a32a4b1()
 // Size: 0x1b
 function function_b24a36667938b8d4()
 {
-    level.var_dbf4d97004e64bd5.var_1176926a4b469eac = "�$��r׶��̖n���8";
+    level.var_dbf4d97004e64bd5.var_1176926a4b469eac = "_encstr_862410D2DD72D7B695EBCC966EE8B9EBDA38";
 }
 

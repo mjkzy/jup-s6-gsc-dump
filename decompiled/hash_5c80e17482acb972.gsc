@@ -7,6 +7,8 @@
 #using script_0062b082b02843be8;
 #using script_022a6a30cd2caed85;
 
+#file namespace_89e4915e27d8b4fc;
+
 #namespace namespace_cbc0dc8b9328d67d;
 
 // Namespace namespace_cbc0dc8b9328d67d / namespace_89e4915e27d8b4fc
@@ -17,7 +19,7 @@ function function_b51c1b732564e22a( var_2aec63f217df95c7 )
 {
     if ( function_fbdb5fd2ac2902f( @"hash_bfeff1537a1a0edc", 0 ) )
     {
-        var_58bf9fc74049f30 = "����8�Oh�����";
+        var_58bf9fc74049f30 = "_encstr_95BE0E978D38BB4F680EAB96C0188DC5";
     }
 
     var_429a6b39b9959fdb = namespace_cbc0dc8b9328d67d::function_b8811a0fc04e4b9d( var_2aec63f217df95c7.var_eaee3c1c38e04227, #"hash_556143152458180a" );
@@ -81,11 +83,11 @@ function function_32d6f8a1b0a2e3c1( var_2aec63f217df95c7 )
 // Size: 0xad
 function function_754c5fbcd73cf12d( var_2aec63f217df95c7 )
 {
-    var_361b02041dfe8d66 = "��`[�%��#���M�XVg����0�";
+    var_361b02041dfe8d66 = "_encstr_B5DF17605B9225F3D123E0D007B04DE15856678DB2AAEF30C0";
 
     for ( var_ac0e594ac96aa3a8 = 0; var_ac0e594ac96aa3a8 < var_2aec63f217df95c7.var_9ee2d4524f87e52c.size; var_ac0e594ac96aa3a8++ )
     {
-        var_361b02041dfe8d66 += "���{��" + var_ac0e594ac96aa3a8 + "��9" + var_2aec63f217df95c7.var_9ee2d4524f87e52c[ var_ac0e594ac96aa3a8 ];
+        var_361b02041dfe8d66 += "_encstr_838406F37B961A88" + var_ac0e594ac96aa3a8 + "_encstr_B40703B039" + var_2aec63f217df95c7.var_9ee2d4524f87e52c[ var_ac0e594ac96aa3a8 ];
     }
 
     /#
@@ -153,21 +155,19 @@ function function_2981e0130f5d0598( var_2aec63f217df95c7 )
 // Size: 0xa0
 function function_ec995ec88ab7fb6c( var_2aec63f217df95c7 )
 {
-    var_47533ef376cbeb37 = "��K�gk\tA]�Ȁ{a";
+    var_47533ef376cbeb37 = "_encstr_879C0F4BD3676B09415D03A3C8807B0561";
 
-    foreach ( var_54ed0dc40829774, var_72bcf9f07510e41 in var_2aec63f217df95c7.var_9ee2d4524f87e52c )
+    foreach ( var_72bcf9f07510e41 in var_2aec63f217df95c7.var_9ee2d4524f87e52c )
     {
         if ( isdefined( var_72bcf9f07510e41 ) && isdefined( level.var_a1ad2758fcbd2f5e[ var_72bcf9f07510e41 ] ) )
         {
-            if ( level.var_a1ad2758fcbd2f5e[ var_72bcf9f07510e41 ].var_70774aeb81261100 == "�C��0" )
+            if ( level.var_a1ad2758fcbd2f5e[ var_72bcf9f07510e41 ].var_70774aeb81261100 == "_encstr_A9010543D7E330" )
             {
                 var_47533ef376cbeb37 = var_72bcf9f07510e41;
             }
         }
     }
 
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
     return var_47533ef376cbeb37;
 }
 
@@ -183,10 +183,10 @@ function function_8cdbad2a3681247e( var_72bcf9f07510e41, var_47533ef376cbeb37 )
     {
         switch ( level.var_a1ad2758fcbd2f5e[ var_72bcf9f07510e41 ].var_70774aeb81261100 )
         {
-            case #"hash_8cbf71797441f513":
+            case #text"hash_8cbf71797441f513":
                 var_fb1be37bb7cda28 = 1;
                 break;
-            case #"hash_6fb5d66c124bebf7":
+            case #text"hash_6fb5d66c124bebf7":
                 if ( level.var_a1ad2758fcbd2f5e[ var_47533ef376cbeb37 ].var_885724e5007453be.var_578a24222c1dac7b == 0 )
                 {
                     var_fb1be37bb7cda28 = 0;
@@ -197,7 +197,7 @@ function function_8cdbad2a3681247e( var_72bcf9f07510e41, var_47533ef376cbeb37 )
                 }
 
                 break;
-            case #"hash_998e90e64af76252":
+            case #text"hash_998e90e64af76252":
                 if ( level.var_a1ad2758fcbd2f5e[ var_47533ef376cbeb37 ].var_885724e5007453be.var_a56823ef95a73f1e == 0 )
                 {
                     var_fb1be37bb7cda28 = 0;
@@ -208,7 +208,7 @@ function function_8cdbad2a3681247e( var_72bcf9f07510e41, var_47533ef376cbeb37 )
                 }
 
                 break;
-            case #"hash_60a8910f025fc58e":
+            case #text"hash_60a8910f025fc58e":
                 if ( level.var_a1ad2758fcbd2f5e[ var_47533ef376cbeb37 ].var_885724e5007453be.var_7a0fa1d60675a7a2 == 0 && level.var_a1ad2758fcbd2f5e[ var_47533ef376cbeb37 ].var_885724e5007453be.var_185b68d5c03fde98 == 0 )
                 {
                     var_fb1be37bb7cda28 = 0;

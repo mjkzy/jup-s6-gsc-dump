@@ -9,6 +9,8 @@
 #using script_00692b19b8e5f8f9e8;
 #using script_04a2ee8c6e0ebf192;
 
+#file namespace_630ed3c7d509137a;
+
 #namespace namespace_cb61f9660a65878;
 
 // Namespace namespace_cb61f9660a65878 / namespace_630ed3c7d509137a
@@ -17,6 +19,6 @@
 // Size: 0x10
 function function_c92dd50e8e081414()
 {
-    level.var_bfab55c68d5dee05 = "� Gؖ�KkO\b��_2��ᣳkͲ.$��רcq";
+    level.var_bfab55c68d5dee05 = "_encstr_86201F47D896C84B6B4F1A08879B5F329FB9E1A3B36BCDB2122E24ABEAD7A86371";
 }
 

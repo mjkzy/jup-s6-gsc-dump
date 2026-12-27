@@ -19,6 +19,8 @@
 #using script_001a6122cd2aabbb81;
 #using script_067554f1a4f439eb7;
 
+#file namespace_a199bd32d5c14b0b;
+
 #namespace namespace_c6b936bb0fc5d54;
 
 // Namespace namespace_c6b936bb0fc5d54 / namespace_a199bd32d5c14b0b
@@ -27,8 +29,8 @@
 // Size: 0x29
 function function_ad3d69b62bc6fb2f()
 {
-    namespace_58a74e7d54b56e8d\::function_780436b8e6b9b1ce( "���d�����k_m{", &namespace_343543689c1d8859\::function_1181b42495804882 );
-    namespace_3c37cb17ade254d\::function_2344ee6a8c207eb3( "���d�����k_m{", "���#�;k��೹�x}gL��wIڒȓ", &function_62762b33fd7f7d3 );
+    namespace_58a74e7d54b56e8d\::function_780436b8e6b9b1ce( "_encstr_A6D710FB649D89FA0210F7801B6B105F6D7B", &namespace_343543689c1d8859\::function_1181b42495804882 );
+    namespace_3c37cb17ade254d\::function_2344ee6a8c207eb3( "_encstr_A6D710FB649D89FA0210F7801B6B105F6D7B", "_encstr_86831CC31D23D73B6BD802BAE0B3B9C3787D674CA7A877070349DA92C893", &function_62762b33fd7f7d3 );
 }
 
 // Namespace namespace_c6b936bb0fc5d54 / namespace_a199bd32d5c14b0b

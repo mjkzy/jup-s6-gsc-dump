@@ -8,6 +8,8 @@
 #using script_004a55403d502e794f;
 #using script_0692b19b8e5f8f9e8;
 
+#file namespace_6de79552023cb43a;
+
 #namespace namespace_de05f716ea65d53;
 
 // Namespace namespace_de05f716ea65d53 / namespace_6de79552023cb43a

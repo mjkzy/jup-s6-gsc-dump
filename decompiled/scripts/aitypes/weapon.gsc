@@ -11,6 +11,8 @@
 #using script_00692b19b8e5f8f9e8;
 #using script_015edfa8e2bdace2;
 
+#file namespace_38032b73dae709e4;
+
 #namespace namespace_e573dcdfaed7ad;
 
 // Namespace namespace_e573dcdfaed7ad / namespace_38032b73dae709e4
@@ -45,18 +47,18 @@ function function_6bf28a11f0ddd612()
 {
     if ( istrue( self.var_2906000ba3bf5d7b ) )
     {
-        return "��-��{6";
+        return "_encstr_9694070E2D9B8E7B36";
     }
 
     if ( istrue( self.var_f5f3d824a53fcf0b.var_e544bbc946f13fd3 ) )
     {
-        return "��-��{6";
+        return "_encstr_9694070E2D9B8E7B36";
     }
 
     var_53a4da52f050a4f = 0;
     var_21c4c58489d139f5 = undefined;
 
-    foreach ( var_54ed0dc40829774, var_e573dcdfaed7ad in self.var_a775acbfed84bd3a )
+    foreach ( var_e573dcdfaed7ad in self.var_a775acbfed84bd3a )
     {
         var_dd6bf5f9dba888c = function_4913aba743f96247( var_e573dcdfaed7ad );
         var_3cec2018acc76bb9 = function_ff073f209b8dc2ff( var_dd6bf5f9dba888c, var_e573dcdfaed7ad );
@@ -68,8 +70,6 @@ function function_6bf28a11f0ddd612()
         }
     }
 
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
     return var_21c4c58489d139f5;
 }
 
@@ -118,9 +118,9 @@ function function_703dcc59e8225c34()
 // Size: 0x16e
 function function_ff073f209b8dc2ff( var_dd6bf5f9dba888c, var_e573dcdfaed7ad )
 {
-    if ( var_dd6bf5f9dba888c == "��-��{6" )
+    if ( var_dd6bf5f9dba888c == "_encstr_9694070E2D9B8E7B36" )
     {
-        if ( function_4913aba743f96247( self.var_e573dcdfaed7ad ) == "�\b�w�H����[\no��\"" && self.var_61cab3768b8591db <= 0 )
+        if ( function_4913aba743f96247( self.var_e573dcdfaed7ad ) == "_encstr_94080FFD77CE48BDDBC2D15B0A6FE3E022" && self.var_61cab3768b8591db <= 0 )
         {
             return 1000;
         }
@@ -170,7 +170,7 @@ function function_ff073f209b8dc2ff( var_dd6bf5f9dba888c, var_e573dcdfaed7ad )
 
         return 0;
     }
-    else if ( var_dd6bf5f9dba888c == "�\b�w�H����[\no��\"" )
+    else if ( var_dd6bf5f9dba888c == "_encstr_94080FFD77CE48BDDBC2D15B0A6FE3E022" )
     {
         if ( self.var_61cab3768b8591db <= 0 )
         {

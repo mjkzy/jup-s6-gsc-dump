@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x1d87ec06 (495447046)
 
+#file namespace_578e16704db5bf25;
+
 #namespace namespace_7dd6062f971ac3cc;
 
 // Namespace namespace_7dd6062f971ac3cc / namespace_578e16704db5bf25
@@ -11,9 +13,9 @@
 // Size: 0x73
 function function_ad3d69b62bc6fb2f()
 {
-    var_68488e559ba1772f = function_bebe1fb6103cc4bd( "�\rS.�� �c.!c=", "��͙3��pr" );
+    var_68488e559ba1772f = function_bebe1fb6103cc4bd( "_encstr_A5040D0B532ED3E220E9632E21633D", "_encstr_95CE0BCD993311CB1BEA187072" );
 
-    if ( function_e170de7c1e9a3dde( @"hash_22975ef58f3a25e" ) == "�L�" )
+    if ( function_e170de7c1e9a3dde( @"hash_22975ef58f3a25e" ) == "_encstr_AC4C02B3" )
     {
         for ( var_ac0e594ac96aa3a8 = 0; var_ac0e594ac96aa3a8 < var_68488e559ba1772f.size; var_ac0e594ac96aa3a8++ )
         {
@@ -50,7 +52,7 @@ function function_fbe0306874b40450()
 
     if ( isdefined( self.var_8f057d14a717fa77 ) )
     {
-        var_d09aecdb0d855501 = function_eee525e9016dde8a( self.var_8f057d14a717fa77, "�L�" );
+        var_d09aecdb0d855501 = function_eee525e9016dde8a( self.var_8f057d14a717fa77, "_encstr_8F4C02B0" );
 
         for ( var_ac0e594ac96aa3a8 = 0; var_ac0e594ac96aa3a8 < var_d09aecdb0d855501.size; var_ac0e594ac96aa3a8++ )
         {
@@ -68,7 +70,7 @@ function function_fbe0306874b40450()
 
     while ( true )
     {
-        self waittill( "��l��B�", var_f0bf299636d6dcbd, var_cf081b8f3224d011 );
+        self waittill( "_encstr_ABBE076C8BB042D101", var_f0bf299636d6dcbd, var_cf081b8f3224d011 );
 
         if ( var_f0bf299636d6dcbd >= var_b66dab80047ab2a4 )
         {
@@ -93,7 +95,7 @@ function function_cf50618ce9913c8a()
 
     if ( isdefined( self.var_8f057d14a717fa77 ) )
     {
-        var_d09aecdb0d855501 = function_eee525e9016dde8a( self.var_8f057d14a717fa77, "�L�" );
+        var_d09aecdb0d855501 = function_eee525e9016dde8a( self.var_8f057d14a717fa77, "_encstr_8F4C02B0" );
 
         for ( var_ac0e594ac96aa3a8 = 0; var_ac0e594ac96aa3a8 < var_d09aecdb0d855501.size; var_ac0e594ac96aa3a8++ )
         {

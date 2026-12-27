@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xaf6040d1 (2942320849)
 
+#file namespace_2f49ab67cb242aeb;
+
 #namespace namespace_441018474de3496b;
 
 // Namespace namespace_441018474de3496b / namespace_2f49ab67cb242aeb
@@ -11,7 +13,7 @@
 // Size: 0x17
 function function_c92dd50e8e081414()
 {
-    var_ac0e514ac96a9210[ 0 ] = "��!�PL8_�@�c(\r��n�H�!�tӀ�AOף";
+    var_ac0e514ac96a9210[ 0 ] = "_encstr_86CE2190504C385FDB40C81763280D9AA8056E9148B721B77417D3801F19B8414FD7A3";
     return var_ac0e514ac96a9210;
 }
 

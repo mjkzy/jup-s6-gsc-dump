@@ -5,6 +5,8 @@
 
 #using script_26b6062265bbf919;
 
+#file namespace_dba4639a09041071;
+
 #namespace namespace_b6c63fcc47f3e8a4;
 
 // Namespace namespace_b6c63fcc47f3e8a4 / namespace_dba4639a09041071
@@ -13,6 +15,6 @@
 // Size: 0xf
 function function_c92dd50e8e081414()
 {
-    thread namespace_61fc244810dffc67\::function_8eabdc149e284b8d( "���!S" );
+    thread namespace_61fc244810dffc67\::function_8eabdc149e284b8d( "_encstr_B9BB06C121195311" );
 }
 

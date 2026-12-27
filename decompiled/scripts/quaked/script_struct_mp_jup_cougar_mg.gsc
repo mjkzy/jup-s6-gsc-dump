@@ -8,6 +8,8 @@
 #using script_007584507a08593dfe;
 #using script_046307eda1984556f;
 
+#file namespace_c87bd66a4597ef5a;
+
 #namespace namespace_b7f38141c807bd27;
 
 // Namespace namespace_b7f38141c807bd27 / namespace_c87bd66a4597ef5a
@@ -17,7 +19,7 @@
 function autoexec function_c92dd50e8e081414()
 {
     level.var_7bf42d565645a485 = 1;
-    namespace_b7f38141c807bd27::function_c0b3ddc9a6bdcc46( "��+-��r+\nw.HG��c�r�", &function_dd3b85e9ac503b84 );
+    namespace_b7f38141c807bd27::function_c0b3ddc9a6bdcc46( "_encstr_AC93122B2DDAE7722B0A772E4847C7C963B172C7", &function_dd3b85e9ac503b84 );
 }
 
 // Namespace namespace_b7f38141c807bd27 / namespace_c87bd66a4597ef5a

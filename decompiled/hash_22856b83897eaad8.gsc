@@ -10,6 +10,8 @@
 #using script_0038eb8f4be20d54f4;
 #using script_07c40fa80892a721;
 
+#file namespace_c7a286c0a621f184;
+
 #namespace namespace_3b820ee11c6cef04;
 
 // Namespace namespace_3b820ee11c6cef04 / namespace_c7a286c0a621f184
@@ -20,7 +22,7 @@ function function_876c219bf2b0fbd7()
 {
     level.var_e8f60267621fda8d = &function_c71dfd42d05c80b1;
     level.var_49bf61396483bae7 = &function_1260ae7112d01f9c;
-    namespace_3b820ee11c6cef04::function_2344ee6a8c207eb3( "��\t�V�_ȨZ", "��n�����������9", &function_3032744949e23865 );
+    namespace_3b820ee11c6cef04::function_2344ee6a8c207eb3( "_encstr_B6BE09E856D75F1AC8A85A", "_encstr_A9CA116ECA1DF5B3DBD819B29BBE0B9CDADB39", &function_3032744949e23865 );
 
     /#
         level thread function_e54948c0841f1fd5();
@@ -54,8 +56,8 @@ function function_ed2a0bbe317941f6()
 // Size: 0xb2
 function function_fdb99149ef6e3583()
 {
-    level endon( "�7_+��Qp��8" );
-    self endon( "�u#���\r" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+    self endon( "_encstr_94750623B2C2D10D" );
     self.var_740c24af54388791 = 0;
 
     while ( istrue( self.var_28c033c3c5b37f1f ) )
@@ -74,7 +76,7 @@ function function_fdb99149ef6e3583()
                 var_1df09d4f31ef52f1 = namespace_3b820ee11c6cef04::function_ac266fc218266d08();
                 var_1df09d4f31ef52f1 += function_fe746f03f612d132( self.var_8790c077c95db752 / 3 );
                 namespace_3b820ee11c6cef04::function_ac7803d45979135c( var_1df09d4f31ef52f1 );
-                self function_c664a2459d6f3eaa( "�/��+h.%����O w����o�R�CիI�>0" );
+                self function_c664a2459d6f3eaa( "_encstr_922F1E93A02B682E2590A39F974F2077DDD5C107BE6FB752F743D5AB49B83E30" );
             }
         }
 
@@ -111,28 +113,28 @@ function function_1260ae7112d01f9c( var_cf24794c0804b49c, var_9c7d4bbc996c146f, 
 {
     if ( istrue( self.var_28c033c3c5b37f1f ) && isdefined( var_2e48397d24a05271 ) )
     {
-        if ( var_2e48397d24a05271 == "�\\ߑe��I�ݾ�I}" )
+        if ( var_2e48397d24a05271 == "_encstr_945C0EDF9165AFA049D715DDBEB3497D" )
         {
             var_cf24794c0804b49c *= 0.5;
         }
-        else if ( var_2e48397d24a05271 == "�\r\t��5��)�8" )
+        else if ( var_2e48397d24a05271 == "_encstr_B50D099CB735FEED29C738" )
         {
             var_cf24794c0804b49c *= 0.5;
         }
-        else if ( var_2e48397d24a05271 == "�ߖ�8]TFS0��" )
+        else if ( var_2e48397d24a05271 == "_encstr_9F1E0E1117DF96A2385D5446533091B5" )
         {
             var_cf24794c0804b49c *= 0.5;
         }
     }
 
-    var_317b7f294c337c83 = "���(P";
+    var_317b7f294c337c83 = "_encstr_9FBA05CE28500F";
 
     if ( isdefined( var_9c7d4bbc996c146f ) && isdefined( var_9c7d4bbc996c146f.var_5ee809f61d319039 ) )
     {
         var_317b7f294c337c83 = var_9c7d4bbc996c146f.var_5ee809f61d319039;
     }
 
-    if ( isdefined( var_317b7f294c337c83 ) && var_317b7f294c337c83 == "���Z0*a" )
+    if ( isdefined( var_317b7f294c337c83 ) && var_317b7f294c337c83 == "_encstr_83CB07BA5A302A6115" )
     {
         var_cf24794c0804b49c *= 0.5;
     }
@@ -163,13 +165,10 @@ function function_e54948c0841f1fd5()
 function function_1e66cdd3c32a9cd9()
 {
     /#
-        foreach ( var_54ed0dc40829774, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+        foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
         {
             var_f2b008caa199813c function_3032744949e23865();
         }
-
-        var_54ed0dc40829774 = undefined;
-        var_57acddc40b2f741 = undefined;
     #/
 }
 
@@ -182,13 +181,10 @@ function function_b24d8b90edce1cf8( var_f3cadc51d63225c7 )
     /#
         var_8b18ae60e8ff603d = function_fe746f03f612d132( var_f3cadc51d63225c7[ 0 ] );
 
-        foreach ( var_54ed2dc40829bda, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+        foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
         {
             var_f2b008caa199813c function_f9dabaa1b39d496c( var_8b18ae60e8ff603d );
         }
-
-        var_54ed2dc40829bda = undefined;
-        var_57acbdc40b2f2db = undefined;
     #/
 }
 

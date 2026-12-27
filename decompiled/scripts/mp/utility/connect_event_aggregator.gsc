@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xa4e59331 (2766508849)
 
+#file namespace_bc0abb78a303bb78;
+
 #namespace namespace_28ac2ce5af1baa86;
 
 // Namespace namespace_28ac2ce5af1baa86 / namespace_bc0abb78a303bb78
@@ -27,7 +29,7 @@ function function_fed44e6ad46e8825()
 
     for ( ;; )
     {
-        level waittill( "��\nl�ܛ+�:��", var_f2b008caa199813c );
+        level waittill( "_encstr_AD940A6CDEDC9B2BB13AAC8C", var_f2b008caa199813c );
         var_f2b008caa199813c thread function_ae82926a8c9914ac();
     }
 }
@@ -52,14 +54,11 @@ function function_8ece37593311858a( var_b6424e073ecedad2 )
 // Size: 0x5a
 function function_ae82926a8c9914ac()
 {
-    self endon( "��2�7�������" );
+    self endon( "_encstr_83820B329637B1EDCDE6CAC6E8" );
 
-    foreach ( var_54ed0dc40829774, var_b6424e073ecedad2 in level.var_e2e7dbb91b6632cf )
+    foreach ( var_b6424e073ecedad2 in level.var_e2e7dbb91b6632cf )
     {
         self [[ var_b6424e073ecedad2 ]]();
     }
-
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
 }
 

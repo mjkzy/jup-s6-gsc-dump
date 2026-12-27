@@ -20,6 +20,8 @@
 #using script_002707474774db34b;
 #using script_0482376d10f69832c;
 
+#file namespace_cdbd5ed319b707ee;
+
 #namespace namespace_e190ad01ec038043;
 
 // Namespace namespace_e190ad01ec038043 / namespace_cdbd5ed319b707ee
@@ -142,19 +144,19 @@ function function_da8dd7e0115a7063( var_f3cadc51d63225c7 )
 
         switch ( var_414eec2f131c45c0 )
         {
-            case #"hash_7038dec66d8275be":
+            case #text"hash_7038dec66d8275be":
                 var_e8fa915a6b0179c1 = namespace_4faa6169000e657c::function_35c9943414b3e6ed( var_8f07c7b330e08f30 );
                 break;
-            case #"hash_f43afb7b1b11f010":
+            case #text"hash_f43afb7b1b11f010":
                 var_e8fa915a6b0179c1 = &function_cc447c65d0cb6dec;
                 break;
-            case #"hash_bb5bf3da71cceeb6":
+            case #text"hash_bb5bf3da71cceeb6":
                 var_e8fa915a6b0179c1 = &function_b77759c4dc1c9af5;
                 break;
-            case #"hash_30f1c77a303828ff":
+            case #text"hash_30f1c77a303828ff":
                 var_e8fa915a6b0179c1 = &function_722036690769e7d4;
                 break;
-            case #"hash_16ce513c547213e7":
+            case #text"hash_16ce513c547213e7":
                 var_e8fa915a6b0179c1 = &function_2000a89cef04193a;
                 break;
             default:
@@ -791,13 +793,11 @@ function private function_60b2c5a368ca7cf9()
     /#
         var_5fd834fd88580734 = [];
 
-        foreach ( var_54ed0dc40829774, var_f2b008caa199813c in level.var_52a4a4a1649760bd )
+        foreach ( var_f2b008caa199813c in level.var_52a4a4a1649760bd )
         {
             var_5fd834fd88580734[ var_5fd834fd88580734.size ] = [ var_f2b008caa199813c ];
         }
 
-        var_54ed0dc40829774 = undefined;
-        var_57acddc40b2f741 = undefined;
         var_a043d3c9194eb634 = function_7509d740e35b3e5d();
         var_a043d3c9194eb634.var_cefc229ff6de3343 = level.var_52a4a4a1649760bd[ 0 ].var_cefc229ff6de3343;
         var_a043d3c9194eb634.var_27cbf5badd0cbdbd = level.var_52a4a4a1649760bd[ 0 ].var_27cbf5badd0cbdbd;
@@ -1057,11 +1057,9 @@ function function_75fd2f4e60f7fa69()
     /#
         level endon( "<dev string:151>" );
 
-    LOC_000000dd:
-        if ( !isdefined( level.var_f2b008caa199813c ) )
+        while ( !isdefined( level.var_f2b008caa199813c ) )
         {
             waitframe();
-            goto LOC_000000dd;
         }
 
         while ( true )

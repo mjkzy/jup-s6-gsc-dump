@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x557ef735 (1434384181)
 
+#file namespace_c31609f90efcf2ca;
+
 #namespace namespace_36820a34c6c5dfcc;
 
 // Namespace namespace_36820a34c6c5dfcc / namespace_c31609f90efcf2ca
@@ -16,13 +18,10 @@ function function_4f3055b9b41483c1( var_f2b008caa199813c )
         level.var_99b36ee73b26117e = [];
     }
 
-    foreach ( var_54ed0dc40829774, var_b6424e073ecedad2 in level.var_99b36ee73b26117e )
+    foreach ( var_b6424e073ecedad2 in level.var_99b36ee73b26117e )
     {
         self [[ var_b6424e073ecedad2 ]]( var_f2b008caa199813c );
     }
-
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
 }
 
 // Namespace namespace_36820a34c6c5dfcc / namespace_c31609f90efcf2ca
@@ -50,13 +49,10 @@ function function_2a1e4811621fdcde( var_f2b008caa199813c )
         level.var_dfe31f42a61aed79 = [];
     }
 
-    foreach ( var_54ed2dc40829bda, var_b6424e073ecedad2 in level.var_dfe31f42a61aed79 )
+    foreach ( var_b6424e073ecedad2 in level.var_dfe31f42a61aed79 )
     {
         self [[ var_b6424e073ecedad2 ]]( var_f2b008caa199813c );
     }
-
-    var_54ed2dc40829bda = undefined;
-    var_57acbdc40b2f2db = undefined;
 }
 
 // Namespace namespace_36820a34c6c5dfcc / namespace_c31609f90efcf2ca

@@ -5,6 +5,8 @@
 
 #using script_7e52b56769fa7774;
 
+#file namespace_86a7acb508545234;
+
 #namespace namespace_27e634277336b001;
 
 // Namespace namespace_27e634277336b001 / namespace_86a7acb508545234
@@ -54,15 +56,15 @@ function function_e22745f1660c79de( var_e318e240dd21247, var_9fe400eae7424996, v
 // Size: 0x55
 function function_72c1ec67d589d251( var_b6424e073ecedad2, var_88ad0e9a7561ea8d )
 {
-    self endon( "��2���о������ƽ��ʱ" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
 
     if ( isdefined( var_88ad0e9a7561ea8d ) )
     {
-        level waittill( "����ڲ���Y����c��666����" + var_88ad0e9a7561ea8d.var_5ee809f61d319039 + var_88ad0e9a7561ea8d.var_cefc229ff6de3343 );
+        level waittill( "_encstr_A9A71D07A5C6DAB28CAB1CBB59160EDEDCEBADD263C6D7360B3636F6AE8EF5" + var_88ad0e9a7561ea8d.var_5ee809f61d319039 + var_88ad0e9a7561ea8d.var_cefc229ff6de3343 );
     }
     else
     {
-        self waittill( "����Á�Kr��C�(͍�h" + "��\b2��Fb��" );
+        self waittill( "_encstr_ACD01313EDD0C381B14B728A18E143D328CD8DB568" + "_encstr_BBA20832A0804662ADFD" );
     }
 
     self [[ var_b6424e073ecedad2 ]]();
@@ -81,7 +83,7 @@ function function_ad5378568b077260( var_88ad0e9a7561ea8d )
 
     var_658507cd48c7740a = var_88ad0e9a7561ea8d.var_5ee809f61d319039;
     var_88cf5d42344516ff = var_88ad0e9a7561ea8d function_e1e657ce44f37eda( var_658507cd48c7740a );
-    return var_88cf5d42344516ff != "��C�/�";
+    return var_88cf5d42344516ff != "_encstr_ACDF0743E82F1A13B0";
 }
 
 // Namespace namespace_27e634277336b001 / namespace_86a7acb508545234

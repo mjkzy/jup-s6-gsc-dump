@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x393cbc68 (960281704)
 
+#file namespace_2d492b7275c64bb4;
+
 #namespace namespace_e8565dc79db35fa7;
 
 // Namespace namespace_e8565dc79db35fa7 / namespace_2d492b7275c64bb4
@@ -22,9 +24,9 @@ function function_96aaa35375c864db()
 {
     if ( istrue( level.var_e5794ab4b93e8be7 ) )
     {
-        level endon( "�7_+��Qp��8" );
-        level.var_d13ed50cfe72fa6a = function_6ccf6ca6feddadac( "��\r��K�T�k=���", ( 109.0, 292.0, 3913.0 ) );
-        level.var_d13ed50cfe72fa6a function_d20160e05f281ec( "�F#���bQy����z׫7��z+y����'�\b" );
+        level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+        level.var_d13ed50cfe72fa6a = function_6ccf6ca6feddadac( "_encstr_82DC0D80E1824BB254C76B3DB98DF0", ( 109.0, 292.0, 3913.0 ) );
+        level.var_d13ed50cfe72fa6a function_d20160e05f281ec( "_encstr_A51F1F4623C2C8DA6251798A90EEE5877AD7AB37DBC57A2B79F78707BAB227C808" );
     }
     else
     {

@@ -10,6 +10,8 @@
 #using script_0091857b22bc390b;
 #using script_07584507a08593dfe;
 
+#file namespace_d9afd8e5495604c9;
+
 #namespace namespace_8791d3d5975975e4;
 
 // Namespace namespace_8791d3d5975975e4 / namespace_d9afd8e5495604c9
@@ -18,10 +20,10 @@
 // Size: 0x5a
 function function_2e8252c8dcbfbae7()
 {
-    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "�K7�", "����9�{���4�ԣk�", &function_bbdf9e14a01d1cfd );
-    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "�K7�", "���Pakg��=}K��3m", &function_21d4fb0ee5caae71 );
-    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "�K7�", "���� ��m���", &function_44e59839e6759c0 );
-    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "�K7�", "�����YЖ�c+Q���", &function_a6133baf7d16305f );
+    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "_encstr_8618044B3783", "_encstr_BBD513A2F839DA7BE903DDC20534D3D4A36B0BAA10", &function_bbdf9e14a01d1cfd );
+    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "_encstr_8618044B3783", "_encstr_941F138B15CB50616B67E5EB3D7D174B9DD5336D12", &function_21d4fb0ee5caae71 );
+    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "_encstr_8618044B3783", "_encstr_96C70E80F52010C7EB176D1BAFA11D98", &function_44e59839e6759c0 );
+    namespace_8791d3d5975975e4::function_2344ee6a8c207eb3( "_encstr_8618044B3783", "_encstr_94900FB7B9B259D096B1632B51A614B28C", &function_a6133baf7d16305f );
 }
 
 // Namespace namespace_8791d3d5975975e4 / namespace_d9afd8e5495604c9
@@ -30,7 +32,7 @@ function function_2e8252c8dcbfbae7()
 // Size: 0xe
 function function_bbdf9e14a01d1cfd()
 {
-    return namespace_8791d3d5975975e4::function_62e20364839e755e( "�kHZ/�K(��H�J�?'��" );
+    return namespace_8791d3d5975975e4::function_62e20364839e755e( "_encstr_8F6B14485AEF9B932FF54B2887B8489F4AFD3F2790BF" );
 }
 
 // Namespace namespace_8791d3d5975975e4 / namespace_d9afd8e5495604c9
@@ -41,11 +43,11 @@ function function_21d4fb0ee5caae71( var_780166328e815d00 )
 {
     if ( var_780166328e815d00 )
     {
-        namespace_8791d3d5975975e4::function_a5d3c1702980ed84( "�kHZ/�K(��H�J�?'��" );
+        namespace_8791d3d5975975e4::function_a5d3c1702980ed84( "_encstr_8F6B14485AEF9B932FF54B2887B8489F4AFD3F2790BF" );
     }
     else
     {
-        namespace_8791d3d5975975e4::function_3c4d4a1f91c6eab1( "�kHZ/�K(��H�J�?'��" );
+        namespace_8791d3d5975975e4::function_3c4d4a1f91c6eab1( "_encstr_8F6B14485AEF9B932FF54B2887B8489F4AFD3F2790BF" );
     }
 }
 

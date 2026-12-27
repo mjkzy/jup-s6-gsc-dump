@@ -7,6 +7,8 @@
 #using script_00692b19b8e5f8f9e8;
 #using script_062ceb051d758bfe;
 
+#file namespace_b032b0cc17b10064;
+
 #namespace namespace_49c0b958ff67b413;
 
 // Namespace namespace_49c0b958ff67b413 / namespace_b032b0cc17b10064
@@ -59,14 +61,11 @@ function function_de5696a0706893d4()
         if ( !namespace_46501a24d102a143::function_e047ccb70db7ae12() )
         {
             level namespace_3c37cb17ade254d\::function_993c89b6ccce803d( "<dev string:1>" );
-        LOC_00000055:
-            {}
         }
 
-        if ( !isdefined( level.var_f2b008caa199813c ) )
+        while ( !isdefined( level.var_f2b008caa199813c ) )
         {
             waitframe();
-            goto LOC_00000055;
         }
 
         for ( var_ac0e594ac96aa3a8 = 0; var_ac0e594ac96aa3a8 < level.var_de5696a0706893d4.size; var_ac0e594ac96aa3a8++ )

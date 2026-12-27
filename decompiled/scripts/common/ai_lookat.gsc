@@ -6,6 +6,8 @@
 #using script_4a55403d502e794f;
 #using script_692b19b8e5f8f9e8;
 
+#file namespace_17a0e830dd8fa113;
+
 #namespace namespace_ff9be09b0cc4dbb2;
 
 // Namespace namespace_ff9be09b0cc4dbb2 / namespace_17a0e830dd8fa113
@@ -161,8 +163,8 @@ function function_163fd34fc07d2b8a()
 // Size: 0x94c
 function function_11e84eac72368d4e( var_47a2d19079a1a2b, var_f53e74a2c8fc7b96, var_9324afcbaa32c0b5, var_4a3993c83b6c63e4, var_e1bfde0263743571, var_c2906adbd13483fe, var_d67ae0707347001, var_412a2db1704efae0, var_352116002e9d5e8a, var_c9c095852ef9437b, var_e71b36661c60a1ab, var_1ff7cb08338acf70 )
 {
-    self endon( "�u#���\r" );
-    self endon( "�Pܣ��}K6V�ƽ��,:" );
+    self endon( "_encstr_94750623B2C2D10D" );
+    self endon( "_encstr_BB5011DCA3EDE07D4B193656FAC6BDEDD62C3A" );
     var_1496542aefb33638 = 1;
     var_c0d0b7117d58efe5 = 2;
     var_b60538a3788d98b4 = 2000;
@@ -573,8 +575,8 @@ function function_11e84eac72368d4e( var_47a2d19079a1a2b, var_f53e74a2c8fc7b96, v
 // Size: 0x3cc
 function function_51c52cb24acd5706( var_9d6cb79f4e312ddd, var_57052f010a23838f, var_e59efdfaa45671af, var_48accc37953cfc3b, var_477c1209e5432abe, var_e71b36661c60a1ab, var_1ff7cb08338acf70 )
 {
-    self endon( "�u#���\r" );
-    self endon( "�Pܣ��}K6V�ƽ��,:" );
+    self endon( "_encstr_94750623B2C2D10D" );
+    self endon( "_encstr_BB5011DCA3EDE07D4B193656FAC6BDEDD62C3A" );
     var_d2cd83a1b45fe28b = 0;
     var_c6a46e2201b2e656 = 1;
     var_9c0421243ec5a516 = 2;
@@ -729,7 +731,7 @@ function function_a72247099f0414e7( var_66c21e47711a233a, var_53daabcc00a7d742, 
     }
     else
     {
-        level notify( "�;���w�y@�����9" );
+        level notify( "_encstr_9A1D143B9EF711D177BB7940020718F8CEFC91A3391D" );
     }
 }
 
@@ -739,7 +741,7 @@ function function_a72247099f0414e7( var_66c21e47711a233a, var_53daabcc00a7d742, 
 // Size: 0xd7
 function function_347c218f281719e4( var_53daabcc00a7d742, var_db0391bd4c2d3d19 )
 {
-    level endon( "�;���w�y@�����9" );
+    level endon( "_encstr_9A1D143B9EF711D177BB7940020718F8CEFC91A3391D" );
 
     if ( !isdefined( var_53daabcc00a7d742 ) )
     {
@@ -756,7 +758,7 @@ function function_347c218f281719e4( var_53daabcc00a7d742, var_db0391bd4c2d3d19 )
         wait 5;
         var_ce0f4078f560201b = function_3164f28155ed07df( level.var_f2b008caa199813c.var_cefc229ff6de3343, var_53daabcc00a7d742 );
 
-        foreach ( var_54ed0dc40829774, var_e0bb2603e00692e4 in var_ce0f4078f560201b )
+        foreach ( var_e0bb2603e00692e4 in var_ce0f4078f560201b )
         {
             if ( isdefined( var_e0bb2603e00692e4 function_443b962daa3d5115() ) && var_e0bb2603e00692e4 function_443b962daa3d5115() )
             {
@@ -769,9 +771,6 @@ function function_347c218f281719e4( var_53daabcc00a7d742, var_db0391bd4c2d3d19 )
 
             var_e0bb2603e00692e4 thread function_51a6f1734f850aec( var_ce0f4078f560201b, var_db0391bd4c2d3d19, 5 );
         }
-
-        var_54ed0dc40829774 = undefined;
-        var_57acddc40b2f741 = undefined;
     }
 }
 
@@ -781,8 +780,8 @@ function function_347c218f281719e4( var_53daabcc00a7d742, var_db0391bd4c2d3d19 )
 // Size: 0x4e
 function function_51a6f1734f850aec( var_ce0f4078f560201b, var_c3161a47fba2b599, var_db0d5bf7eafe4a31 )
 {
-    self endon( "�u#���\r" );
-    self endon( "���$����[�<��2M" );
+    self endon( "_encstr_94750623B2C2D10D" );
+    self endon( "_encstr_A5F310CA24BAA19E1CD7185BD73CB3FB324D" );
     function_80a9352cf824e995( 1 );
     function_2c49add797a42aab( var_ce0f4078f560201b, var_c3161a47fba2b599 );
     function_ff0bb38cfb102c11( var_ce0f4078f560201b, var_c3161a47fba2b599, 5 );
@@ -800,8 +799,8 @@ function function_1961ba599803679a( var_42273185ae746215, var_c3161a47fba2b599, 
         return;
     }
 
-    self endon( "�u#���\r" );
-    self endon( "���$����[�<��2M" );
+    self endon( "_encstr_94750623B2C2D10D" );
+    self endon( "_encstr_A5F310CA24BAA19E1CD7185BD73CB3FB324D" );
 
     if ( !isdefined( self ) || self == level.var_f2b008caa199813c )
     {
@@ -834,7 +833,7 @@ function function_80a9352cf824e995( var_66c21e47711a233a )
 
     if ( !var_66c21e47711a233a )
     {
-        self notify( "���$����[�<��2M" );
+        self notify( "_encstr_A5F310CA24BAA19E1CD7185BD73CB3FB324D" );
     }
 }
 

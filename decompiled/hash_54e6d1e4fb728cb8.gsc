@@ -5,6 +5,8 @@
 
 #using script_a3e73c9cceafb1;
 
+#file namespace_991e5edd79e81a10;
+
 #namespace namespace_d81cc0392628bc6d;
 
 // Namespace namespace_d81cc0392628bc6d / namespace_991e5edd79e81a10
@@ -13,14 +15,12 @@
 // Size: 0x42
 function function_683c095e6767c4c8( var_d8ead19c14184dec, var_3777ece6a73eada5, var_70e8a85177297c1 )
 {
-    level endon( "�7_+��Qp��8" );
-    self endon( "��2�7�������" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+    self endon( "_encstr_83820B329637B1EDCDE6CAC6E8" );
 
-LOC_00000028:
-    if ( !function_b69898678ed4466d( var_d8ead19c14184dec, var_3777ece6a73eada5 ) )
+    while ( !function_b69898678ed4466d( var_d8ead19c14184dec, var_3777ece6a73eada5 ) )
     {
         waitframe();
-        goto LOC_00000028;
     }
 
     if ( isdefined( var_70e8a85177297c1 ) )

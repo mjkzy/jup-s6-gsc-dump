@@ -5,6 +5,8 @@
 
 #using script_4a55403d502e794f;
 
+#file namespace_16f8c7ac384283cd;
+
 #namespace namespace_22b8ba12655bf3f2;
 
 // Namespace namespace_22b8ba12655bf3f2 / namespace_16f8c7ac384283cd
@@ -15,7 +17,7 @@ function function_40eca5c2157229bc( var_641ab1823a1b7739 )
 {
     level.var_917cf7369b49275c = [];
     level.var_42ae29d27de070cb = var_641ab1823a1b7739;
-    namespace_22b8ba12655bf3f2::function_2344ee6a8c207eb3( "���Z0*a", "�d#C�c�4���6��;����}�G�:K�v�4+Ǝ4", &function_cf858e0766110297 );
+    namespace_22b8ba12655bf3f2::function_2344ee6a8c207eb3( "_encstr_83CB07BA5A302A6115", "_encstr_89642343CA1663A334BEDCC60B36B4E63BFA9DACE87DB9470BE43A4BCD76D7342B16C68E34", &function_cf858e0766110297 );
 }
 
 // Namespace namespace_22b8ba12655bf3f2 / namespace_16f8c7ac384283cd
@@ -31,7 +33,7 @@ function function_cf858e0766110297( var_b9125cd792d6e378, var_789f6386e7ec1529 )
 
     if ( !isdefined( level.var_917cf7369b49275c[ var_b9125cd792d6e378 ][ var_789f6386e7ec1529 ] ) )
     {
-        var_d7edf55d81f7f944 = function_8e68e5926cc82d34( "��Ь6:�7�X����ɷ�܌" + var_b9125cd792d6e378 );
+        var_d7edf55d81f7f944 = function_8e68e5926cc82d34( "_encstr_B6D214D0AC16363AD0378D58B1A5E6CEC9B7ABDC8C1D" + var_b9125cd792d6e378 );
         function_d353703eb7e16967( isdefined( var_d7edf55d81f7f944 ) );
 
         if ( isdefined( var_d7edf55d81f7f944.var_c1d466bf2cd119fa ) )
@@ -101,7 +103,7 @@ function function_cf858e0766110297( var_b9125cd792d6e378, var_789f6386e7ec1529 )
 // Size: 0x1bd
 function function_9102c548055a3813( var_b9125cd792d6e378, var_c7a29675445b2f0e )
 {
-    var_d7edf55d81f7f944 = function_8e68e5926cc82d34( "��Ь6:�7�X����ɷ�܌" + var_b9125cd792d6e378 );
+    var_d7edf55d81f7f944 = function_8e68e5926cc82d34( "_encstr_B6D214D0AC16363AD0378D58B1A5E6CEC9B7ABDC8C1D" + var_b9125cd792d6e378 );
     function_d353703eb7e16967( isdefined( var_d7edf55d81f7f944 ) );
     var_fe0aad7efc61fcae = var_d7edf55d81f7f944.var_5fa2f1ef669d2826;
     var_c5f3414103be1c = namespace_22b8ba12655bf3f2::function_53c4c53197386572( self.var_c1d466bf2cd119fa, 100 );

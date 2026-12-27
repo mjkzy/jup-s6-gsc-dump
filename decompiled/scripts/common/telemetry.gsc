@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xdcb3248 (231420488)
 
+#file namespace_627d023f48c9561;
+
 #namespace namespace_39897713a3919a8c;
 
 // Namespace namespace_39897713a3919a8c / namespace_627d023f48c9561
@@ -13,24 +15,24 @@ function function_ad3d69b62bc6fb2f()
 {
     if ( isdefined( game ) )
     {
-        if ( !isdefined( game[ "�S\n*]���K\"" ] ) )
+        if ( !isdefined( game[ "_encstr_B8530A017F2A5D989DE34B22" ] ) )
         {
-            game[ "�S\n*]���K\"" ] = function_7509d740e35b3e5d();
+            game[ "_encstr_B8530A017F2A5D989DE34B22" ] = function_7509d740e35b3e5d();
         }
 
-        if ( !isdefined( game[ "�S\n*]���K\"" ].var_af0f7bfff116dfe5 ) )
+        if ( !isdefined( game[ "_encstr_B8530A017F2A5D989DE34B22" ].var_af0f7bfff116dfe5 ) )
         {
-            game[ "�S\n*]���K\"" ].var_af0f7bfff116dfe5 = 0;
+            game[ "_encstr_B8530A017F2A5D989DE34B22" ].var_af0f7bfff116dfe5 = 0;
         }
 
-        if ( !isdefined( game[ "�S\n*]���K\"" ].var_bf9667d999b5ea7b ) )
+        if ( !isdefined( game[ "_encstr_B8530A017F2A5D989DE34B22" ].var_bf9667d999b5ea7b ) )
         {
-            game[ "�S\n*]���K\"" ].var_bf9667d999b5ea7b = 0;
+            game[ "_encstr_B8530A017F2A5D989DE34B22" ].var_bf9667d999b5ea7b = 0;
         }
 
-        if ( !isdefined( game[ "�S\n*]���K\"" ].var_19eb71d207a4b2b8 ) )
+        if ( !isdefined( game[ "_encstr_B8530A017F2A5D989DE34B22" ].var_19eb71d207a4b2b8 ) )
         {
-            game[ "�S\n*]���K\"" ].var_19eb71d207a4b2b8 = 0;
+            game[ "_encstr_B8530A017F2A5D989DE34B22" ].var_19eb71d207a4b2b8 = 0;
         }
     }
     else

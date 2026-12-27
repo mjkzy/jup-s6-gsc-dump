@@ -6,6 +6,8 @@
 #using script_004a55403d502e794f;
 #using script_02695a20d4011076d;
 
+#file namespace_1ebea70fc689e6c;
+
 #namespace namespace_dc84b0aa8d501507;
 
 // Namespace namespace_dc84b0aa8d501507 / namespace_1ebea70fc689e6c
@@ -230,14 +232,11 @@ function function_b1eab7c7fda1fb57()
 function function_14767b88f55e26e0()
 {
     /#
-        foreach ( var_54ed0dc40829774, var_f53d0895db4e11b in level.var_bfbde2b8715f6c72 )
+        foreach ( var_f53d0895db4e11b in level.var_bfbde2b8715f6c72 )
         {
             function_781b540fbee7109a( var_f53d0895db4e11b );
             return;
         }
-
-        var_54ed0dc40829774 = undefined;
-        var_57acddc40b2f741 = undefined;
     #/
 }
 

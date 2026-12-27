@@ -14,6 +14,8 @@
 #using script_00796277b7d8384901;
 #using script_0380b66b9cd34d48b;
 
+#file namespace_7b540f1008fe7830;
+
 #namespace namespace_cfcd21213f58369f;
 
 // Namespace namespace_cfcd21213f58369f / namespace_7b540f1008fe7830
@@ -22,6 +24,6 @@
 // Size: 0x13
 function function_c260cd16a5c5a2d9()
 {
-    namespace_58a74e7d54b56e8d\::function_780436b8e6b9b1ce( "����h�����0", &namespace_cfcd21213f58369f::function_d8eae0f2625f5fdc );
+    namespace_58a74e7d54b56e8d\::function_780436b8e6b9b1ce( "_encstr_A5950EAB1BBA68E5EB13A6C91B8F1030", &namespace_cfcd21213f58369f::function_d8eae0f2625f5fdc );
 }
 

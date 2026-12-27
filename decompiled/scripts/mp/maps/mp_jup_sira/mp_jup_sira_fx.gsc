@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xb51b02f5 (3038446325)
 
+#file namespace_d15f45669fb15bc;
+
 #namespace namespace_a3f03e1049ff4abf;
 
 // Namespace namespace_a3f03e1049ff4abf / namespace_d15f45669fb15bc

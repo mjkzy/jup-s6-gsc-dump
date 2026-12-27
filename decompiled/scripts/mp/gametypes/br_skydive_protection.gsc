@@ -10,6 +10,8 @@
 #using script_0062ceb051d758bfe;
 #using script_02cedcc356f1b9fc8;
 
+#file namespace_250014dec221561c;
+
 #namespace namespace_a49adcf65e889349;
 
 // Namespace namespace_a49adcf65e889349 / namespace_250014dec221561c
@@ -77,21 +79,18 @@ function function_fa674fb6e8372620()
 // Size: 0x75
 function function_54559c834e6c17aa()
 {
-    self endon( "��2���о������ƽ��ʱ" );
-    self endon( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
     self.var_38841d8e75a06ab3 = 1;
 
-LOC_0000001a:
-    if ( !function_f0f8107cb455be5c() )
+    while ( !function_f0f8107cb455be5c() )
     {
         if ( self function_5854427ec968b7f() || self function_e40102956c887f7c() )
         {
+            break;
         }
-        else
-        {
-            waitframe();
-            goto LOC_0000001a;
-        }
+
+        waitframe();
     }
 
     /#
@@ -103,7 +102,7 @@ LOC_0000001a:
 
     self.var_38841d8e75a06ab3 = undefined;
     self.var_762e79833c568872 = undefined;
-    self notify( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self notify( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
 }
 
 // Namespace namespace_a49adcf65e889349 / namespace_250014dec221561c
@@ -115,7 +114,7 @@ function function_f0f8107cb455be5c()
     var_63f004e086b39a49 = function_fbdb5fd2ac2902f( @"hash_b943d9f6a81cec77", 0 );
     var_12ef154b846bacff = undefined;
 
-    foreach ( var_54ed0dc40829774, var_f2b008caa199813c in namespace_448ccf1ca136fbbe\::function_7aa46ace36238337( self.var_cefc229ff6de3343, level.var_d5af0d323eade962 ) )
+    foreach ( var_f2b008caa199813c in namespace_448ccf1ca136fbbe\::function_7aa46ace36238337( self.var_cefc229ff6de3343, level.var_d5af0d323eade962 ) )
     {
         if ( !isdefined( var_f2b008caa199813c ) || !function_18c261d4fdbef322( var_f2b008caa199813c ) )
         {
@@ -143,8 +142,6 @@ function function_f0f8107cb455be5c()
         }
     }
 
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
     return false;
 }
 
@@ -154,8 +151,8 @@ function function_f0f8107cb455be5c()
 // Size: 0x67
 function function_21f0a8ee3f038d39()
 {
-    self endon( "��2���о������ƽ��ʱ" );
-    self endon( "��#+��G�\\��[)9';���p΋���ӷ��!U" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_9BD5232B8F9047C75CC1815B2939273B987FBC811B70CE8B8D1B9983D3B703B710C1210755" );
     self.var_ce34e72182b33556 = 1;
 
     while ( true )
@@ -176,7 +173,7 @@ function function_21f0a8ee3f038d39()
     #/
 
     self.var_ce34e72182b33556 = undefined;
-    self notify( "��#+��G�\\��[)9';���p΋���ӷ��!U" );
+    self notify( "_encstr_9BD5232B8F9047C75CC1815B2939273B987FBC811B70CE8B8D1B9983D3B703B710C1210755" );
 }
 
 // Namespace namespace_a49adcf65e889349 / namespace_250014dec221561c
@@ -185,10 +182,10 @@ function function_21f0a8ee3f038d39()
 // Size: 0x5a
 function function_211969a23699f797()
 {
-    self endon( "��2���о������ƽ��ʱ" );
-    self endon( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
     self.var_38841d8e75a06ab3 = 1;
-    self waittill( "�\r�Y,��}��9Y2" );
+    self waittill( "_encstr_9A140DDD592C07F6B97DCCD2395932" );
 
     /#
         if ( level.var_218972ae124946da )
@@ -199,7 +196,7 @@ function function_211969a23699f797()
 
     self.var_38841d8e75a06ab3 = undefined;
     self.var_762e79833c568872 = undefined;
-    self notify( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self notify( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
 }
 
 // Namespace namespace_a49adcf65e889349 / namespace_250014dec221561c
@@ -208,13 +205,13 @@ function function_211969a23699f797()
 // Size: 0x41
 function function_6f97457196b089bd()
 {
-    self endon( "��2���о������ƽ��ʱ" );
-    self endon( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
     self.var_38841d8e75a06ab3 = 1;
     wait level.var_62b412340037b5f2;
     self.var_38841d8e75a06ab3 = undefined;
     self.var_762e79833c568872 = undefined;
-    self notify( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self notify( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
 }
 
 // Namespace namespace_a49adcf65e889349 / namespace_250014dec221561c
@@ -223,8 +220,8 @@ function function_6f97457196b089bd()
 // Size: 0xe3
 function function_cf9f51cc2da4f3bd()
 {
-    self endon( "��2���о������ƽ��ʱ" );
-    self endon( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    self endon( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
     self.var_762e79833c568872 = 1;
 
     while ( true )
@@ -252,7 +249,7 @@ function function_cf9f51cc2da4f3bd()
 
     self.var_38841d8e75a06ab3 = undefined;
     self.var_762e79833c568872 = undefined;
-    self notify( "�U ����Z;��'Y���+��8,�7����G+�:���" );
+    self notify( "_encstr_B455209BADBC915A3BACAF2759D6DECE2BAFCD382CEE37AF839CED472BC63A96DEDC" );
 }
 
 // Namespace namespace_a49adcf65e889349 / namespace_250014dec221561c
@@ -283,10 +280,10 @@ function function_b18f9e23b7bbbc7f( var_eeed31f4b33c6c5e, var_8eaec6c94df6baa9, 
             {
                 switch ( var_2e48397d24a05271 )
                 {
-                    case #"hash_3c20f39c73a1422b":
-                    case #"hash_66cb246f3e55fbe2":
-                    case #"hash_a911a1880d996edb":
-                    case #"hash_c22b13f81bed11f0":
+                    case #text"hash_3c20f39c73a1422b":
+                    case #text"hash_66cb246f3e55fbe2":
+                    case #text"hash_a911a1880d996edb":
+                    case #text"hash_c22b13f81bed11f0":
                         var_e3edbc488b142fe9 *= level.var_a616020822a64869;
                         break;
                         break;

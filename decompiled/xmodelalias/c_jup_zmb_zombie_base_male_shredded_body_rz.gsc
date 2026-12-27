@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x833f5bc8 (2201967560)
 
+#file namespace_2f8803bca29dac9;
+
 #namespace namespace_4860c21662d9da49;
 
 // Namespace namespace_4860c21662d9da49 / namespace_2f8803bca29dac9
@@ -11,10 +13,10 @@
 // Size: 0x35
 function function_c92dd50e8e081414()
 {
-    var_ac0e514ac96a9210[ 0 ] = "�s$�9�X�\t���g��P*ɞ�0\r!_��������QqG$";
-    var_ac0e514ac96a9210[ 1 ] = "�h(�M�}��&��{�����&��+��X�V�74��##�ȯ'�F";
-    var_ac0e514ac96a9210[ 2 ] = "�[)�o�����y�2(�J�C'#�vȧU\t�/��w���\"(����";
-    var_ac0e514ac96a9210[ 3 ] = "��*����W����8��- �z��o�\b�G��QC5���4���";
+    var_ac0e514ac96a9210[ 0 ] = "_encstr_87732481399A58CF09EBD3D5678398502A0CC99E1EF9300D215FC3C1A7B9DEC0D2E751714724";
+    var_ac0e514ac96a9210[ 1 ] = "_encstr_BE68281BF54DBA1C7DD3D626F5D37BB689A5CAFA26B0DC2BD7D658D856F53734C9CA232395C8AF279546";
+    var_ac0e514ac96a9210[ 2 ] = "_encstr_935B29D76FB2AD987FB88079E93228E94ADF432723AA76C8A75509B00F2F1093E377C9E9D72228B8BCABB1";
+    var_ac0e514ac96a9210[ 3 ] = "_encstr_B99D2AA6C1B2FB0357EB90E0979A38139AF42D20E67ABFE96FAF088847E7F351431F1535BF821F903497B8C8";
     return var_ac0e514ac96a9210;
 }
 

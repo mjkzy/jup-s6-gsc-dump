@@ -6,6 +6,8 @@
 #using script_4a55403d502e794f;
 #using script_692b19b8e5f8f9e8;
 
+#file namespace_6c72573a48881070;
+
 #namespace namespace_f15b4b82e231cf42;
 
 // Namespace namespace_f15b4b82e231cf42 / namespace_6c72573a48881070
@@ -73,8 +75,6 @@ function function_9a92ae402e209ecc( var_fc0043e95242d5cb, var_2bd38f3d3755f971 )
             var_bfd32f432f9daccf[ var_b830ab0b24e02ba3 ] = var_c901fc1c126661a;
         }
 
-        var_b830ab0b24e02ba3 = undefined;
-        var_57accdc40b2f50e = undefined;
         self.var_4c5f3204481d96b9 = var_bfd32f432f9daccf;
         thread function_5936afcd0e190a3b( var_2bd38f3d3755f971 );
     }
@@ -86,7 +86,7 @@ function function_9a92ae402e209ecc( var_fc0043e95242d5cb, var_2bd38f3d3755f971 )
 // Size: 0x27
 function function_cb1caaf18300a508()
 {
-    thread function_47c42aba7e6b41e3( "�", 0 );
+    thread function_47c42aba7e6b41e3( "_encstr_890101", 0 );
 
     if ( isdefined( self.var_4c5f3204481d96b9 ) )
     {
@@ -119,8 +119,8 @@ function function_8e888e08a6ab22d3( var_fc0043e95242d5cb )
 // Size: 0x9a
 function private function_5936afcd0e190a3b( var_2bd38f3d3755f971 )
 {
-    self endon( "��2�7�������" );
-    level endon( "�7_+��Qp��8" );
+    self endon( "_encstr_83820B329637B1EDCDE6CAC6E8" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
     var_d4400603d79f0cf4 = 0;
 
     if ( isdefined( var_2bd38f3d3755f971 ) )
@@ -128,7 +128,7 @@ function private function_5936afcd0e190a3b( var_2bd38f3d3755f971 )
         var_d4400603d79f0cf4 = var_2bd38f3d3755f971;
     }
 
-    thread function_47c42aba7e6b41e3( "�", var_d4400603d79f0cf4 );
+    thread function_47c42aba7e6b41e3( "_encstr_890101", var_d4400603d79f0cf4 );
 
     if ( var_d4400603d79f0cf4 > 0 )
     {
@@ -141,9 +141,6 @@ function private function_5936afcd0e190a3b( var_2bd38f3d3755f971 )
         thread function_47c42aba7e6b41e3( var_b830ab0b24e02ba3, var_d4400603d79f0cf4 );
         waitframe();
     }
-
-    var_b830ab0b24e02ba3 = undefined;
-    var_57acddc40b2f741 = undefined;
 }
 
 // Namespace namespace_f15b4b82e231cf42 / namespace_6c72573a48881070
@@ -152,8 +149,8 @@ function private function_5936afcd0e190a3b( var_2bd38f3d3755f971 )
 // Size: 0x59
 function private function_47c42aba7e6b41e3( var_fc0043e95242d5cb, var_647b7cd7ece0574a )
 {
-    self endon( "��2�7�������" );
-    level endon( "�7_+��Qp��8" );
+    self endon( "_encstr_83820B329637B1EDCDE6CAC6E8" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
 
     while ( istrue( self.var_679f06b0517f5168 ) )
     {

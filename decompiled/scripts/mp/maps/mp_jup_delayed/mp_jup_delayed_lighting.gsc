@@ -8,6 +8,8 @@
 #using script_004a55403d502e794f;
 #using script_0692b19b8e5f8f9e8;
 
+#file namespace_e768889220f6456c;
+
 #namespace namespace_a0533d9e72c8df86;
 
 // Namespace namespace_a0533d9e72c8df86 / namespace_e768889220f6456c
@@ -16,11 +18,11 @@
 // Size: 0x56
 function function_c92dd50e8e081414()
 {
-    level.var_6d129920246627ba = "��&��OR�����x\tIj��>�>[��[��H�\rqg\b�%&���";
-    level.var_61b254009a0951a6 = "��+Og�]���_���[)�;K�G�1���ǡ�:cX�� ^�&�p";
-    level.var_638c653eda9d1cd3 = "���a�J�e$V��!w��3��&�@E�J)=[";
-    level.var_81d39c829ea8e68f = "���a�J�e$V��!w��3��&�@E�J)=[";
-    level.var_49071332a2a99c1e = "��\"8S���7]���k�I��*����5���c�#��Hc";
-    level.var_84719b7574e06844 = "� e3�Rc���ɷk��>�H�:n���!h���c";
+    level.var_6d129920246627ba = "_encstr_91C026B5D74F528DF3F99B877809496A81F83EAA3E5BFBAC5B1193D348800D716708C52526FFB2F8";
+    level.var_61b254009a0951a6 = "_encstr_B1F72B1B4F67805DA3A0C85F90BFAB5B1929833B4BDF47F013311786C7E0C7A19E3A6358C611BD205E8C26B070";
+    level.var_638c653eda9d1cd3 = "_encstr_9F831FE261119A1B4A19C26524561BB8AB21779BB333EFC3268A4045F84A293D5B";
+    level.var_81d39c829ea8e68f = "_encstr_9F831FE261119A1B4A19C26524561BB8AB21779BB333EFC3268A4045F84A293D5B";
+    level.var_49071332a2a99c1e = "_encstr_9AA7223853818DF3A3375DC5EC0FBA6BB74990902AE5F7ABF335D7CAC763C0239AF24863";
+    level.var_84719b7574e06844 = "_encstr_B406206533C152631797B38FC9B76B95C03E1EAC4810F03A6EFFA7AF2168E3F7E063";
 }
 

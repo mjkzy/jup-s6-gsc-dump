@@ -6,6 +6,8 @@
 #using script_004a55403d502e794f;
 #using script_0371b4c2ab5861e62;
 
+#file namespace_8fb1124048da2603;
+
 #namespace namespace_5e75b5a54fb4603f;
 
 // Namespace namespace_5e75b5a54fb4603f / namespace_8fb1124048da2603
@@ -14,10 +16,10 @@
 // Size: 0x99
 function function_a57e56c880e80cdd()
 {
-    var_61597d2953bc3d0 = namespace_5e75b5a54fb4603f::function_3290e192ac188e2d( "�{�Nwah��\t" );
+    var_61597d2953bc3d0 = namespace_5e75b5a54fb4603f::function_3290e192ac188e2d( "_encstr_B47F0C7BA0034E776168A2D91609" );
     var_9f578d49d039394b = undefined;
 
-    foreach ( var_54ed0dc40829774, var_317b7f294c337c83 in var_61597d2953bc3d0 )
+    foreach ( var_317b7f294c337c83 in var_61597d2953bc3d0 )
     {
         var_90906ae7ffd6dee3 = var_317b7f294c337c83.size;
 
@@ -27,8 +29,6 @@ function function_a57e56c880e80cdd()
         }
     }
 
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
     var_931e0bfccfc26fa5 = var_9f578d49d039394b;
     level.var_ec9d44662c92bb5c = var_931e0bfccfc26fa5;
 }

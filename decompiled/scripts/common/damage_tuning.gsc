@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0x6c455002 (1816481794)
 
+#file namespace_87e70a4c0468fd81;
+
 #namespace namespace_27a98b98aa61a370;
 
 // Namespace namespace_27a98b98aa61a370 / namespace_87e70a4c0468fd81
@@ -64,7 +66,7 @@ function function_4a2ecb33b6adeb85( var_b51e3da753ab2384, var_e913079a5ffda56d )
         var_8062dd0b066fce8b = function_1823ff50bb28148d( var_8062dd0b066fce8b );
     }
 
-    foreach ( var_54ed0dc40829774, var_e1e1bfdd0ed6864f in var_b66e269a387db351 )
+    foreach ( var_e1e1bfdd0ed6864f in var_b66e269a387db351 )
     {
         if ( isdefined( var_e1e1bfdd0ed6864f.var_4913aba743f96247 ) && var_e1e1bfdd0ed6864f.var_4913aba743f96247 != var_8062dd0b066fce8b )
         {
@@ -83,9 +85,6 @@ function function_4a2ecb33b6adeb85( var_b51e3da753ab2384, var_e913079a5ffda56d )
 
         return var_e1e1bfdd0ed6864f.var_b66e269a387db351;
     }
-
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
 }
 
 // Namespace namespace_27a98b98aa61a370 / namespace_87e70a4c0468fd81
@@ -123,7 +122,7 @@ function function_c204e7f8a2ab087f( var_d8e110443d274922, var_8038dfa496baab76, 
 
     var_c4c191befb977db0 = var_f0bf299636d6dcbd;
 
-    foreach ( var_54ed2dc40829bda, var_a5c813dce206559b in var_e38cea932916559e )
+    foreach ( var_a5c813dce206559b in var_e38cea932916559e )
     {
         if ( isdefined( var_a5c813dce206559b.var_4913aba743f96247 ) && var_a5c813dce206559b.var_4913aba743f96247 != var_8062dd0b066fce8b )
         {
@@ -152,10 +151,7 @@ function function_c204e7f8a2ab087f( var_d8e110443d274922, var_8038dfa496baab76, 
         return var_c4c191befb977db0;
     }
 
-    var_54ed2dc40829bda = undefined;
-    var_57acbdc40b2f2db = undefined;
-
-    foreach ( var_54eccdc40828ea8, var_5da114c79116631 in var_85dce75bab934da3 )
+    foreach ( var_5da114c79116631 in var_85dce75bab934da3 )
     {
         if ( isdefined( var_5da114c79116631.var_4913aba743f96247 ) && var_5da114c79116631.var_4913aba743f96247 != var_8062dd0b066fce8b )
         {
@@ -177,8 +173,6 @@ function function_c204e7f8a2ab087f( var_d8e110443d274922, var_8038dfa496baab76, 
         return var_c4c191befb977db0;
     }
 
-    var_54eccdc40828ea8 = undefined;
-    var_57ad1dc40b3000d = undefined;
     return function_fe746f03f612d132( var_c4c191befb977db0 );
 }
 

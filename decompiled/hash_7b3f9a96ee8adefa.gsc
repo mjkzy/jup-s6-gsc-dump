@@ -10,6 +10,8 @@
 #using script_0016ea1b94f0f381b3;
 #using script_0724736fcf0fb6604;
 
+#file namespace_223933319bd04bc8;
+
 #namespace namespace_2a464bfce46d86a5;
 
 // Namespace namespace_2a464bfce46d86a5 / namespace_223933319bd04bc8
@@ -30,9 +32,9 @@ function autoexec function_c92dd50e8e081414()
 // Size: 0x44
 function function_ad3d69b62bc6fb2f()
 {
-    namespace_46501a24d102a143::function_2344ee6a8c207eb3( "�]s�g;���$��Iw�=�", "��R���*�{%8", &function_28e9b4a5687f5912 );
-    namespace_46501a24d102a143::function_2344ee6a8c207eb3( "�]s�g;���$��Iw�=�", "�QH��L�cYA�����߻��", &function_3de935cda40a2fe );
-    namespace_46501a24d102a143::function_2344ee6a8c207eb3( "�]s�g;���$��Iw�=�", "�g\n�C;g9+�\n\"", &function_184093ddc60898c7 );
+    namespace_46501a24d102a143::function_2344ee6a8c207eb3( "_encstr_B55D1273AD13673BBFF8F12488BB4977C63D981F", "_encstr_AF830C5288CF1BB02AC97B251838", &function_28e9b4a5687f5912 );
+    namespace_46501a24d102a143::function_2344ee6a8c207eb3( "_encstr_B55D1273AD13673BBFF8F12488BB4977C63D981F", "_encstr_AA511348C0AF4C9F635941EBCF0386D6D8DFBBBF89", &function_3de935cda40a2fe );
+    namespace_46501a24d102a143::function_2344ee6a8c207eb3( "_encstr_B55D1273AD13673BBFF8F12488BB4977C63D981F", "_encstr_8E670A9F433B67392B880A22", &function_184093ddc60898c7 );
 }
 
 // Namespace namespace_2a464bfce46d86a5 / namespace_223933319bd04bc8
@@ -61,7 +63,7 @@ function function_3de935cda40a2fe( var_302e82da1a1989ad, var_c5b113bda0f202b8 )
     var_be66de030b25508c = 0;
     var_18aa86b8c5cc7e88 = 0;
 
-    foreach ( var_54ed0dc40829774, var_de88cd14114c1e24 in var_a775acbfed84bd3a )
+    foreach ( var_de88cd14114c1e24 in var_a775acbfed84bd3a )
     {
         var_ea724d7fb07e61b = namespace_2a464bfce46d86a5::function_bbf09a1949e2d222( var_de88cd14114c1e24 );
 
@@ -72,9 +74,6 @@ function function_3de935cda40a2fe( var_302e82da1a1989ad, var_c5b113bda0f202b8 )
             var_18aa86b8c5cc7e88++;
         }
     }
-
-    var_54ed0dc40829774 = undefined;
-    var_57acddc40b2f741 = undefined;
 
     if ( var_18aa86b8c5cc7e88 == 0 )
     {

@@ -6,6 +6,8 @@
 #using script_00c7fa313d48d792b;
 #using script_02161b5fa22fa7e26;
 
+#file namespace_ed473133272d6e54;
+
 #namespace namespace_ffec8af2bb0597ea;
 
 // Namespace namespace_ffec8af2bb0597ea / namespace_ed473133272d6e54
@@ -14,7 +16,7 @@
 // Size: 0x36
 function function_6abdb05b304c8e5b( var_301694ba27d93ff7, var_4eac56982b6ca449, var_f2b19b25d457c2a6, var_f3cadc51d63225c7 )
 {
-    self notify( "��޷��s���X�)s���֩" );
+    self notify( "_encstr_BDEF13DEB7E9F973BB80F39758D6297385DBE3D6A9" );
     return isdefined( self.var_85ecbbe4fae7c0ae );
 }
 

@@ -12,6 +12,8 @@
 #using script_0048e99bbfb1c38498;
 #using script_013d1c402f1421c35;
 
+#file namespace_bbb55abdbe98026a;
+
 #namespace namespace_afd4c1e75aee7f02;
 
 // Namespace namespace_afd4c1e75aee7f02 / namespace_bbb55abdbe98026a
@@ -35,8 +37,8 @@ function function_ab66420b5e911db7( var_7f0af479171bfebd )
     self.var_9afde8fc9e686ea9 = 1;
     self.var_b66f5ab049691831 = 1;
     self.var_6d0477a6ff184af1 = 0;
-    self.var_d08ed518fcba8687 = "���ʹ�";
-    self.var_689bf433cb5c5322 = "�%XG0��a�t�9";
+    self.var_d08ed518fcba8687 = "_encstr_B51506B0CECAB9E8";
+    self.var_689bf433cb5c5322 = "_encstr_AB250C584730CDC761B374C00539";
     self.var_7719631b7ee3516d = &namespace_223959d3e5206cfb\::function_91370d015a2b69d;
     self.var_2f63fabb3249707c = &namespace_223959d3e5206cfb\::function_131a8cfcf60b59e6;
     self.var_2aae32e7aff4a233 = &namespace_30928b2d56e819f\::function_6801f3aa79d494c6;
@@ -74,8 +76,8 @@ function function_40150623eb9f4ea2( var_7f0af479171bfebd )
 // Size: 0x18
 function function_cea5563523f56cb5()
 {
-    level endon( "�7_+��Qp��8" );
-    self waittill( "�u#���\r" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
+    self waittill( "_encstr_94750623B2C2D10D" );
     namespace_afd4c1e75aee7f02::function_a4b692fce5e4be68();
 }
 

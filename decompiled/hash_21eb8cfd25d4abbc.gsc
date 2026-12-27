@@ -9,6 +9,8 @@
 #using script_0048554021bb847168;
 #using script_04a55403d502e794f;
 
+#file namespace_4121a3de9a9601c8;
+
 #namespace namespace_13b520ef0ef94d22;
 
 // Namespace namespace_13b520ef0ef94d22 / namespace_4121a3de9a9601c8
@@ -211,8 +213,6 @@ function function_dc0e0ebca84023c0()
             var_73862822b52ebf71.var_fdb3e627b5201317 function_33827c42853b31e6();
         }
 
-        var_7c3c01a2112250c7 = undefined;
-        var_57accdc40b2f50e = undefined;
         level.var_5f82a2a48defe497 = [];
     #/
 }
@@ -488,7 +488,7 @@ function private function_5da366fcac7d7d88( var_f2b008caa199813c, var_9faddc46c7
             var_80b5ece86294ebf8 = var_69c9a5aa445052d1[ 0 ][ "<dev string:28>" ];
         }
 
-        foreach ( var_54ed2dc40829bda, var_73862822b52ebf71 in level.var_5f82a2a48defe497 )
+        foreach ( var_73862822b52ebf71 in level.var_5f82a2a48defe497 )
         {
             if ( namespace_d3f3cb0a543667c1\::function_25240e7582be898( var_9faddc46c7efb603, var_c32ddb03ca2ab696, var_73862822b52ebf71.var_fdb3e627b5201317.var_cefc229ff6de3343, 50 ) )
             {
@@ -497,8 +497,6 @@ function private function_5da366fcac7d7d88( var_f2b008caa199813c, var_9faddc46c7
             }
         }
 
-        var_54ed2dc40829bda = undefined;
-        var_57acbdc40b2f2db = undefined;
         return [ var_80b5ece86294ebf8, var_4667bea35c012fa5 ];
     #/
 }
@@ -553,9 +551,6 @@ function private function_b337b1b352d2bc07( var_27202a3598424866 )
                 break;
             }
         }
-
-        var_7c3c01a2112250c7 = undefined;
-        var_57ad0dc40b2fdda = undefined;
     #/
 }
 
@@ -727,8 +722,6 @@ function function_285630d626038d0a()
             function_a10a2a3a8856b602( var_3e9e2b8ec25eaf9a, var_a55a77cf9c58c0ba );
         }
 
-        var_54ecddc408290db = undefined;
-        var_57acedc40b2f974 = undefined;
         function_e988d000f717c5aa( var_3e9e2b8ec25eaf9a );
         function_d55733a782411736( "<dev string:56>" );
     #/
@@ -855,8 +848,6 @@ function function_3769d0ae67ca1ee8( var_f2b008caa199813c )
             }
         }
 
-        var_54ecfdc40829541 = undefined;
-        var_57ac4dc40b2e376 = undefined;
         function_d55733a782411736( "<dev string:63>" );
     #/
 }

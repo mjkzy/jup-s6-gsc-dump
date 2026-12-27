@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xb2f1d68e (3002193550)
 
+#file namespace_f2ffc0540883e1ad;
+
 #namespace namespace_c10c97d19621a21b;
 
 // Namespace namespace_c10c97d19621a21b / namespace_f2ffc0540883e1ad
@@ -193,16 +195,16 @@ function function_40570eb631da98ae( var_5b48a7732a48e0f4, var_a1afd6f11218e679, 
 
                 switch ( var_a1afd6f11218e679 )
                 {
-                    case #"hash_4730906c2f53f03e":
+                    case #text"hash_4730906c2f53f03e":
                         var_4f9df27618277b1e = function_fbdb5fd2ac2902f( var_5b48a7732a48e0f4 );
                         break;
-                    case #"hash_3e4a6f464c850b65":
+                    case #text"hash_3e4a6f464c850b65":
                         var_4f9df27618277b1e = function_ab10a695b43fc2b4( var_5b48a7732a48e0f4 );
                         break;
-                    case #"hash_a08ace5b3c23c762":
+                    case #text"hash_a08ace5b3c23c762":
                         var_4f9df27618277b1e = function_f54d1aad9e652735( var_5b48a7732a48e0f4 );
                         break;
-                    case #"hash_2ac140ce3b5ea398":
+                    case #text"hash_2ac140ce3b5ea398":
                     default:
                         var_4f9df27618277b1e = function_e170de7c1e9a3dde( var_5b48a7732a48e0f4, 0 );
                         break;

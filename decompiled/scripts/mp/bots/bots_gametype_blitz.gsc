@@ -7,6 +7,8 @@
 #using script_00692b19b8e5f8f9e8;
 #using script_0184c00af74e45f30;
 
+#file namespace_8d1961528efee0fe;
+
 #namespace namespace_5d604a93bb648076;
 
 // Namespace namespace_5d604a93bb648076 / namespace_8d1961528efee0fe
@@ -35,7 +37,7 @@ function function_e45e46b7c35deadb()
 // Size: 0x17
 function function_af397096c70dc429()
 {
-    level.var_97eba0b0f5c79da2[ "�a�K�[�G/]P���" ] = &function_13bbc9a162c38f31;
+    level.var_97eba0b0f5c79da2[ "_encstr_AB610FE2984BD75BAA471D2F5D50F7DDEF" ] = &function_13bbc9a162c38f31;
 }
 
 // Namespace namespace_5d604a93bb648076 / namespace_8d1961528efee0fe
@@ -52,10 +54,10 @@ function function_cc4924164f49dc80()
 // Size: 0x57
 function function_13bbc9a162c38f31()
 {
-    self notify( "�:��:���-:��G��s�" );
-    self endon( "�:��:���-:��G��s�" );
-    self endon( "��2���о������ƽ��ʱ" );
-    level endon( "�7_+��Qp��8" );
+    self notify( "_encstr_953A1089BD3AFA898D2D3AA7AF4786B473DA" );
+    self endon( "_encstr_953A1089BD3AFA898D2D3AA7AF4786B473DA" );
+    self endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+    level endon( "_encstr_B81D0B375F2BA2A751709B8738" );
 
     while ( true )
     {

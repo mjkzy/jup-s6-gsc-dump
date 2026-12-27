@@ -6,6 +6,8 @@
 #using script_00692b19b8e5f8f9e8;
 #using script_04a55403d502e794f;
 
+#file namespace_d1fa53aa5515f8aa;
+
 #namespace namespace_b5e5499241eef72f;
 
 // Namespace namespace_b5e5499241eef72f / namespace_d1fa53aa5515f8aa
@@ -73,7 +75,7 @@ function function_2c6a0181e653ae24( var_17f9933ce08f944d, var_615b735dda2a4c94 )
         {
             var_15a44739190d2093 = function_ce475a45e43822d5( function_9d5c543e46bfff30( var_615b735dda2a4c94, var_cb89110314447b2f, var_37bccd17fea9d291.size + 2 ) );
 
-            if ( var_15a44739190d2093 == "�" )
+            if ( var_15a44739190d2093 == "_encstr_890101" )
             {
                 break;
             }
@@ -81,19 +83,19 @@ function function_2c6a0181e653ae24( var_17f9933ce08f944d, var_615b735dda2a4c94 )
             var_37bccd17fea9d291[ var_37bccd17fea9d291.size ] = var_15a44739190d2093;
         }
 
-        if ( var_e37a12d937d7dad9 == "�" && var_1a7bd761bf8e6ad4 == "�" && var_37bccd17fea9d291.size == 0 )
+        if ( var_e37a12d937d7dad9 == "_encstr_890101" && var_1a7bd761bf8e6ad4 == "_encstr_890101" && var_37bccd17fea9d291.size == 0 )
         {
             break;
         }
 
-        if ( var_e37a12d937d7dad9 == "�" )
+        if ( var_e37a12d937d7dad9 == "_encstr_890101" )
         {
-            var_e37a12d937d7dad9 = "��T-";
+            var_e37a12d937d7dad9 = "_encstr_9A1904FB542D";
         }
 
-        if ( var_1a7bd761bf8e6ad4 == "�" )
+        if ( var_1a7bd761bf8e6ad4 == "_encstr_890101" )
         {
-            var_1a7bd761bf8e6ad4 = "��T-";
+            var_1a7bd761bf8e6ad4 = "_encstr_9A1904FB542D";
         }
 
         var_1c8ec2040c8a10f8 = function_cbd098a2e40a2b92( var_e37a12d937d7dad9, var_1a7bd761bf8e6ad4 );
@@ -199,8 +201,8 @@ function function_fc2bd4cf7f4c49f7( var_17f9933ce08f944d, var_5ee809f61d319039, 
 // Params 2
 // Checksum 0x0, Offset: 0x5d3
 // Size: 0x3f
-function function_cbd098a2e40a2b92( var_5ee809f61d319039 = "��T-", var_f2053945abf7a434 = "��T-" )
+function function_cbd098a2e40a2b92( var_5ee809f61d319039 = "_encstr_9A1904FB542D", var_f2053945abf7a434 = "_encstr_9A1904FB542D" )
 {
-    return function_ce475a45e43822d5( var_5ee809f61d319039 ) + "�L�" + function_ce475a45e43822d5( var_f2053945abf7a434 );
+    return function_ce475a45e43822d5( var_5ee809f61d319039 ) + "_encstr_934C02BE" + function_ce475a45e43822d5( var_f2053945abf7a434 );
 }
 

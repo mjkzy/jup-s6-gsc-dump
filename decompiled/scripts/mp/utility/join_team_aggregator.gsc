@@ -3,6 +3,8 @@
 // magic .... 0xa0d4353478b vm: jup 8b (pc)
 // crc: 0xbb30bcaa (3140533418)
 
+#file namespace_1309ce202b9aa92b;
+
 #namespace namespace_f7eae0a211807471;
 
 // Namespace namespace_f7eae0a211807471 / namespace_1309ce202b9aa92b
@@ -15,13 +17,10 @@ function function_194f4ef43fea07dc( var_f2b008caa199813c )
 
     if ( isdefined( level.var_11fecf0f56c21d57 ) )
     {
-        foreach ( var_54ed0dc40829774, var_b6424e073ecedad2 in level.var_11fecf0f56c21d57 )
+        foreach ( var_b6424e073ecedad2 in level.var_11fecf0f56c21d57 )
         {
             self [[ var_b6424e073ecedad2 ]]( var_f2b008caa199813c );
         }
-
-        var_54ed0dc40829774 = undefined;
-        var_57acddc40b2f741 = undefined;
     }
 }
 
@@ -45,14 +44,14 @@ function function_f87b13e374f4c93a( var_b6424e073ecedad2 )
 // Size: 0xac
 function function_2b593d9757d3f47c( var_f2b008caa199813c )
 {
-    var_f2b008caa199813c notify( "�z޹\n؅�+�%�ҹ�Y�֓{����G�'" );
+    var_f2b008caa199813c notify( "_encstr_AD7A1CDEB90AD885E52B9C25B7D2B9A859C2D6937BA61CB2B1E8B047BD27" );
 
-    if ( var_f2b008caa199813c.var_305bf798310268e4 == "��\n��l:,�ۜ" )
+    if ( var_f2b008caa199813c.var_305bf798310268e4 == "_encstr_A78C0A9B1CAC6C3A2C8EDB9C" )
     {
-        var_f2b008caa199813c endon( "��2���о������ƽ��ʱ" );
-        var_f2b008caa199813c endon( "�z޹\n؅�+�%�ҹ�Y�֓{����G�'" );
+        var_f2b008caa199813c endon( "_encstr_ABDC1432B2B0A3D0BEB79CFA91A5CDC6BDCDDCCAB11D" );
+        var_f2b008caa199813c endon( "_encstr_AD7A1CDEB90AD885E52B9C25B7D2B9A859C2D6937BA61CB2B1E8B047BD27" );
 
-        while ( var_f2b008caa199813c.var_305bf798310268e4 == "��\n��l:,�ۜ" )
+        while ( var_f2b008caa199813c.var_305bf798310268e4 == "_encstr_A78C0A9B1CAC6C3A2C8EDB9C" )
         {
             waitframe();
         }
@@ -60,13 +59,10 @@ function function_2b593d9757d3f47c( var_f2b008caa199813c )
 
     if ( isdefined( level.var_427b1503698e16a5 ) )
     {
-        foreach ( var_54ed2dc40829bda, var_b6424e073ecedad2 in level.var_427b1503698e16a5 )
+        foreach ( var_b6424e073ecedad2 in level.var_427b1503698e16a5 )
         {
             self [[ var_b6424e073ecedad2 ]]( var_f2b008caa199813c );
         }
-
-        var_54ed2dc40829bda = undefined;
-        var_57acbdc40b2f2db = undefined;
     }
 }
 
